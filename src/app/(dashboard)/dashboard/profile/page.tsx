@@ -1,0 +1,348 @@
+'use client'
+
+import { useEffect, useState } from 'react'
+import { useSession } from 'next-auth/react'
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
+import { Button } from '@/components/ui/button'
+import { Input } from '@/components/ui/input'
+import { Label } from '@/components/ui/label'
+import { Textarea } from '@/components/ui/textarea'
+import { User, Mail, BookOpen, Award, TrendingUp, Edit, Save, RefreshCw, AlertTriangle } from 'lucide-react'
+
+export default function ProfilePage() {
+  const { data: session } = useSession()
+  const [isEditing, setIsEditing] = useState(false)
+  const [isSaving, setIsSaving] = useState(false)
+  const [isLoading, setIsLoading] = useState(true)
+  const [error, setError] = useState('')
+  const [user, setUser] = useState<any>(null)
+  const [formData, setFormData] = useState({
+    name: '',
+    email: '',
+    bio: '',
+    phone: '',
+  })
+
+  useEffect(() => {
+    if (session) {
+      fetchUserData()
+    }
+  }, [session])
+
+  const fetchUserData = async () => {
+    setIsLoading(true)
+    setError('')
+    try {
+      const res = await fetch('/api/profile')
+      const data = await res.json()
+
+      if (!res.ok) {
+        throw new Error(data.error || 'Profil yüklenemedi')
+      }
+
+      setUser(data)
+      setFormData({
+        name: data.name || '',
+        email: data.email || '',
+        bio: data.profile?.bio || '',
+        phone: data.profile?.phone || '',
+      })
+    } catch (err: any) {
+      console.error('Profil yüklenemedi:', err)
+      setError(err.message || 'Profil yüklenirken bir hata oluştu')
+    } finally {
+      setIsLoading(false)
+    }
+  }
+
+  const handleSave = async () => {
+    setIsSaving(true)
+    try {
+      const res = await fetch('/api/profile/update', {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(formData),
+      })
+
+      if (res.ok) {
+        await fetchUserData()
+        setIsEditing(false)
+      }
+    } catch (err) {
+      console.error('Kayıt başarısız:', err)
+    } finally {
+      setIsSaving(false)
+    }
+  }
+
+  if (isLoading) {
+    return (
+      <div className="flex flex-col items-center justify-center h-64 gap-4">
+        <RefreshCw className="h-8 w-8 animate-spin text-blue-600" />
+        <div className="text-gray-500">Profil yükleniyor...</div>
+      </div>
+    )
+  }
+
+  if (error) {
+    return (
+      <div className="flex flex-col items-center justify-center h-64 gap-4">
+        <AlertTriangle className="h-12 w-12 text-red-500" />
+        <div className="text-red-600 font-medium">{error}</div>
+        <Button onClick={fetchUserData} variant="outline">
+          <RefreshCw className="h-4 w-4 mr-2" />
+          Tekrar Dene
+        </Button>
+      </div>
+    )
+  }
+
+  if (!user) {
+    return (
+      <div className="flex flex-col items-center justify-center h-64 gap-4">
+        <AlertTriangle className="h-12 w-12 text-amber-500" />
+        <div className="text-gray-600">Kullanıcı bilgisi bulunamadı</div>
+        <Button onClick={fetchUserData} variant="outline">
+          <RefreshCw className="h-4 w-4 mr-2" />
+          Yenile
+        </Button>
+      </div>
+    )
+  }
+
+  return (
+    <div className="max-w-4xl mx-auto space-y-6">
+      {/* Header */}
+      <div className="flex justify-between items-center">
+        <div>
+          <h1 className="text-3xl font-bold">Profil</h1>
+          <p className="text-gray-600">Kişisel bilgilerinizi ve ilerlemenizi görüntüleyin</p>
+        </div>
+        <Button
+          onClick={() => isEditing ? handleSave() : setIsEditing(true)}
+          disabled={isSaving}
+        >
+          {isSaving ? (
+            'Kaydediliyor...'
+          ) : isEditing ? (
+            <>
+              <Save className="h-4 w-4 mr-2" />
+              Kaydet
+            </>
+          ) : (
+            <>
+              <Edit className="h-4 w-4 mr-2" />
+              Düzenle
+            </>
+          )}
+        </Button>
+      </div>
+
+      {/* Temel Bilgiler */}
+      <Card>
+        <CardHeader>
+          <CardTitle className="flex items-center gap-2">
+            <User className="h-5 w-5" />
+            Temel Bilgiler
+          </CardTitle>
+        </CardHeader>
+        <CardContent className="space-y-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div className="space-y-2">
+              <Label htmlFor="name">Ad Soyad</Label>
+              <Input
+                id="name"
+                value={formData.name}
+                onChange={(e) => setFormData({ ...formData, name: e.target.value })}
+                disabled={!isEditing}
+              />
+            </div>
+            <div className="space-y-2">
+              <Label htmlFor="email">E-posta</Label>
+              <div className="flex items-center gap-2">
+                <Mail className="h-4 w-4 text-gray-400" />
+                <Input
+                  id="email"
+                  type="email"
+                  value={formData.email}
+                  onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+                  disabled={!isEditing}
+                />
+              </div>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div className="space-y-2">
+              <Label>Öğrenci Numarası</Label>
+              <Input value={user.studentNumber} disabled />
+            </div>
+            <div className="space-y-2">
+              <Label htmlFor="phone">Telefon</Label>
+              <Input
+                id="phone"
+                value={formData.phone}
+                onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
+                disabled={!isEditing}
+                placeholder="0555 123 45 67"
+              />
+            </div>
+          </div>
+
+          <div className="space-y-2">
+            <Label htmlFor="bio">Biyografi</Label>
+            <Textarea
+              id="bio"
+              rows={4}
+              value={formData.bio}
+              onChange={(e) => setFormData({ ...formData, bio: e.target.value })}
+              disabled={!isEditing}
+              placeholder="Kendiniz hakkında birkaç cümle yazın..."
+            />
+          </div>
+        </CardContent>
+      </Card>
+
+      {/* İstatistikler */}
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <Card>
+          <CardHeader className="pb-3">
+            <CardTitle className="text-sm font-medium text-gray-600">Sınıf</CardTitle>
+          </CardHeader>
+          <CardContent>
+            <div className="flex items-center gap-2">
+              <BookOpen className="h-5 w-5 text-blue-600" />
+              <span className="text-2xl font-bold">{user.semester}. Sınıf</span>
+            </div>
+          </CardContent>
+        </Card>
+
+        <Card>
+          <CardHeader className="pb-3">
+            <CardTitle className="text-sm font-medium text-gray-600">Kalan Kredi</CardTitle>
+          </CardHeader>
+          <CardContent>
+            <div className="flex items-center gap-2">
+              <Award className="h-5 w-5 text-yellow-600" />
+              <span className="text-2xl font-bold">{user.credits}</span>
+            </div>
+            <p className="text-xs text-gray-500 mt-1">
+              ~{Math.floor(user.credits / 10)} haber analizi
+            </p>
+          </CardContent>
+        </Card>
+
+        <Card>
+          <CardHeader className="pb-3">
+            <CardTitle className="text-sm font-medium text-gray-600">Toplam Haber</CardTitle>
+          </CardHeader>
+          <CardContent>
+            <div className="flex items-center gap-2">
+              <TrendingUp className="h-5 w-5 text-green-600" />
+              <span className="text-2xl font-bold">{user._count?.articles || 0}</span>
+            </div>
+          </CardContent>
+        </Card>
+      </div>
+
+      {/* İlgi Alanları */}
+      {user.profile?.interests && JSON.parse(user.profile.interests).length > 0 && (
+        <Card>
+          <CardHeader>
+            <CardTitle>İlgi Alanları</CardTitle>
+            <CardDescription>Seçtiğiniz gazetecilik alanları</CardDescription>
+          </CardHeader>
+          <CardContent>
+            <div className="flex flex-wrap gap-2">
+              {JSON.parse(user.profile.interests).map((interest: string, i: number) => (
+                <span
+                  key={i}
+                  className="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-sm"
+                >
+                  {interest}
+                </span>
+              ))}
+            </div>
+          </CardContent>
+        </Card>
+      )}
+
+      {/* Öğrenme Stili */}
+      {user.profile?.learningStyle && (
+        <Card>
+          <CardHeader>
+            <CardTitle>Öğrenme Stili</CardTitle>
+          </CardHeader>
+          <CardContent>
+            <div className="space-y-2">
+              <div className="flex justify-between items-center">
+                <span className="text-sm text-gray-600">Öğrenme Tipi</span>
+                <span className="font-semibold">{user.profile.learningStyle}</span>
+              </div>
+              <div className="grid grid-cols-2 gap-4 mt-4">
+                {user.profile.visualLearner && (
+                  <div className="flex items-center gap-2">
+                    <div className="w-2 h-2 bg-green-500 rounded-full" />
+                    <span className="text-sm">Görsel Öğrenme</span>
+                  </div>
+                )}
+                {user.profile.auditoryLearner && (
+                  <div className="flex items-center gap-2">
+                    <div className="w-2 h-2 bg-blue-500 rounded-full" />
+                    <span className="text-sm">İşitsel Öğrenme</span>
+                  </div>
+                )}
+                {user.profile.practicalLearner && (
+                  <div className="flex items-center gap-2">
+                    <div className="w-2 h-2 bg-purple-500 rounded-full" />
+                    <span className="text-sm">Pratik Öğrenme</span>
+                  </div>
+                )}
+                {user.profile.theoreticalFocus && (
+                  <div className="flex items-center gap-2">
+                    <div className="w-2 h-2 bg-amber-500 rounded-full" />
+                    <span className="text-sm">Teorik Odaklı</span>
+                  </div>
+                )}
+              </div>
+            </div>
+          </CardContent>
+        </Card>
+      )}
+
+      {/* Hesap Bilgileri */}
+      <Card className="border-gray-200">
+        <CardHeader>
+          <CardTitle className="text-sm">Hesap Bilgileri</CardTitle>
+        </CardHeader>
+        <CardContent className="text-xs text-gray-600 space-y-1">
+          <p>Hesap oluşturma: {new Date(user.createdAt).toLocaleDateString('tr-TR')}</p>
+          <p>Son güncelleme: {new Date(user.updatedAt).toLocaleDateString('tr-TR')}</p>
+          <p>Kullanıcı ID: {user.id}</p>
+        </CardContent>
+      </Card>
+
+      {isEditing && (
+        <div className="flex gap-2 justify-end">
+          <Button
+            variant="outline"
+            onClick={() => {
+              setIsEditing(false)
+              setFormData({
+                name: user.name || '',
+                email: user.email || '',
+                bio: user.profile?.bio || '',
+                phone: user.profile?.phone || '',
+              })
+            }}
+          >
+            İptal
+          </Button>
+          <Button onClick={handleSave} disabled={isSaving}>
+            {isSaving ? 'Kaydediliyor...' : 'Değişiklikleri Kaydet'}
+          </Button>
+        </div>
+      )}
+    </div>
+  )
+}

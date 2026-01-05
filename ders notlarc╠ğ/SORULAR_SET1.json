@@ -1,0 +1,1662 @@
+{
+  "toplam_soru": 175,
+  "sorular": [
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Aşağıdakilerden hangisi bilgi tüketimi ile ilgili değildir?",
+      "secenekler": [
+        "A) İlköğretim",
+        "B) Lisans",
+        "C) Doktora",
+        "D) Araştırma"
+      ],
+      "dogru_cevap": "D",
+      "zorluk": "orta",
+      "konu": "Öğrenim Düzeyi"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Hangi öğrenim düzeyi bilgi üretimi ile en çok ilişkilidir?",
+      "secenekler": [
+        "A) Orta öğretim",
+        "B) Yüksek lisans",
+        "C) İlköğretim",
+        "D) Lise"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "kolay",
+      "konu": "Öğrenim Düzeyi"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Bilim uzmanlığı, bilgi tüketimi ve üretimi ile ilişkilidir.",
+      "dogru_cevap": "Doğru",
+      "zorluk": "kolay",
+      "konu": "Öğrenim Düzeyi"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Araştırma sürecinin aşamalarını açıklayınız.",
+      "dogru_cevap": "Araştırma süreci; konu belirleme, literatür taraması, hipotez oluşturma, veri toplama, analiz etme ve sonuç çıkarma aşamalarından oluşur.",
+      "zorluk": "zor",
+      "konu": "Araştırma Aşamaları"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Araştırma türleri hangi iki ana sınıflandırma ile ele alınabilir?",
+      "secenekler": [
+        "A) Nicel ve nitel",
+        "B) Teorik ve uygulamalı",
+        "C) Sosyal ve doğal",
+        "D) Kıyaslayıcı ve açıklayıcı"
+      ],
+      "dogru_cevap": "A",
+      "zorluk": "orta",
+      "konu": "Araştırma Türleri"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Kaynak gösterimi, akademik yazımın önemli bir parçasıdır.",
+      "dogru_cevap": "Doğru",
+      "zorluk": "kolay",
+      "konu": "Kaynak Gösterimi"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Aşağıdakilerden hangisi bir öğretim üyesinin unvanlarından biridir?",
+      "secenekler": [
+        "A) Uzman",
+        "B) Okutman",
+        "C) Prof. Dr.",
+        "D) Araş. Gör."
+      ],
+      "dogru_cevap": "C",
+      "zorluk": "kolay",
+      "konu": "Akademik Kadrolar"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Bilim ve yayın etiği nedir, kısaca açıklayınız.",
+      "dogru_cevap": "Bilim ve yayın etiği, araştırma süreçlerinde doğruluk, şeffaflık, intihalden kaçınma ve bilgiye saygı gibi değerleri ifade eder.",
+      "zorluk": "orta",
+      "konu": "Bilim ve Yayın Etiği"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Aşağıdakilerden hangisi bilgi üretimi ile ilişkilidir?",
+      "secenekler": [
+        "A) İlköğretim",
+        "B) Yüksek lisans",
+        "C) Orta öğretim",
+        "D) Lise"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "orta",
+      "konu": "Öğrenim Düzeyi"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Araştırmalarda veri kavramı, yalnızca sayısal verilerle ilgilidir.",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "zor",
+      "konu": "Veri Kavramı"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Örnekleme yöntemlerini açıklayınız.",
+      "dogru_cevap": "Örnekleme yöntemleri, basit rastgele örnekleme, sistematik örnekleme, tabakalı örnekleme ve küme örneklemesi gibi çeşitli yöntemleri içerir.",
+      "zorluk": "orta",
+      "konu": "Örnekleme Yöntemleri"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Aşağıdakilerden hangisi bir araştırmanın doğruluğunu etkileyen etmenlerden biridir?",
+      "secenekler": [
+        "A) Örneklem büyüklüğü",
+        "B) Araştırma sorusu",
+        "C) Veri toplama yöntemi",
+        "D) Tüm yukarıdakiler"
+      ],
+      "dogru_cevap": "D",
+      "zorluk": "zor",
+      "konu": "Doğruluğu Etkileyen Etmenler"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Bilgi tüketimi, araştırma süreçlerini olumsuz etkileyebilir.",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "orta",
+      "konu": "Bilgi Tüketimi"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Hangi akademik unvan, araştırma yapma yetkisine sahip değildir?",
+      "secenekler": [
+        "A) Prof. Dr.",
+        "B) Doç. Dr.",
+        "C) Uzman",
+        "D) Yard. Doç. Dr."
+      ],
+      "dogru_cevap": "C",
+      "zorluk": "zor",
+      "konu": "Akademik Kadrolar"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Bilimsel araştırma ile bilim arasındaki ilişkiyi açıklayınız.",
+      "dogru_cevap": "Bilim, sistematik bilgi üretimini ifade ederken, bilimsel araştırma bu bilgiyi elde etme süreçlerini kapsar.",
+      "zorluk": "zor",
+      "konu": "Bilim ve Araştırma İlişkisi"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Aşağıdakilerden hangisi bilgi üretimini teşvik eden bir ortamdır?",
+      "secenekler": [
+        "A) Hapsi ortam",
+        "B) Kütüphane",
+        "C) Rekabet ortamı",
+        "D) Tüketim toplumu"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "orta",
+      "konu": "Bilgi Üretimi"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Araştırmalarda kullanılan değişkenler yalnızca bağımlı değişkenlerden oluşur.",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "orta",
+      "konu": "Değişken Kavramı"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Bilimsel bir araştırmanın temel adımlarını sıralayınız.",
+      "dogru_cevap": "Konu belirleme, hipotez oluşturma, veri toplama, analiz etme, sonuç çıkarma.",
+      "zorluk": "orta",
+      "konu": "Araştırma Aşamaları"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Aşağıdakilerden hangisi araştırmalarda veri kavramını tanımlar?",
+      "secenekler": [
+        "A) Bilgilerin toplanması",
+        "B) Sayısal verilere dayalı analiz",
+        "C) Gözlem ve deney sonuçları",
+        "D) Tüm yukarıdakiler"
+      ],
+      "dogru_cevap": "D",
+      "zorluk": "orta",
+      "konu": "Veri Kavramı"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Sadece yüksek lisans ve doktora düzeyindeki öğrenciler araştırma yapabilir.",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "kolay",
+      "konu": "Araştırma"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Aşağıdakilerden hangisi akademik kariyerin başlangıç aşamasıdır?",
+      "secenekler": [
+        "A) Doktora",
+        "B) Yüksek lisans",
+        "C) Lisans",
+        "D) Ön lisans"
+      ],
+      "dogru_cevap": "C",
+      "zorluk": "kolay",
+      "konu": "Akademik Kariyer"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Bilim ve etik arasındaki ilişki nedir?",
+      "dogru_cevap": "Bilim, etik ilkeler doğrultusunda yürütülmeli ve araştırmalarda bu ilkeler göz önünde bulundurulmalıdır.",
+      "zorluk": "zor",
+      "konu": "Bilim ve Yayın Etiği"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Aşağıdakilerden hangisi akademik personelin temel özelliklerinden biridir?",
+      "secenekler": [
+        "A) Bilgi kaynağı olmak",
+        "B) Yalnızca öğretim yapmak",
+        "C) Öğrencilere karşı mesafeli olmak",
+        "D) Kendi görüşlerini dayatmak"
+      ],
+      "dogru_cevap": "A",
+      "zorluk": "kolay",
+      "konu": "Akademik Personel"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Araştırmalarda etik kurallara uymamak, ciddi sonuçlar doğurabilir.",
+      "dogru_cevap": "Doğru",
+      "zorluk": "orta",
+      "konu": "Bilim ve Yayın Etiği"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Aşağıdakilerden hangisi bilimsel araştırmanın bir özelliği değildir?",
+      "secenekler": [
+        "A) Sistematiklik",
+        "B) Tekrar edilebilirlik",
+        "C) Öznellik",
+        "D) Geçerlilik"
+      ],
+      "dogru_cevap": "C",
+      "zorluk": "zor",
+      "konu": "Bilimsel Araştırma"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Örnekleme nedir ve neden önemlidir?",
+      "dogru_cevap": "Örnekleme, bir popülasyondan belirli bir grubun seçilmesi işlemidir ve araştırmaların geçerliliği için önemlidir.",
+      "zorluk": "orta",
+      "konu": "Örnekleme"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Aşağıdakilerden hangisi bir araştırmanın geçerliliğini artıran unsurlardan biridir?",
+      "secenekler": [
+        "A) Küçük örneklem",
+        "B) Yanlı veri",
+        "C) Doğru veri toplama yöntemleri",
+        "D) Yetersiz literatür taraması"
+      ],
+      "dogru_cevap": "C",
+      "zorluk": "orta",
+      "konu": "Araştırma Geçerliliği"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Bir araştırma sürecinde yalnızca nicel veriler kullanmak yeterlidir.",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "orta",
+      "konu": "Araştırma"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Bilimsel araştırmalarda kullanılan hipotez nedir?",
+      "dogru_cevap": "Hipotez, bir araştırmada test edilmek üzere formüle edilen varsayımdır.",
+      "zorluk": "orta",
+      "konu": "Hipotez"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Aşağıdakilerden hangisi akademik personelin topluma yararlı olma özelliklerinden biri değildir?",
+      "secenekler": [
+        "A) Düşünür olmak",
+        "B) Bilgi kaynağı olmak",
+        "C) Alçak gönüllü olmak",
+        "D) Kendi görüşlerini tek doğru olarak görmek"
+      ],
+      "dogru_cevap": "D",
+      "zorluk": "orta",
+      "konu": "Akademik Personel"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Araştırmalarda etik kurallar, yalnızca yayın aşamasında geçerlidir.",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "zor",
+      "konu": "Bilim ve Yayın Etiği"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Araştırma sürecinde karşılaşılabilecek zorlukları belirtiniz.",
+      "dogru_cevap": "Veri toplama güçlükleri, örnekleme sorunları ve etik ihlaller gibi zorluklar ortaya çıkabilir.",
+      "zorluk": "zor",
+      "konu": "Araştırma Zorlukları"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Araştırma önerisinin ilk kısmında hangi öğeler bulunur?",
+      "secenekler": [
+        "A) Başlık, Özet, Anahtar Kelimeler",
+        "B) Yöntem, Amaç, Sonuçlar",
+        "C) Veri Analizi, Bulgular, Tartışma",
+        "D) Giriş, Sonuç, Kaynaklar"
+      ],
+      "dogru_cevap": "A",
+      "zorluk": "kolay",
+      "konu": "Araştırma Önerisi"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Araştırmanın özgünlüğü araştırma önerisi içinde yer almaz.",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "kolay",
+      "konu": "Araştırma Önerisi"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Araştırma önerisinde 'Amaç ve Hedefler' bölümünün önemi nedir?",
+      "dogru_cevap": "Amaç ve hedefler, araştırmanın neyi başarmayı hedeflediğini ve hangi sorulara yanıt arayacağını belirler.",
+      "zorluk": "orta",
+      "konu": "Araştırma Önerisi"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Veri toplama aracı olarak aşağıdakilerden hangisi kullanılmaz?",
+      "secenekler": [
+        "A) Anket",
+        "B) Ölçek",
+        "C) Kayıtlar",
+        "D) Tez"
+      ],
+      "dogru_cevap": "D",
+      "zorluk": "orta",
+      "konu": "Veri Toplama"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Araştırmada bağımlı değişken, başka bir değişkenin etkisiyle değişim gösterir.",
+      "dogru_cevap": "Doğru",
+      "zorluk": "kolay",
+      "konu": "Değişkenler"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Bağımsız değişken ile bağımlı değişken arasındaki ilişkiyi açıklayınız.",
+      "dogru_cevap": "Bağımsız değişken, bağımlı değişken üzerinde etkili olan değişkendir. Bağımlı değişken ise bağımsız değişkenin etkisiyle değişim gösterir.",
+      "zorluk": "zor",
+      "konu": "Değişkenler"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Araştırma verilerinin analizinde hangi işlem yapılmaz?",
+      "secenekler": [
+        "A) Verilerin kodlanması",
+        "B) Grafiklerin oluşturulması",
+        "C) Verilerin bilgisayara aktarılması",
+        "D) Sonuçların yayınlanması"
+      ],
+      "dogru_cevap": "D",
+      "zorluk": "orta",
+      "konu": "Verilerin Değerlendirilmesi"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Araştırma raporunda dış kapak ve iç kapak bölümleri bulunur.",
+      "dogru_cevap": "Doğru",
+      "zorluk": "kolay",
+      "konu": "Araştırma Raporu"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Araştırma raporunda 'Bulgular' bölümünün amacı nedir?",
+      "dogru_cevap": "Bulgular bölümü, araştırma süresince elde edilen verilerin ve sonuçların sunulmasını sağlar.",
+      "zorluk": "orta",
+      "konu": "Araştırma Raporu"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Hangi veri türü parametreler ile ölçülen verilerdir?",
+      "secenekler": [
+        "A) Parametrik Veriler",
+        "B) Non-parametrik Veriler",
+        "C) Sayısal Veriler",
+        "D) Kategorik Veriler"
+      ],
+      "dogru_cevap": "A",
+      "zorluk": "kolay",
+      "konu": "Veri Özellikleri"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Non-parametrik veriler, ölçümle belirlenen verilerdir.",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "orta",
+      "konu": "Veri Özellikleri"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Veri toplama aracının geçerlik ve güvenilirliğini nasıl sağlarız?",
+      "dogru_cevap": "Geçerlik, aracın ölçmek istediği kavramı ne kadar doğru ölçtüğünü, güvenilirlik ise aracın tutarlılığını gösterir. Cronbach alfa katsayısı gibi istatistiksel yöntemler kullanılarak değerlendirilebilir.",
+      "zorluk": "zor",
+      "konu": "Veri Toplama"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Bir araştırmanın süresi ve çalışma takvimi ne için gereklidir?",
+      "secenekler": [
+        "A) Veri analizi için",
+        "B) Araştırmanın planlanması ve yürütülmesi için",
+        "C) Rapor yazımı için",
+        "D) Danışman ile iletişim için"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "orta",
+      "konu": "Araştırma Planlaması"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Araştırma önerisinde bütçe detayları yer almaz.",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "kolay",
+      "konu": "Araştırma Önerisi"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Veri toplama tekniklerini sıralayınız.",
+      "dogru_cevap": "Anket, gözlem, kayıtlar gibi teknikler kullanılabilir.",
+      "zorluk": "orta",
+      "konu": "Veri Toplama"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Aşağıdakilerden hangisi araştırmanın uygulaması aşamasında yapılan bir işlemdir?",
+      "secenekler": [
+        "A) Verilerin analizi",
+        "B) Veri toplama aracı uygulanması",
+        "C) Rapor yazma",
+        "D) Etik kurul onayı alma"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "kolay",
+      "konu": "Araştırmanın Uygulanması"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Veri değerlendirme sürecinde grafikler oluşturulması gerekmez.",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "orta",
+      "konu": "Verilerin Değerlendirilmesi"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Bir araştırma önerisinde danışmanın konu ile ilgili çalışmaları neden önemlidir?",
+      "dogru_cevap": "Danışmanın konu ile ilgili tecrübesi, araştırmanın kalitesini artırabilir ve yönlendirme sağlayabilir.",
+      "zorluk": "zor",
+      "konu": "Araştırma Önerisi"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Araştırmanın hangi aşamasında veri analizi yapılır?",
+      "secenekler": [
+        "A) Veri toplama",
+        "B) Rapor yazma",
+        "C) Uygulama",
+        "D) Veri değerlendirme"
+      ],
+      "dogru_cevap": "D",
+      "zorluk": "orta",
+      "konu": "Verilerin Değerlendirilmesi"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Araştırma önerisinde yer alan 'Konu, Kapsam ve Literatür Özeti' bölümü, araştırmanın arka planını oluşturur.",
+      "dogru_cevap": "Doğru",
+      "zorluk": "kolay",
+      "konu": "Araştırma Önerisi"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Araştırmalarda bağımsız ve bağımlı değişkenleri nasıl tanımlarsınız?",
+      "dogru_cevap": "Bağımsız değişken, bağımlı değişken üzerinde etkisi olan değişkendir; bağımlı değişken ise bağımsız değişkenden etkilenen değişkendir.",
+      "zorluk": "orta",
+      "konu": "Değişkenler"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Araştırma raporunun 'Tartış' bölümünde ne ele alınır?",
+      "secenekler": [
+        "A) Bulguların sunumu",
+        "B) Araştırmanın sonuçları",
+        "C) Araştırmanın literatür ile karşılaştırılması",
+        "D) Araştırmanın bütçesi"
+      ],
+      "dogru_cevap": "C",
+      "zorluk": "orta",
+      "konu": "Araştırma Raporu"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Araştırmanın amacı ve hedefleri, araştırmanın sonucunu belirler.",
+      "dogru_cevap": "Doğru",
+      "zorluk": "kolay",
+      "konu": "Araştırma Önerisi"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Araştırma önerisinde yer alan 'Etik Kurul Kararı'nın önemi nedir?",
+      "dogru_cevap": "Etik kurul kararı, araştırmanın etik standartlara uygun olduğunu ve katılımcıların haklarının korunduğunu garanti eder.",
+      "zorluk": "zor",
+      "konu": "Araştırma Önerisi"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Aşağıdakilerden hangisi veri toplama araçlarından biri değildir?",
+      "secenekler": [
+        "A) Anket",
+        "B) Ölçek",
+        "C) Mektup",
+        "D) Çizelge"
+      ],
+      "dogru_cevap": "D",
+      "zorluk": "orta",
+      "konu": "Veri Toplama"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Araştırma önerisinde kaynaklar bölümü bulunmamalıdır.",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "kolay",
+      "konu": "Araştırma Önerisi"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Araştırma sürecinde veri toplama tekniği neden önemlidir?",
+      "dogru_cevap": "Veri toplama tekniği, araştırma sonuçlarının geçerliliğini ve güvenilirliğini etkileyen önemli bir faktördür.",
+      "zorluk": "orta",
+      "konu": "Veri Toplama"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Veri analizi sırasında hangi testler uygulanır?",
+      "secenekler": [
+        "A) Anlamlılık testleri",
+        "B) Rapor yazım testleri",
+        "C) Veri toplama testleri",
+        "D) Etik testler"
+      ],
+      "dogru_cevap": "A",
+      "zorluk": "orta",
+      "konu": "Verilerin Değerlendirilmesi"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Verilerin değerlendirilmesi aşamasında min-max tutarlılık denetimi yapılır.",
+      "dogru_cevap": "Doğru",
+      "zorluk": "kolay",
+      "konu": "Verilerin Değerlendirilmesi"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Araştırma önerisinde 'Gereç ve Yöntem' bölümünün amacı nedir?",
+      "dogru_cevap": "Araştırmanın nasıl yapılacağını, kullanılacak malzemeleri ve yöntemleri açıklamak için gereklidir.",
+      "zorluk": "orta",
+      "konu": "Araştırma Önerisi"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Aşağıdakilerden hangisi araştırmada yer alan değişkenlerden biri değildir?",
+      "secenekler": [
+        "A) Bağımlı değişken",
+        "B) Bağımsız değişken",
+        "C) Kontrol değişkeni",
+        "D) Yöntem değişkeni"
+      ],
+      "dogru_cevap": "D",
+      "zorluk": "orta",
+      "konu": "Değişkenler"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Veri toplama için sadece yüz yüze görüşmeler yapılmalıdır.",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "zor",
+      "konu": "Veri Toplama"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Verilerin analizi için hangi istatistiksel teknikler kullanılabilir?",
+      "dogru_cevap": "T testi, ANOVA, regresyon analizi gibi teknikler kullanılabilir.",
+      "zorluk": "zor",
+      "konu": "Verilerin Değerlendirilmesi"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Araştırma önerisinde hangi bölüm araştırmanın sonuçlarını sunar?",
+      "secenekler": [
+        "A) Giriş",
+        "B) Bulgular",
+        "C) Tartışma",
+        "D) Yöntem"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "orta",
+      "konu": "Araştırma Raporu"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Araştırmalar, daha önce yapılmış çalışmalara dayandırılmalıdır.",
+      "dogru_cevap": "Doğru",
+      "zorluk": "kolay",
+      "konu": "Araştırma Önerisi"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Araştırma önerisinde literatür özeti neden önemlidir?",
+      "dogru_cevap": "Literatür özeti, mevcut araştırmaların incelenmesini ve araştırmanın hangi boşluğa hitap ettiğini gösterir.",
+      "zorluk": "orta",
+      "konu": "Araştırma Önerisi"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Araştırmanın uygulanmasında veri toplama aracı seçimi neden önemlidir?",
+      "secenekler": [
+        "A) Araştırmanın konusunu belirler",
+        "B) Elde edilecek verilerin kalitesini etkiler",
+        "C) Araştırmanın süresini kısaltır",
+        "D) Katılımcı sayısını artırır"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "orta",
+      "konu": "Veri Toplama"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Araştırma sürecinde danışman ile sürekli iletişim kurmak gereksizdir.",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "zor",
+      "konu": "Araştırma Önerisi"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Bir araştırma raporunun kabul onay sayfası neden gereklidir?",
+      "dogru_cevap": "Kabul onay sayfası, araştırmanın resmi onayını gösterir ve akademik standartlara uygunluğunu sağlar.",
+      "zorluk": "orta",
+      "konu": "Araştırma Raporu"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Araştırma önerisinde 'Ekler' bölümünde ne tür bilgiler yer alabilir?",
+      "secenekler": [
+        "A) Veri toplama araçları",
+        "B) Araştırmanın sonuçları",
+        "C) Yöntem açıklamaları",
+        "D) Araştırma bütçesi"
+      ],
+      "dogru_cevap": "A",
+      "zorluk": "orta",
+      "konu": "Araştırma Önerisi"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Faktör analizi uygulanabilmesi için birey sayısının en az kaç olması gerekir?",
+      "secenekler": [
+        "A) 100",
+        "B) 150",
+        "C) 200",
+        "D) 250"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "kolay",
+      "konu": "Faktör Analizi"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Bir ölçeğin geçerlik ve güvenirlik çalışması yapılması neden önemlidir?",
+      "secenekler": [
+        "A) Ölçek kullanılabilirliği artırır",
+        "B) Soruları artırır",
+        "C) Zaman tasarrufu sağlar",
+        "D) Kullanıcı sayısını azaltır"
+      ],
+      "dogru_cevap": "A",
+      "zorluk": "orta",
+      "konu": "Geçerlik ve Güvenirlik"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Bir ölçeğin Türkçe'ye uyarlanma sürecinde yapılması gerekenlerden biri nedir?",
+      "secenekler": [
+        "A) Sadece çevirmek",
+        "B) Geçerlik hesabı yapmak",
+        "C) Soru sayısını artırmak",
+        "D) Geliştireni değiştirmek"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "orta",
+      "konu": "Ölçek Uyarlama"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Anket soruları hazırlanırken, yanıt süresi ne kadar olmalıdır?",
+      "secenekler": [
+        "A) 5-10 dakika",
+        "B) 10-15 dakika",
+        "C) 15-20 dakika",
+        "D) 20-30 dakika"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "kolay",
+      "konu": "Anket Hazırlama"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Anketin son hali hazırlandıktan sonra, kurumdan izin almak gereklidir. (Doğru/Yanlış)",
+      "dogru_cevap": "Doğru",
+      "zorluk": "kolay",
+      "konu": "İzin Alma Süreci"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Ölçekten ifade çıkarılması durumunda, geçerlik ve güvenirlik testleri yeniden yapılması gerekmez. (Doğru/Yanlış)",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "orta",
+      "konu": "İfade Çıkarma"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Anket uygulamasında görüşmeci seçimi ve eğitimi aşaması bulunmaz. (Doğru/Yanlış)",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "zor",
+      "konu": "Anket Aşamaları"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Faktör analizi için gereken birey sayısını ve ifade sayısını açıklayınız.",
+      "dogru_cevap": "Faktör analizi için gerekli birey sayısı, ifade sayısının en az 5 ile çarpılması ile bulunur. Örneğin, 30 ifadeli bir ölçek için en az 150 birey gereklidir.",
+      "zorluk": "orta",
+      "konu": "Faktör Analizi"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Anket soruları hazırlanırken dikkate alınması gereken önemli unsurları belirtiniz.",
+      "dogru_cevap": "Anket soruları, amaca yönelik olmalı, puanlama ve değerlendirme yöntemleri belirlenmeli, yanıtlama süresi 10-15 dakika olmalı ve soru sayısı azaltılmalıdır.",
+      "zorluk": "zor",
+      "konu": "Anket Hazırlama"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Ölçeklerin geçerlik ve güvenirlik testleri neden önemlidir? Açıklayınız.",
+      "dogru_cevap": "Geçerlik ve güvenirlik testleri, ölçeğin doğru ve güvenilir sonuçlar vermesi için gereklidir. Bu testler, anketin ölçmek istediği kavramları ne kadar doğru ölçtüğünü ve sonuçların ne kadar tutarlı olduğunu gösterir.",
+      "zorluk": "orta",
+      "konu": "Geçerlik ve Güvenirlik"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Anket sorularının puanlanmasında hangi kural geçerlidir?",
+      "secenekler": [
+        "A) Geliştirmenin tanımına uyulmalıdır",
+        "B) Her soru eşit puanlanmalıdır",
+        "C) Sadece kolay sorular puanlanır",
+        "D) Sorular rastgele puanlanabilir"
+      ],
+      "dogru_cevap": "A",
+      "zorluk": "orta",
+      "konu": "Puanlama"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Anket uygulamasında saha denetimi neden önemlidir?",
+      "secenekler": [
+        "A) Verilerin güvenilirliğini artırır",
+        "B) Süreç hızlanır",
+        "C) Sorular kolayca değiştirilir",
+        "D) Katılımcılar daha fazla katılır"
+      ],
+      "dogru_cevap": "A",
+      "zorluk": "orta",
+      "konu": "Saha Denetimi"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Bir ölçeğin geçerlik ve güvenirlik değerleri genellikle hangi ölçütle ifade edilir?",
+      "secenekler": [
+        "A) Standart sapma",
+        "B) Cronbach alpha",
+        "C) T testi",
+        "D) ANOVA"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "orta",
+      "konu": "Geçerlik ve Güvenirlik"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Anket uygulamasında katılımcı sayısı arttıkça ne olur?",
+      "secenekler": [
+        "A) Veri kalitesi artar",
+        "B) Zaman tasarrufu sağlanır",
+        "C) Doğru yanıt alma olasılığı azalır",
+        "D) Analiz kolaylaşır"
+      ],
+      "dogru_cevap": "C",
+      "zorluk": "zor",
+      "konu": "Katılımcı Sayısı"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Anket soruları amaca yönelik olmalı ve gereksiz ifadeler içermemelidir. (Doğru/Yanlış)",
+      "dogru_cevap": "Doğru",
+      "zorluk": "kolay",
+      "konu": "Anket Hazırlama"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Uyarlama sürecinde hangi aşamalar gerçekleştirilmelidir?",
+      "dogru_cevap": "Uyarlama sürecinde literatür taraması yapılmalı, geçerlik ve güvenirlik testleri hesaplanmalı ve ölçeğin kültürel uyumuna dikkat edilmelidir.",
+      "zorluk": "zor",
+      "konu": "Ölçek Uyarlama"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Hangi durumda ölçek geliştirme aşamalarının tamamı yeniden yapılmalıdır?",
+      "secenekler": [
+        "A) İfade çıkarılması durumunda",
+        "B) Yeni sorular eklenirse",
+        "C) Katılımcı sayısı arttığında",
+        "D) Anket süresi uzadığında"
+      ],
+      "dogru_cevap": "A",
+      "zorluk": "orta",
+      "konu": "İfade Çıkarma"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Anket uygulaması sırasında hangi aşama, verilerin değerlendirilmesi ve rapor haline getirilmesi aşamasından önce gelir?",
+      "secenekler": [
+        "A) Saha denetimi",
+        "B) Görüşmeci seçimi",
+        "C) Ön uygulama",
+        "D) Veri toplama"
+      ],
+      "dogru_cevap": "D",
+      "zorluk": "orta",
+      "konu": "Anket Aşamaları"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Yayımlanmamış bir ölçek için geliştirenden izin alınması şarttır. (Doğru/Yanlış)",
+      "dogru_cevap": "Doğru",
+      "zorluk": "kolay",
+      "konu": "İzin Alma Süreci"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Anket hazırlama sürecinde literatür taraması hangi aşamada yapılmalıdır?",
+      "secenekler": [
+        "A) Saha denetimi",
+        "B) Soru kağıdının hazırlanması",
+        "C) Veri toplama",
+        "D) Raporlama"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "orta",
+      "konu": "Literatür Taraması"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Anketin geçerlik ve güvenirliğini artırmak için neler yapılabilir? Açıklayınız.",
+      "dogru_cevap": "Anketin geçerlik ve güvenirliğini artırmak için, anket sorularının amaca uygun olarak hazırlanması, geçerlik ve güvenirlik testlerinin yapılması, örneklem büyüklüğünün yeterli olması ve katılımcıların doğru yanıt vermesi sağlanmalıdır.",
+      "zorluk": "zor",
+      "konu": "Geçerlik ve Güvenirlik"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Anket uygulamasında, hangi aşama verilerin değerlendirilmesi ile ilgili değildir?",
+      "secenekler": [
+        "A) Saha denetimi",
+        "B) Görüşmeci seçimi",
+        "C) Veri toplama",
+        "D) Raporlama"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "orta",
+      "konu": "Anket Aşamaları"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Anket uygulamasında soru sayısının artırılması, doğru yanıt alma olasılığını artırır. (Doğru/Yanlış)",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "orta",
+      "konu": "Soru Sayısı"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Faktör analizi için katılımcı sayısının hesaplanma yöntemini açıklayınız.",
+      "dogru_cevap": "Faktör analizi için katılımcı sayısı, ifade sayısının en az 5 ile çarpılması ile belirlenir. Örneğin, 20 ifade için en az 100 katılımcı gereklidir.",
+      "zorluk": "orta",
+      "konu": "Faktör Analizi"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Anket soruları hazırlanırken hangi faktör dikkate alınmalıdır?",
+      "secenekler": [
+        "A) Soruların uzunluğu",
+        "B) Katılımcıların yaşı",
+        "C) Puanlama ve değerlendirme",
+        "D) Soru sayısı"
+      ],
+      "dogru_cevap": "C",
+      "zorluk": "orta",
+      "konu": "Anket Hazırlama"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Anketin son halini vermeden önce hangi aşama gerçekleştirilmelidir?",
+      "secenekler": [
+        "A) Raporlama",
+        "B) Ön uygulama",
+        "C) Veri toplama",
+        "D) Saha denetimi"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "orta",
+      "konu": "Anket Aşamaları"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Bir ölçek geliştirilirken, daha önce yayımlanmış kaynaklardan izin alınmasına gerek yoktur. (Doğru/Yanlış)",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "zor",
+      "konu": "İzin Alma Süreci"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Anket uygulamasında dikkat edilmesi gereken etik kuralları açıklayınız.",
+      "dogru_cevap": "Anket uygulamasında dikkat edilmesi gereken etik kurallar arasında katılımcıların bilgilendirilmesi, rızalarının alınması, anonimliklerinin korunması ve verilerin güvenli bir şekilde saklanması yer alır.",
+      "zorluk": "zor",
+      "konu": "Etik Kurallar"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Anket soruları hazırlanırken hangi durumdan kaçınılmalıdır?",
+      "secenekler": [
+        "A) Açık uçlu sorular",
+        "B) Kapalı uçlu sorular",
+        "C) Yalnızca evet/hayır soruları",
+        "D) Çoktan seçmeli sorular"
+      ],
+      "dogru_cevap": "C",
+      "zorluk": "orta",
+      "konu": "Anket Hazırlama"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Anket uygulamasında hangi aşama en son gerçekleştirilir?",
+      "secenekler": [
+        "A) Saha denetimi",
+        "B) Veri toplama",
+        "C) Raporlama",
+        "D) Ön uygulama"
+      ],
+      "dogru_cevap": "C",
+      "zorluk": "orta",
+      "konu": "Anket Aşamaları"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Anket uygulamasında tüm katılımcıların aynı şekilde yanıt vermesi beklenir. (Doğru/Yanlış)",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "zor",
+      "konu": "Katılımcı Davranışı"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Anket sorularının amaca uygun olarak hazırlanmasının önemi nedir?",
+      "dogru_cevap": "Anket sorularının amaca uygun olarak hazırlanması, elde edilecek verilerin güvenilirliğini artırır ve araştırma sonuçlarının geçerliliğini sağlar.",
+      "zorluk": "orta",
+      "konu": "Anket Hazırlama"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Anket uygulamasında hangi durumlarda izin alınması zorunludur?",
+      "secenekler": [
+        "A) Her zaman",
+        "B) 18 yaşından küçükler için",
+        "C) Yalnızca özel durumlarda",
+        "D) Hiçbir zaman"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "kolay",
+      "konu": "İzin Alma Süreci"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Anketlerin geçerlik ve güvenirlik testleri hangi aşamada yapılır?",
+      "secenekler": [
+        "A) Anketin hazırlanmasında",
+        "B) Veri toplama aşamasında",
+        "C) Raporlama aşamasında",
+        "D) Ön uygulama aşamasında"
+      ],
+      "dogru_cevap": "D",
+      "zorluk": "orta",
+      "konu": "Geçerlik ve Güvenirlik"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Geçerlik ve güvenirlik ölçütlerinin ne anlama geldiğini açıklayınız.",
+      "dogru_cevap": "Geçerlik, bir ölçüm aracının gerçekten ölçmek istediği kavramı ne kadar doğru ölçtüğünü belirtirken, güvenirlik ise ölçüm sonuçlarının ne kadar tutarlı olduğunu ifade eder.",
+      "zorluk": "orta",
+      "konu": "Geçerlik ve Güvenirlik"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Nitel araştırmaların en belirgin özelliklerinden biri nedir?",
+      "secenekler": [
+        "A) Nicel veriler toplamak",
+        "B) Doğal ortamda inceleme yapmak",
+        "C) Hipotez belirlemek",
+        "D) Kısa süreli gözlem yapmak"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "kolay",
+      "konu": "Araştırmanın Özellikleri"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Nitel araştırmalarda araştırmacılar genellikle gözlemcidir. (Doğru/Yanlış)",
+      "dogru_cevap": "Doğru",
+      "zorluk": "kolay",
+      "konu": "Doğrudan veri toplama"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Nitel araştırmalarda zengin betimlemelerin yapılmasının önemi nedir?",
+      "dogru_cevap": "Zengin betimlemeler, araştırmacının olayları daha iyi anlamasına ve katılımcıların bakış açılarını daha iyi ifade etmesine yardımcı olur.",
+      "zorluk": "orta",
+      "konu": "Zengin Betimleme"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Nitel araştırmaların odaklandığı temel konu nedir?",
+      "secenekler": [
+        "A) Verilerin sayısal analizi",
+        "B) Davranışın nasıl ve neden ortaya çıktığı",
+        "C) Deneysel sonuçlar",
+        "D) İstatistiksel genellemeler"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "kolay",
+      "konu": "Araştırmanın Özellikleri"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Nitel araştırmalarda hipotezler kesin bir şekilde belirtilir. (Doğru/Yanlış)",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "orta",
+      "konu": "Tümevarımcı veri analizi"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Nitel araştırmalarda katılımcının bakış açısının önemi nedir?",
+      "dogru_cevap": "Katılımcının bakış açısı, olayların anlamını ve katılımcıların eylemlerini anlamak için kritiktir.",
+      "zorluk": "orta",
+      "konu": "Katılımcının Bakış Açısı"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Aşağıdakilerden hangisi nitel araştırmalarda kullanılan veri toplama yöntemlerinden biri değildir?",
+      "secenekler": [
+        "A) Gözlem",
+        "B) Anket",
+        "C) Görüşme",
+        "D) Günlük"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "orta",
+      "konu": "Doğrudan veri toplama"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Nitel araştırmalar, verilerin sayısal analizine odaklanmaktadır. (Doğru/Yanlış)",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "kolay",
+      "konu": "Araştırmanın Özellikleri"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Araştırma desenlerindeki esneklik, nitel araştırmaların hangi yönünü ifade eder?",
+      "dogru_cevap": "Araştırmacının araştırma sürecinde değişiklik yapabilmesi ve katılımcılara daha uygun hale getirebilmesidir.",
+      "zorluk": "zor",
+      "konu": "Araştırma Desenlerindeki Esneklik"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Nitel araştırmacıların verileri toplarken hangi yöntemi izlemeleri beklenir?",
+      "secenekler": [
+        "A) Kısa süreli gözlem",
+        "B) Uzun süreli ilişki kurma",
+        "C) Anket uygulama",
+        "D) Deney yapma"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "orta",
+      "konu": "Doğrudan veri toplama"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Nitel araştırmalarda katılımcının bakış açısı göz ardı edilir. (Doğru/Yanlış)",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "kolay",
+      "konu": "Katılımcının Bakış Açısı"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Nitel araştırmada tümevarımcı veri analizi nasıl işleyiş göstermektedir?",
+      "dogru_cevap": "Veriler toplandıktan sonra, bu veriler üzerinden genel çıkarımlar yapılarak sonuçlar elde edilir.",
+      "zorluk": "zor",
+      "konu": "Tümevarımcı Veri Analizi"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Nitel araştırmalarda hangi veri toplama aracı kullanılmaz?",
+      "secenekler": [
+        "A) Görüşmeler",
+        "B) Anketler",
+        "C) Saha notları",
+        "D) Ses kayıtları"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "orta",
+      "konu": "Doğrudan veri toplama"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Nitel araştırmalar, dışarıdan müdahaleye kapalıdır. (Doğru/Yanlış)",
+      "dogru_cevap": "Doğru",
+      "zorluk": "kolay",
+      "konu": "Araştırmanın Özellikleri"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Nitel araştırmalarda hangi tür veriler elde edilebilir? Örnek veriniz.",
+      "dogru_cevap": "Görüşme notları, saha notları, fotoğraflar, ses kayıtları gibi farklı veri türleri elde edilebilir.",
+      "zorluk": "orta",
+      "konu": "Zengin Betimleme"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Nitel araştırmalarda araştırmacının rolü nedir?",
+      "secenekler": [
+        "A) Tamamen nesnel olmak",
+        "B) Katılımcıların bakış açısını anlamak",
+        "C) Sadece veri toplamak",
+        "D) Hipotezleri test etmek"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "orta",
+      "konu": "Katılımcının Bakış Açısı"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Nitel araştırmalar, sadece belirli bir süre içinde yapılan gözlemlerle sınırlıdır. (Doğru/Yanlış)",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "orta",
+      "konu": "Araştırmanın Özellikleri"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Nitel araştırmaların nicel araştırmalardan farkı nedir?",
+      "dogru_cevap": "Nitel araştırmalar, verilerin sayısal analizine değil, davranışın nasıl ve neden ortaya çıktığına odaklanır.",
+      "zorluk": "zor",
+      "konu": "Araştırmanın Özellikleri"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Nitel araştırmalarda veri toplama sürecinde hangi yaklaşım benimsenir?",
+      "secenekler": [
+        "A) Anket yöntemi",
+        "B) Deneysel yöntem",
+        "C) Gözlem ve görüşme",
+        "D) İstatistiksel analiz"
+      ],
+      "dogru_cevap": "C",
+      "zorluk": "orta",
+      "konu": "Doğrudan veri toplama"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Nitel araştırmalar, araştırma sürecinde esneklik sunar. (Doğru/Yanlış)",
+      "dogru_cevap": "Doğru",
+      "zorluk": "kolay",
+      "konu": "Araştırma Desenlerindeki Esneklik"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Nitel araştırmalarda verilerin nasıl analiz edildiğini açıklayınız.",
+      "dogru_cevap": "Veriler toplandıktan sonra, belirli bir hipotez olmadan genellemeler yapmak için tümevarım yoluyla analiz edilir.",
+      "zorluk": "zor",
+      "konu": "Tümevarımcı Veri Analizi"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Aşağıdakilerden hangisi nitel araştırmaların bir özelliğidir?",
+      "secenekler": [
+        "A) Sayısal veriler toplamak",
+        "B) Uzun süreli gözlem yapmak",
+        "C) Kısa süreli deneyler yapmak",
+        "D) Hipotez belirlemek"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "kolay",
+      "konu": "Araştırmanın Özellikleri"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Nitel araştırmalarda katılımcıların önceden belirlenmiş bir bakış açısı vardır. (Doğru/Yanlış)",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "orta",
+      "konu": "Katılımcının Bakış Açısı"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Nitel araştırmalar sonucunda elde edilen verilerin nasıl bir anlam taşıdığını açıklayın.",
+      "dogru_cevap": "Elde edilen veriler, katılımcıların düşünce ve davranışlarının anlamını ortaya koyar.",
+      "zorluk": "zor",
+      "konu": "Zengin Betimleme"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Nitel araştırmalarda hangi tür veriler önemsiz kabul edilmez?",
+      "secenekler": [
+        "A) Kısa notlar",
+        "B) Anket sonuçları",
+        "C) Nicel veriler",
+        "D) İstatistiksel bulgular"
+      ],
+      "dogru_cevap": "A",
+      "zorluk": "orta",
+      "konu": "Zengin Betimleme"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Nitel araştırmalar, katılımcıların bakış açılarını anlamaya çalışır. (Doğru/Yanlış)",
+      "dogru_cevap": "Doğru",
+      "zorluk": "kolay",
+      "konu": "Katılımcının Bakış Açısı"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Nitel araştırmaların sonuçlarının nasıl kullanılabileceğini açıklayın.",
+      "dogru_cevap": "Elde edilen sonuçlar, katılımcıların deneyimlerini ve bakış açılarını anlamak için kullanılabilir ve sosyal bilimlerde teorilerin geliştirilmesine katkı sağlayabilir.",
+      "zorluk": "zor",
+      "konu": "Araştırmanın Özellikleri"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Aşağıdaki yöntemlerden hangisi nitel araştırmalarda yaygın olarak kullanılmaz?",
+      "secenekler": [
+        "A) Derinlemesine görüşme",
+        "B) Odak grup görüşmesi",
+        "C) Veri tabanı analizi",
+        "D) Katılımcı gözlem"
+      ],
+      "dogru_cevap": "C",
+      "zorluk": "orta",
+      "konu": "Doğrudan veri toplama"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Nitel araştırmalar, katılımcıların dışa vurdukları eylemleri göz ardı eder. (Doğru/Yanlış)",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "orta",
+      "konu": "Katılımcının Bakış Açısı"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Nitel araştırmalarda araştırmacının rolü neden önemlidir?",
+      "dogru_cevap": "Araştırmacı, katılımcılarla etkileşimde bulunarak daha derin ve anlamlı verilere ulaşabilir.",
+      "zorluk": "zor",
+      "konu": "Katılımcının Bakış Açısı"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Nitel araştırmalar, hangi tür verilerden faydalanır?",
+      "secenekler": [
+        "A) Nicel veriler",
+        "B) Sayısal analizler",
+        "C) Kalitatif veriler",
+        "D) Deneysel sonuçlar"
+      ],
+      "dogru_cevap": "C",
+      "zorluk": "kolay",
+      "konu": "Araştırmanın Özellikleri"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Nitel araştırmalarda araştırmacı tamamen nesneldir. (Doğru/Yanlış)",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "orta",
+      "konu": "Katılımcının Bakış Açısı"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Nitel araştırmaların sonuçları hangi alanlarda kullanılabilir? Açıklayınız.",
+      "dogru_cevap": "Sonuçlar, eğitim, sosyal bilimler, psikoloji gibi alanlarda katılımcıların deneyimlerini ve davranışlarını anlamak için kullanılabilir.",
+      "zorluk": "zor",
+      "konu": "Araştırmanın Özellikleri"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Nitel araştırmaların genel hedefi nedir?",
+      "secenekler": [
+        "A) Verileri sayısal olarak analiz etmek",
+        "B) Olayların anlamını anlamak",
+        "C) Deneysel sonuçlar elde etmek",
+        "D) Hipotezleri doğrulamak"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "orta",
+      "konu": "Araştırmanın Özellikleri"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Anket uygulama biçimleri arasında hangisi bulunmamaktadır?",
+      "secenekler": [
+        "A) Yüz yüze uygulama",
+        "B) Posta ile uygulama",
+        "C) Telefonla uygulama",
+        "D) Radyo ile uygulama"
+      ],
+      "dogru_cevap": "D",
+      "zorluk": "kolay",
+      "konu": "Anket Uygulama Biçimleri"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Anket sorularının geçerli ve güvenilir sonuçlar elde edebilmesi için hangi aşama kritik öneme sahiptir?",
+      "secenekler": [
+        "A) Veri analizi",
+        "B) Ön uygulama",
+        "C) Sonuç raporlama",
+        "D) Veri toplama"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "orta",
+      "konu": "Anket Geliştirme"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Anket soruları sadece bireylerin kişisel özelliklerini belirlemeyi amaçlar. ",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "kolay",
+      "konu": "Anket Soruları"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Chicago Okulu, Amerikan sosyolojisinin yükselişiyle bağlantılıdır.",
+      "dogru_cevap": "Doğru",
+      "zorluk": "kolay",
+      "konu": "Chicago Okulu"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Anketlerde geçerlilik ve güvenilirlik neden önemlidir?",
+      "dogru_cevap": "Geçerlilik, anketin ölçmek istediği kavramı ne kadar doğru ölçtüğünü, güvenilirlik ise ölçümlerin tutarlılığını ifade eder.",
+      "zorluk": "orta",
+      "konu": "Anket Geçerliliği ve Güvenilirliği"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Aşağıdaki ifadelerden hangisi Chicago Okulu'nu tanımlamaktadır?",
+      "secenekler": [
+        "A) Bireyci düşünceyi savunur.",
+        "B) Sosyal yapıları inceler.",
+        "C) Doğa bilimlerini temel alır.",
+        "D) Ekonomik faktörlere odaklanır."
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "orta",
+      "konu": "Chicago Okulu"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Anket uygulamalarında kullanılan Likert tipi ölçekler, katılımcının tutumunu ölçmek için kullanılır.",
+      "dogru_cevap": "Doğru",
+      "zorluk": "kolay",
+      "konu": "Likert Ölçekleri"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Aşağıdakilerden hangisi anket sorularının geçerliliğini ölçmek için kullanılan bir istatistiksel tekniktir?",
+      "secenekler": [
+        "A) Betimsel istatistik",
+        "B) Korelasyon analizi",
+        "C) T-test",
+        "D) Regresyon analizi"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "orta",
+      "konu": "Anket Geçerliliği"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Chicago Okulu'nun Amerikan sosyolojisine katkıları nelerdir?",
+      "dogru_cevap": "Chicago Okulu, şehir sosyolojisi, sosyal etkileşim ve toplumsal yapı üzerine önemli katkılarda bulunmuş, bireylerin sosyal çevreleriyle olan ilişkilerini incelemiştir.",
+      "zorluk": "zor",
+      "konu": "Chicago Okulu"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Geçerli bir anket, katılımcıların yalnızca kişisel bilgilerinin doğru olduğunu ölçer.",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "orta",
+      "konu": "Anket Geçerliliği"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Anketin son şeklinin verilmesi aşamasında hangi işlem yapılır?",
+      "secenekler": [
+        "A) Soruların gözden geçirilmesi",
+        "B) Sonuçların raporlanması",
+        "C) Katılımcıların seçimi",
+        "D) Veri toplama"
+      ],
+      "dogru_cevap": "A",
+      "zorluk": "kolay",
+      "konu": "Anket Geliştirme"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Anketlerde bağımsız soruların özelliklerini açıklayınız.",
+      "dogru_cevap": "Bağımsız sorular, bireylerin belli bir alana veya konuya ilişkin görüşlerini, davranışlarını ve bilgilerini ölçmek amacıyla tasarlanmış, tek başına anlaşılırlığı ve cevaplanabilirliği olan sorulardır.",
+      "zorluk": "orta",
+      "konu": "Anket Soruları"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Aşağıdaki hangi kavram, bireylerin iletişim kurma biçimlerini sorgular?",
+      "secenekler": [
+        "A) Toplum",
+        "B) Algı",
+        "C) İletişim",
+        "D) Birey"
+      ],
+      "dogru_cevap": "C",
+      "zorluk": "zor",
+      "konu": "Sosyoloji"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Chicago Okulu, bireylerin topluluk içindeki davranışlarını incelememektedir.",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "orta",
+      "konu": "Chicago Okulu"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Aşağıdaki anket uygulama biçimlerinden hangisi en eski yöntemlerden biridir?",
+      "secenekler": [
+        "A) Posta ile uygulama",
+        "B) Yüz yüze uygulama",
+        "C) Telefonla uygulama",
+        "D) Bilgisayarla uygulama"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "kolay",
+      "konu": "Anket Uygulama Biçimleri"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Anket uygulama biçimlerinin avantajlarını ve dezavantajlarını açıklayınız.",
+      "dogru_cevap": "Her bir uygulama biçiminin avantajları ve dezavantajları vardır. Örneğin, yüz yüze uygulama katılımcıyla doğrudan iletişim kurmayı sağlar ama zaman alıcıdır. Posta ile uygulama kolaydır ama dönüş oranı düşebilir.",
+      "zorluk": "zor",
+      "konu": "Anket Uygulama Biçimleri"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Anketlerde soruların geçerliliği, yalnızca anketin tasarım aşamasında önemlidir.",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "orta",
+      "konu": "Anket Geçerliliği"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Anketlerde tutum ve algı ölçen sorulara ne ad verilir?",
+      "secenekler": [
+        "A) Açık uçlu sorular",
+        "B) Kapalı uçlu sorular",
+        "C) Bağımsız sorular",
+        "D) Likert tipi sorular"
+      ],
+      "dogru_cevap": "D",
+      "zorluk": "orta",
+      "konu": "Anket Soruları"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Geçerli bir anket oluşturmak için hangi adımlar izlenmelidir?",
+      "dogru_cevap": "Anket taslağının hazırlanması, ön uygulama yapılması, soruların gözden geçirilmesi ve son şeklinin verilmesi gerekmektedir.",
+      "zorluk": "zor",
+      "konu": "Anket Geliştirme"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Chicago Okulu'nun araştırma konularından biri aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "A) Ekonomik faktörler",
+        "B) Bireylerin sosyal etkileşimleri",
+        "C) Fiziksel çevre",
+        "D) Doğa bilimleri"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "orta",
+      "konu": "Chicago Okulu"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Anket sorularının geçerli olması, ölçümün tutarlılığı ile ilgilidir.",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "zor",
+      "konu": "Anket Geçerliliği"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Aşağıdakilerden hangisi geçerli bir anketin özelliklerinden biri değildir?",
+      "secenekler": [
+        "A) Güvenilirlik",
+        "B) Anlaşılabilirlik",
+        "C) Kapsayıcılık",
+        "D) Zaman kısıtlaması"
+      ],
+      "dogru_cevap": "D",
+      "zorluk": "kolay",
+      "konu": "Anket Geçerliliği"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Anketlerde katılımcıların güvenini sağlamak için neler yapılabilir?",
+      "dogru_cevap": "Anketlerin anonim olması, katılımcıların verilerinin gizli tutulması ve anketin amacının net bir şekilde açıklanması gibi önlemler alınabilir.",
+      "zorluk": "orta",
+      "konu": "Anket Güveni"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Chicago Okulu, bireylerin toplumsal davranışlarını incelemek için deneysel yöntemler kullanır.",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "zor",
+      "konu": "Chicago Okulu"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Aşağıdakilerden hangisi anket tasarımında dikkat edilmesi gereken bir unsurdur?",
+      "secenekler": [
+        "A) Soruların karmaşıklığı",
+        "B) Soruların sıralaması",
+        "C) Anketin uzunluğu",
+        "D) Tüm seçenekler"
+      ],
+      "dogru_cevap": "D",
+      "zorluk": "orta",
+      "konu": "Anket Tasarımı"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Anket uygulamasında karşılaşılabilecek zorluklar nelerdir?",
+      "dogru_cevap": "Katılımcıların yanıt vermekte isteksiz olması, yanlış anlamalar, düşük yanıt oranları ve soruların yanıtlanmasında zorluklar gibi problemler yaşanabilir.",
+      "zorluk": "zor",
+      "konu": "Anket Uygulama Zorlukları"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Aşağıdakilerden hangisi anketlerin veri toplama aracı olarak kullanılmasının avantajlarından biridir?",
+      "secenekler": [
+        "A) Hızlı sonuç alma",
+        "B) Kişisel etkileşim",
+        "C) Yüksek maliyet",
+        "D) Düşük katılım"
+      ],
+      "dogru_cevap": "A",
+      "zorluk": "kolay",
+      "konu": "Anket Avantajları"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Anketlerde kapalı uçlu sorular, katılımcılara belirli şıklar sunar.",
+      "dogru_cevap": "Doğru",
+      "zorluk": "kolay",
+      "konu": "Anket Soruları"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Likert tipi ölçek nedir ve nasıl kullanılır?",
+      "dogru_cevap": "Likert tipi ölçek, katılımcıların belirli bir ifadeye katılımlarını ölçen, genellikle 5 veya 7 dereceli bir ölçek sistemidir. 'Kesinlikle katılıyorum' ile 'Kesinlikle katılmıyorum' arasında yer alır.",
+      "zorluk": "orta",
+      "konu": "Likert Ölçekleri"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Aşağıdaki hangisi anketlerin veri toplama yöntemlerinden biri değildir?",
+      "secenekler": [
+        "A) Yüz yüze",
+        "B) Online",
+        "C) Deneysel",
+        "D) Telefonla"
+      ],
+      "dogru_cevap": "C",
+      "zorluk": "zor",
+      "konu": "Anket Uygulama Yöntemleri"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Anket soruları, yalnızca ölçmek istenen konuya odaklanmalıdır.",
+      "dogru_cevap": "Doğru",
+      "zorluk": "orta",
+      "konu": "Anket Soruları"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Anket uygulamalarında katılımcıların motivasyonunu artırmak için ne gibi stratejiler izlenebilir?",
+      "dogru_cevap": "Katılımcılara anketin amaçlarını açıklamak, anketin kısa ve anlaşılır olmasını sağlamak ve katılımcılara teşvikler sunmak gibi stratejiler izlenebilir.",
+      "zorluk": "zor",
+      "konu": "Anket Motivasyonu"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Aşağıdaki ifadelerden hangisi anket sorularının güvenilirliğini artırmak için kullanılabilecek bir yöntemdir?",
+      "secenekler": [
+        "A) Soruları karmaşık hale getirmek",
+        "B) Ön uygulama yapmak",
+        "C) Tek tip soru formatı kullanmak",
+        "D) İlgisiz sorular eklemek"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "orta",
+      "konu": "Anket Güvenilirliği"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Anket uygulamalarında yüz yüze görüşme, katılımcıların soruları daha iyi anlamasını sağlar.",
+      "dogru_cevap": "Doğru",
+      "zorluk": "kolay",
+      "konu": "Anket Uygulama Biçimleri"
+    }
+  ]
+}

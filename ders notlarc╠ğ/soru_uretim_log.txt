@@ -1,0 +1,23 @@
+🎓 Hızlı Soru Üretici
+============================================================
+✓ Ders notları okundu (359155 karakter)
+✓ 5 parçaya bölündü
+
+Parça 1/5 işleniyor...
+  ✗ Hata: Error code: 401 - {'error': {'message': 'Incorrect API key provided: $(cat ..************************************************************d "). You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+Parça 2/5 işleniyor...
+  ✗ Hata: Error code: 401 - {'error': {'message': 'Incorrect API key provided: $(cat ..************************************************************d "). You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+Parça 3/5 işleniyor...
+  ✗ Hata: Error code: 401 - {'error': {'message': 'Incorrect API key provided: $(cat ..************************************************************d "). You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+Parça 4/5 işleniyor...
+  ✗ Hata: Error code: 401 - {'error': {'message': 'Incorrect API key provided: $(cat ..************************************************************d "). You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+Parça 5/5 işleniyor...
+  ✗ Hata: Error code: 401 - {'error': {'message': 'Incorrect API key provided: $(cat ..************************************************************d "). You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+
+============================================================
+✅ TAMAMLANDI! Toplam 0 soru üretildi
+
+📋 Dağılım:
+
+💾 Dosya: SORULAR.json
+============================================================

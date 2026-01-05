@@ -1,0 +1,860 @@
+{
+  "toplam_soru": 87,
+  "sorular": [
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Öğrenim düzeyine göre hangi grup bilgi tüketimi yapar?",
+      "secenekler": [
+        "A) Doktora",
+        "B) Lisans",
+        "C) Yüksek Lisans",
+        "D) Tümünü tüketir"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "kolay",
+      "konu": "Öğrenim Düzeyi"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Hangi akademik kadro bilgi üretimi yapar?",
+      "secenekler": [
+        "A) Öğretim Görevlisi",
+        "B) Araştırma Görevlisi",
+        "C) Profesör",
+        "D) Uzman"
+      ],
+      "dogru_cevap": "C",
+      "zorluk": "orta",
+      "konu": "Akademik Kadrolar"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Yüksek lisans eğitimi bilgi tüketimi ve üretimi sağlar. ",
+      "dogru_cevap": "Doğru",
+      "zorluk": "kolay",
+      "konu": "Bilgi Üretimi"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "İlköğretim düzeyi bilgi üretimi yapar.",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "kolay",
+      "konu": "Öğrenim Düzeyi"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Akademik personelin bilgi üretimindeki rolü nedir?",
+      "dogru_cevap": "Akademik personel, bilgi üretimi yaparak topluma katkı sağlar ve bilimsel gelişmelere yön verir.",
+      "zorluk": "orta",
+      "konu": "Bilgi Üretimi"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Aşağıdakilerden hangisi bilgi tüketimi ile ilişkilendirilmez?",
+      "secenekler": [
+        "A) Araştırma",
+        "B) Eğitim",
+        "C) Bilgiyi analiz etme",
+        "D) Bilgi toplama"
+      ],
+      "dogru_cevap": "A",
+      "zorluk": "orta",
+      "konu": "Bilgi Tüketimi"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Hangi araştırma türü, belirli bir konu üzerinde derinlemesine bilgi toplamak için kullanılır?",
+      "secenekler": [
+        "A) Anket",
+        "B) Deney",
+        "C) Vaka çalışması",
+        "D) Gözlem"
+      ],
+      "dogru_cevap": "C",
+      "zorluk": "zor",
+      "konu": "Araştırma Türleri"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Bilim ve yayın etiği, akademik araştırmalarda önemli bir yer tutar.",
+      "dogru_cevap": "Doğru",
+      "zorluk": "kolay",
+      "konu": "Bilim ve Yayın Etiği"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Araştırma aşamaları, yalnızca veri toplama sürecini kapsar.",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "orta",
+      "konu": "Araştırma Aşamaları"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Araştırmaların doğruluğunu etkileyen etmenler nelerdir?",
+      "dogru_cevap": "Araştırmanın tasarımı, örnekleme yöntemi, veri toplama araçları ve analiz yöntemleri.",
+      "zorluk": "zor",
+      "konu": "Araştırmanın Doğruluğunu Etkileyen Etmenler"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Aşağıdaki hangi terim araştırmalarda kullanılan değişken kavramını tanımlar?",
+      "secenekler": [
+        "A) Veriler",
+        "B) Değişkenler",
+        "C) Hipotez",
+        "D) Araştırma Sorusu"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "kolay",
+      "konu": "Değişken Kavramı"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Hangi araştırma türü, deneysel bir ortamda hipotezleri test etmek için kullanılır?",
+      "secenekler": [
+        "A) Tanımlayıcı Araştırma",
+        "B) Deneysel Araştırma",
+        "C) Nitel Araştırma",
+        "D) Nicel Araştırma"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "orta",
+      "konu": "Araştırma Türleri"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Yüksek lisans programları yalnızca bilgi tüketimi üzerine odaklanır.",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "orta",
+      "konu": "Lisans Üstü Eğitim"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Bilim felsefesi ve bilimsel araştırma arasındaki ilişkiyi açıklayınız.",
+      "dogru_cevap": "Bilim felsefesi, bilimsel araştırmanın temel prensiplerini ve yöntemlerini sorgulayan bir disiplindir; bu nedenle bilimsel araştırma, bilim felsefesi ile doğrudan ilişkilidir.",
+      "zorluk": "zor",
+      "konu": "Bilim ve Felsefe"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Araştırma aşamaları arasında hangisi yer almaz?",
+      "secenekler": [
+        "A) Hipotez oluşturma",
+        "B) Veri analizi",
+        "C) Yayın yapma",
+        "D) Veri toplama"
+      ],
+      "dogru_cevap": "C",
+      "zorluk": "orta",
+      "konu": "Araştırma Aşamaları"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Bilgi üretimi yalnızca akademik personelin sorumluluğudur.",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "orta",
+      "konu": "Bilgi Üretimi"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Veri kavramını tanımlayınız.",
+      "dogru_cevap": "Veri, bir araştırmada analiz edilen, ölçülen veya gözlemlenen nesnel gerçeklerdir.",
+      "zorluk": "kolay",
+      "konu": "Veri Kavramı"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Hangi kavram, bir araştırmada toplanan bilgilerin görsel sunumunu ifade eder?",
+      "secenekler": [
+        "A) Grafik",
+        "B) Tablo",
+        "C) İstatistik",
+        "D) Veri analizi"
+      ],
+      "dogru_cevap": "A",
+      "zorluk": "kolay",
+      "konu": "Tablo ve Grafik Bilgisi"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Aşağıdakilerden hangisi bilgi tüketimi ile en çok ilişkilidir?",
+      "secenekler": [
+        "A) Araştırma",
+        "B) Okuma",
+        "C) Yazma",
+        "D) Deney"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "kolay",
+      "konu": "Bilgi Tüketimi"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Araştırmalarda etik kurallar yoktur.",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "kolay",
+      "konu": "Bilim ve Yayın Etiği"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Bilimsel araştırmanın temel adımlarını sıralayınız.",
+      "dogru_cevap": "1. Problem tanımlama, 2. Hipotez oluşturma, 3. Veri toplama, 4. Veri analizi, 5. Sonuçların raporlanması.",
+      "zorluk": "orta",
+      "konu": "Araştırma Aşamaları"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Hangi araştırma türü, nitel veri toplamak için uygundur?",
+      "secenekler": [
+        "A) Anket",
+        "B) Görüşme",
+        "C) Deney",
+        "D) Gözlem"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "orta",
+      "konu": "Araştırma Türleri"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Aşağıdakilerden hangisi bilim ve yayın etiği ile ilgili değildir?",
+      "secenekler": [
+        "A) Plagiarizm",
+        "B) Dürüstlük",
+        "C) Yalan verme",
+        "D) Araştırma tasarımı"
+      ],
+      "dogru_cevap": "D",
+      "zorluk": "zor",
+      "konu": "Bilim ve Yayın Etiği"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Araştırma türleri yalnızca nicel verilere dayanır.",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "orta",
+      "konu": "Araştırma Türleri"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Bir araştırmada örnekleme neden önemlidir?",
+      "dogru_cevap": "Örnekleme, araştırmanın genel sonuçlarını temsil eden daha küçük bir grubun seçilmesini sağlar ve kaynakların etkin kullanımını sağlar.",
+      "zorluk": "zor",
+      "konu": "Örnekleme Yöntemleri"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Aşağıdaki hangi kavram, araştırmalarda değişkenin tanımını ifade eder?",
+      "secenekler": [
+        "A) Bağımlı Değişken",
+        "B) Bağımsız Değişken",
+        "C) Kontrol Değişkeni",
+        "D) Tümünü içerir"
+      ],
+      "dogru_cevap": "D",
+      "zorluk": "orta",
+      "konu": "Değişken Kavramı"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Hangi araştırma türü, hipotez test etmek için en yaygın kullanılan yöntemdir?",
+      "secenekler": [
+        "A) Nicel Araştırma",
+        "B) Nitel Araştırma",
+        "C) Deskriptif Araştırma",
+        "D) Vaka Çalışması"
+      ],
+      "dogru_cevap": "A",
+      "zorluk": "orta",
+      "konu": "Araştırma Türleri"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Bilgi üretimi, yalnızca yüksek lisans ve doktora düzeyinde gerçekleşir.",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "orta",
+      "konu": "Bilgi Üretimi"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Araştırma sürecinde karşılaşılabilecek olası hataları açıklayınız.",
+      "dogru_cevap": "Örnekleme hataları, veri toplama hataları, analiz hataları ve yorumlama hataları.",
+      "zorluk": "zor",
+      "konu": "Araştırmanın Doğruluğunu Etkileyen Etmenler"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Aşağıdakilerden hangisi bir araştırmanın doğruluğunu artırmak için kullanılan bir yöntem değildir?",
+      "secenekler": [
+        "A) Doğru örnekleme",
+        "B) Verilerin doğru analizi",
+        "C) Yanlış bilgi kullanımı",
+        "D) Etkili veri toplama"
+      ],
+      "dogru_cevap": "C",
+      "zorluk": "orta",
+      "konu": "Araştırmanın Doğruluğunu Etkileyen Etmenler"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Bilgi tüketimi ve üretimi, sadece akademik çevrelerde geçerlidir.",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "orta",
+      "konu": "Bilgi Tüketimi ve Üretimi"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Bir araştırma önerisi nasıl oluşturulur?",
+      "dogru_cevap": "Araştırma önerisi, araştırma sorusu, hipotez, metodoloji, örnekleme ve zaman çizelgesi ile oluşturulur.",
+      "zorluk": "zor",
+      "konu": "Araştırma Önerisi"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Hangi araştırma türü, bir olayın nedenlerini ve sonuçlarını anlamaya çalışır?",
+      "secenekler": [
+        "A) Tanımlayıcı Araştırma",
+        "B) Nitel Araştırma",
+        "C) Deneysel Araştırma",
+        "D) Analitik Araştırma"
+      ],
+      "dogru_cevap": "D",
+      "zorluk": "zor",
+      "konu": "Araştırma Türleri"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Araştırmaların sonuçlarının paylaşılması hangi aşamada yer alır?",
+      "secenekler": [
+        "A) Veri toplama",
+        "B) Veri analizi",
+        "C) Yayın yapma",
+        "D) Hipotez oluşturma"
+      ],
+      "dogru_cevap": "C",
+      "zorluk": "kolay",
+      "konu": "Araştırma Aşamaları"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Bilim ve yayın etiği, araştırmalarda sadece yasal zorunlulukları kapsar.",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "orta",
+      "konu": "Bilim ve Yayın Etiği"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Bir araştırma sürecinde etik kuralların önemi nedir?",
+      "dogru_cevap": "Etik kurallar, araştırmanın güvenilirliğini artırır, katılımcıların haklarını korur ve bilimsel topluluğun itibarını sağlamlaştırır.",
+      "zorluk": "zor",
+      "konu": "Etik Kurallar"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Bir makalede başka bir yazara ait kaynağın aktarım biçimi nasıl gösterilir?",
+      "secenekler": [
+        "A) (Yazar, Yıl)",
+        "B) (Yazar, Yıl; Aktaran: Yazar, Yıl)",
+        "C) (Yazar, Yıl, Sayfa)",
+        "D) (Yazar, Yıl: Sayfa)"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "kolay",
+      "konu": "Kaynak Gösterimi"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Metin içinde Türkçe yazılı bir kaynak gösterimi nasıl yapılmalıdır?",
+      "secenekler": [
+        "A) (Yazar, Yıl)",
+        "B) (Yazar ve diğerleri, Yıl)",
+        "C) (Yazar, Yıl: Sayfa)",
+        "D) (Yazar, Yıl; Yazar, Yıl)"
+      ],
+      "dogru_cevap": "C",
+      "zorluk": "orta",
+      "konu": "Kaynak Gösterimi"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Metin içinde aynı yazarın birden fazla eserine atıfta bulunulursa, kaynak dizininde tarihlerin yanına a, b eklenmelidir.",
+      "dogru_cevap": "Doğru",
+      "zorluk": "kolay",
+      "konu": "Kaynak Gösterimi"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Kaynak dizininde soyadların hangi sıraya göre sıralanması gerekmektedir?",
+      "dogru_cevap": "Soyadı alfabetik sırasına göre.",
+      "zorluk": "kolay",
+      "konu": "Kaynak Gösterimi"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Bir evren nedir?",
+      "secenekler": [
+        "A) Araştırma yapılması düşünülen yapının bütünü",
+        "B) Seçilen örneklerin toplamı",
+        "C) Deneysel sonuçların toplamı",
+        "D) Sadece sınırlı gruplar"
+      ],
+      "dogru_cevap": "A",
+      "zorluk": "kolay",
+      "konu": "Evren ve Örnekleme"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Örnekleme, bir evrenden temsil eden örnek seçme işlemidir.",
+      "dogru_cevap": "Doğru",
+      "zorluk": "kolay",
+      "konu": "Örnekleme"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Örnekleme yöntemleri arasında hangisi yer almaz?",
+      "secenekler": [
+        "A) Basit tesadüfi örnekleme",
+        "B) Katmanlı örnekleme",
+        "C) Sistematik örnekleme",
+        "D) Duyusal örnekleme"
+      ],
+      "dogru_cevap": "D",
+      "zorluk": "orta",
+      "konu": "Örnekleme Yöntemleri"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Kaynak dizininde bir kitabın çok farklı sayfalarından yararlanıldığında nasıl bir gösterim yapılmalıdır?",
+      "dogru_cevap": "Sayfa belirtilmemeli, sayfa metin içinde belirtilmelidir.",
+      "zorluk": "orta",
+      "konu": "Kaynak Gösterimi"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Metin içinde birkaç kaynağa birden atıfta bulunulursa, kaynaklar nasıl sıralanmalıdır?",
+      "secenekler": [
+        "A) Alfabetik sıraya göre",
+        "B) Tarih sırasına göre",
+        "C) Yayın yılına göre",
+        "D) Yazar adı sırasına göre"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "orta",
+      "konu": "Kaynak Gösterimi"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Bir makalede yazarın sadece ismi belirtilirse, o kaynak doğru bir şekilde gösterilmiş olur.",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "orta",
+      "konu": "Kaynak Gösterimi"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Kaynak dizininde aynı yılda yayınlanmış birden fazla kaynağın gösteriminde hangi işaret kullanılır?",
+      "dogru_cevap": "a, b işaretleri kullanılır.",
+      "zorluk": "orta",
+      "konu": "Kaynak Gösterimi"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Aşağıdakilerden hangisi evrenin özelliklerinden biri değildir?",
+      "secenekler": [
+        "A) Sınırlı olabilir",
+        "B) Sınırsız olabilir",
+        "C) Her yönüyle temsil etmeli",
+        "D) Büyük ya da küçük olabilir"
+      ],
+      "dogru_cevap": "C",
+      "zorluk": "zor",
+      "konu": "Evren"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Örneklemenin amacı nedir?",
+      "secenekler": [
+        "A) Araştırma sürecini hızlandırmak",
+        "B) Evrenden en iyi temsili sağlamak",
+        "C) Kaynakları azaltmak",
+        "D) Araştırma sürecini zorlaştırmak"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "orta",
+      "konu": "Örnekleme"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Örnek, evreni her yönüyle temsil etmeli ve evrenden seçilen küçük bir kısımdır.",
+      "dogru_cevap": "Doğru",
+      "zorluk": "kolay",
+      "konu": "Örnek"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Kaynaklar dizininde hangi bilgilerin verilmesi gerekmektedir?",
+      "secenekler": [
+        "A) Yazar adı ve tarih",
+        "B) Yazar adı, tarih, yayıncı",
+        "C) Yazar adı, tarih, yayıncı, sayfa numarası",
+        "D) Yazar adı, tarih, sayfa numarası"
+      ],
+      "dogru_cevap": "C",
+      "zorluk": "orta",
+      "konu": "Kaynak Gösterimi"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Metin içinde kaynağın belirli bir bölümüne atıfta bulunuluyorsa, ne yapılmalıdır?",
+      "dogru_cevap": "İlgili bölüm ya da sayfa aralığı kaynak dizininde gösterilmelidir.",
+      "zorluk": "orta",
+      "konu": "Kaynak Gösterimi"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Aşağıdakilerden hangisi kaynak gösterimi ile ilgili bir kural değildir?",
+      "secenekler": [
+        "A) Kaynaklar alfabetik sıralanmalıdır",
+        "B) Aynı yazarın eserleri tarih sırasına göre sıralanmalıdır",
+        "C) Metin içinde kaynak belirtilmelidir",
+        "D) Kaynaklar sadece yayın yılına göre sıralanmalıdır"
+      ],
+      "dogru_cevap": "D",
+      "zorluk": "zor",
+      "konu": "Kaynak Gösterimi"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Kaynak dizininde sayfa belirtilmesi gerekmiyorsa, bu durum metin içinde belirtilmelidir.",
+      "dogru_cevap": "Doğru",
+      "zorluk": "orta",
+      "konu": "Kaynak Gösterimi"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Aşağıdakilerden hangisi örnekleme türlerinden biri değildir?",
+      "secenekler": [
+        "A) Basit örnekleme",
+        "B) Katmanlı örnekleme",
+        "C) Tahmini örnekleme",
+        "D) Sistematik örnekleme"
+      ],
+      "dogru_cevap": "C",
+      "zorluk": "zor",
+      "konu": "Örnekleme Yöntemleri"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Kaynak dizininde yazılı metinlerin tamamı belirtilmelidir.",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "zor",
+      "konu": "Kaynak Gösterimi"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Kaynak gösteriminde bir eser birden fazla yazar içeriyorsa, nasıl bir gösterim yapılmalıdır?",
+      "dogru_cevap": "İlk yazarın soyadı yazılmalı, ardından 've ark.' ifadesi kullanılmalıdır.",
+      "zorluk": "orta",
+      "konu": "Kaynak Gösterimi"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Kaynaklar dizininde bir eserin sayfa aralığı gösteriliyorsa, hangi format kullanılmalıdır?",
+      "secenekler": [
+        "A) Sayfa aralığı belirtilmez",
+        "B) Sayfa aralığı belirtilir",
+        "C) Sadece ilk sayfa belirtilir",
+        "D) Sadece son sayfa belirtilir"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "orta",
+      "konu": "Kaynak Gösterimi"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Bir makalenin kaynak dizininde hangi bilgilerin verilmesi gerekir?",
+      "dogru_cevap": "Yazar adı, yıl, başlık, yayıncı, sayfa numarası.",
+      "zorluk": "orta",
+      "konu": "Kaynak Gösterimi"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Aşağıdakilerden hangisi kaynak gösteriminde geçerli bir format değildir?",
+      "secenekler": [
+        "A) (Yazar, Yıl)",
+        "B) (Yazar, Yıl: Sayfa)",
+        "C) (Yazar, Yıl; Diğer Yazar, Yıl)",
+        "D) (Yazar, Yıl; Yıl)"
+      ],
+      "dogru_cevap": "D",
+      "zorluk": "zor",
+      "konu": "Kaynak Gösterimi"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Kaynak gösteriminde yazarın adı belirtilmeden referans vermek yeterlidir.",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "orta",
+      "konu": "Kaynak Gösterimi"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Yazılı kaynaklarda kullanılan tarih sıralama kuralı nasıldır?",
+      "dogru_cevap": "Tarih sırasına göre sıralanmalıdır.",
+      "zorluk": "orta",
+      "konu": "Kaynak Gösterimi"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Örnekleme yöntemleri arasından hangisi en yaygın kullanılan yöntemdir?",
+      "secenekler": [
+        "A) Sistematik örnekleme",
+        "B) Basit tesadüfi örnekleme",
+        "C) Katmanlı örnekleme",
+        "D) Eşit dağıtım örnekleme"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "orta",
+      "konu": "Örnekleme Yöntemleri"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Aday Kalibrasyon Genel Değerlendirme Formu kaç ifadeden oluşmaktadır?",
+      "secenekler": [
+        "A) 50",
+        "B) 65",
+        "C) 70",
+        "D) 75"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "kolay",
+      "konu": "Kalibrasyon Genel Değerlendirme Formu"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Kapsam geçerliliği neyi belirlemeye yönelik yapılmaktadır?",
+      "secenekler": [
+        "A) Formun geçerliliğini",
+        "B) İfadelerin yeterliliğini",
+        "C) İfadelerin temsil yeteneğini",
+        "D) Uzman görüşlerini"
+      ],
+      "dogru_cevap": "C",
+      "zorluk": "orta",
+      "konu": "Kapsam Geçerliği"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Uzmanlar grubu kaç kişiden oluşmaktadır?",
+      "secenekler": [
+        "A) 8",
+        "B) 9",
+        "C) 10",
+        "D) 12"
+      ],
+      "dogru_cevap": "C",
+      "zorluk": "kolay",
+      "konu": "Uzmanlar Grubu"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Kalibrasyon Genel Değerlendirme Formu yalnızca olumlu ifadeler içermektedir.",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "orta",
+      "konu": "İfade Havuzu"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Yüzey geçerliliği, formun kalibrasyon yapısını değerlendirebilme yeteneğini inceler.",
+      "dogru_cevap": "Doğru",
+      "zorluk": "orta",
+      "konu": "Yüzey Geçerliği"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Lawshe Tekniği, kapsam geçerlilik oranlarını belirlemek için kullanılır.",
+      "dogru_cevap": "Doğru",
+      "zorluk": "kolay",
+      "konu": "Kapsam Geçerliği"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Kalibrasyon Genel Değerlendirme Formunun geçerlilik analizi aşamasında hangi dört tür geçerlilik incelenmiştir?",
+      "dogru_cevap": "Kapsam Geçerliği, Yüzey Geçerliği, Ölçüt Geçerliği, Yapı Geçerliği",
+      "zorluk": "orta",
+      "konu": "Geçerlilik Analizi"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Kalibrasyon Genel Değerlendirme Formunda belirlenen en küçük geçerlilik oranı nedir?",
+      "secenekler": [
+        "A) 0.50",
+        "B) 0.60",
+        "C) 0.65",
+        "D) 0.70"
+      ],
+      "dogru_cevap": "C",
+      "zorluk": "orta",
+      "konu": "Geçerlik Oranı"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Yüzey geçerliliği hangi iki başlık altında değerlendirilmiştir?",
+      "secenekler": [
+        "A) Anlaşılabilirlik ve ifade yönü",
+        "B) Uygunluk ve geçerlilik",
+        "C) Ölçüt ve yapı",
+        "D) Kapsam ve yüzey"
+      ],
+      "dogru_cevap": "A",
+      "zorluk": "zor",
+      "konu": "Yüzey Geçerliği"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Uzman görüşlerine sunulmak üzere hazırlanan formdaki ifadelerin sayısı kaçtan kaça indirilmiştir?",
+      "dogru_cevap": "65'ten 59'a",
+      "zorluk": "orta",
+      "konu": "İfade Düzenleme"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Tıbbi Cihaz Kalibrasyon Genel Değerlendirme Formu hangi tür uzmanları içermektedir?",
+      "secenekler": [
+        "A) IT uzmanları",
+        "B) Biyomedikal mühendisleri",
+        "C) Ekonomistler",
+        "D) Eğitim bilimciler"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "kolay",
+      "konu": "Uzmanlar Grubu"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Geçerlilik analizi aşamasında yalnızca kapsam geçerliliği incelenir.",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "orta",
+      "konu": "Geçerlilik Analizi"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Kapsam geçerliği ile ilgili hangi teknik kullanılmıştır?",
+      "dogru_cevap": "Lawshe Tekniği",
+      "zorluk": "zor",
+      "konu": "Kapsam Geçerliği"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Formda yer alacak ifadelerin, değerlendirilecek alanı temsil etmesi hangi geçerlilik türü ile belirlenir?",
+      "secenekler": [
+        "A) Yüzey Geçerliği",
+        "B) Kapsam Geçerliği",
+        "C) Yapı Geçerliği",
+        "D) Ölçüt Geçerliği"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "orta",
+      "konu": "Kapsam Geçerliği"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Kalibrasyon genel değerlendirme formunun geçerlilik analizi aşamasında hangi tür geçerlilik incelenmez?",
+      "secenekler": [
+        "A) Yapı Geçerliği",
+        "B) Anlam Geçerliği",
+        "C) Kapsam Geçerliği",
+        "D) Yüzey Geçerliği"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "zor",
+      "konu": "Geçerlilik Analizi"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Uzman değerlendirme formu, hangi formdan dönüştürülerek oluşturulmuştur?",
+      "dogru_cevap": "Aday Kalibrasyon Genel Değerlendirme Formu",
+      "zorluk": "orta",
+      "konu": "Uzman Değerlendirme Formu"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Kalibrasyon genel değerlendirme formu hangi uzmanlık alanlarından kişilerle değerlendirilmiştir?",
+      "secenekler": [
+        "A) Psikoloji ve mühendislik",
+        "B) Sağlık yönetimi ve mühendislik",
+        "C) Eğitim ve sosyal bilimler",
+        "D) Ekonomi ve maliye"
+      ],
+      "dogru_cevap": "B",
+      "zorluk": "orta",
+      "konu": "Uzmanlar Grubu"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Uzmanlar değerlendirme formunda yalnızca kendi alanlarıyla ilgili görüş bildirmek zorundadır.",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "zor",
+      "konu": "Uzman Görüşleri"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Geçerlilik analizi sürecinde hangi madde düzeltme işlemleri yapılmamıştır?",
+      "secenekler": [
+        "A) İfadelerin düzenlenmesi",
+        "B) Anlam belirsizlikleri",
+        "C) İfade yönlü düzeltmeler",
+        "D) Geçerlilik oranı hesaplaması"
+      ],
+      "dogru_cevap": "D",
+      "zorluk": "zor",
+      "konu": "Geçerlilik Analizi"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Kalibrasyon genel değerlendirme formunun hangi aşamasında uzman görüşlerine başvurulmaktadır?",
+      "dogru_cevap": "Formun hazırlanması aşamasında",
+      "zorluk": "orta",
+      "konu": "Uzman Görüşleri"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Tıbbi Cihaz Kalibrasyon Genel Değerlendirme Formu hangi alanda uzman kişilerden oluşmaktadır?",
+      "secenekler": [
+        "A) Eğitim",
+        "B) Psikoloji",
+        "C) Mühendislik",
+        "D) Sağlık Yönetimi"
+      ],
+      "dogru_cevap": "C",
+      "zorluk": "kolay",
+      "konu": "Uzmanlar Grubu"
+    },
+    {
+      "tip": "dogru_yanlis",
+      "soru": "Tıbbi cihaz kalibrasyonu ile ilgili formda yer alan ifadeler yalnızca olumlu niteliktedir.",
+      "dogru_cevap": "Yanlış",
+      "zorluk": "orta",
+      "konu": "İfade Havuzu"
+    },
+    {
+      "tip": "coktan_secmeli",
+      "soru": "Kalibrasyon genel değerlendirme formunun geçerlilik analizi hangi tür geçerlilikler üzerinden yapılmıştır?",
+      "secenekler": [
+        "A) Sadece kapsam geçerliliği",
+        "B) Kapsam ve yüzey geçerliliği",
+        "C) Kapsam, yüzey, ölçüt ve yapı geçerliliği",
+        "D) Sadece yapı geçerliliği"
+      ],
+      "dogru_cevap": "C",
+      "zorluk": "orta",
+      "konu": "Geçerlilik Analizi"
+    },
+    {
+      "tip": "acik_uclu",
+      "soru": "Kalibrasyon formunun geçerliliğini belirlemek için hangi oran hesaplanmıştır?",
+      "dogru_cevap": "Kapsam Geçerlilik Oranları (KGO)",
+      "zorluk": "zor",
+      "konu": "Geçerlik Oranı"
+    }
+  ]
+}

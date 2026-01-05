@@ -1,0 +1,176 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mongodb"
+  url      = env("DATABASE_URL")
+}
+
+model accounts {
+  id                String @id @default(auto()) @map("_id") @db.ObjectId
+  provider          Json?
+  providerAccountId Json?
+
+  @@unique([provider, providerAccountId])
+}
+
+model analytics {
+  id          String   @id @default(auto()) @map("_id") @db.ObjectId
+  userId      String   @db.ObjectId
+  toolName    String
+  tokensUsed  BigInt
+  cost        Float
+  sessionData String?
+  createdAt   DateTime @default(now()) @db.Date
+}
+
+model answers {
+  id         String   @id @default(auto()) @map("_id") @db.ObjectId
+  attemptId  String   @db.ObjectId
+  questionId String   @db.ObjectId
+  userAnswer String
+  isCorrect  Boolean?
+  points     Float
+  aiScore    Float?
+  aiFeedback String?
+  createdAt  DateTime @default(now()) @db.Date
+  updatedAt  DateTime @updatedAt @db.Date
+}
+
+model courses {
+  id          String    @id @default(auto()) @map("_id") @db.ObjectId
+  title       String
+  description String
+  slug        String    @unique
+  order       BigInt
+  isActive    Boolean   @default(true)
+  createdAt   DateTime  @default(now()) @db.Date
+  updatedAt   DateTime  @updatedAt @db.Date
+  quizzes     quizzes[]
+}
+
+model learning_patterns {
+  id              String   @id @default(auto()) @map("_id") @db.ObjectId
+  userId          String   @unique @db.ObjectId
+  user            users    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  strengths       String?
+  weaknesses      String?
+  recommendations String?
+  patternData     String?
+  preferredHours  String?
+  learningSpeed   BigInt?
+  lastAnalyzedAt  DateTime? @db.Date
+  createdAt       DateTime @default(now()) @db.Date
+  updatedAt       DateTime @updatedAt @db.Date
+}
+
+model news_articles {
+  id          String   @id @default(auto()) @map("_id") @db.ObjectId
+  userId      String   @db.ObjectId
+  user        users    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  title       String
+  content     String
+  aiScore     BigInt?
+  feedback    String?
+  status      String   @default("draft")
+  creditsUsed BigInt   @default(0)
+  createdAt   DateTime @default(now()) @db.Date
+  updatedAt   DateTime @updatedAt @db.Date
+}
+
+model portfolios {
+  id           String   @id @default(auto()) @map("_id") @db.ObjectId
+  userId       String   @unique @db.ObjectId
+  user         users    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  slug         String?  @unique
+  works        String?
+  achievements String?
+  skills       String?
+  isPublic     Boolean  @default(false)
+  createdAt    DateTime @default(now()) @db.Date
+  updatedAt    DateTime @updatedAt @db.Date
+}
+
+model questions {
+  id            String   @id @default(auto()) @map("_id") @db.ObjectId
+  quizId        String   @db.ObjectId
+  quiz          quizzes  @relation(fields: [quizId], references: [id], onDelete: Cascade)
+  question      String
+  type          String
+  options       String?
+  correctAnswer String?
+  exampleAnswer String?
+  points        BigInt   @default(10)
+  order         BigInt
+  createdAt     DateTime @default(now()) @db.Date
+  updatedAt     DateTime @updatedAt @db.Date
+}
+
+model quiz_attempts {
+  id          String    @id @default(auto()) @map("_id") @db.ObjectId
+  userId      String    @db.ObjectId
+  user        users     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  quizId      String    @db.ObjectId
+  quiz        quizzes   @relation(fields: [quizId], references: [id], onDelete: Cascade)
+  score       Float     @default(0)
+  totalPoints BigInt    @default(0)
+  completedAt DateTime? @db.Date
+  createdAt   DateTime  @default(now()) @db.Date
+  updatedAt   DateTime  @updatedAt @db.Date
+}
+
+model quizzes {
+  id          String          @id @default(auto()) @map("_id") @db.ObjectId
+  courseId    String          @db.ObjectId
+  course      courses         @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  title       String
+  description String
+  order       BigInt
+  isActive    Boolean         @default(true)
+  createdAt   DateTime        @default(now()) @db.Date
+  updatedAt   DateTime        @updatedAt @db.Date
+  questions   questions[]
+  attempts    quiz_attempts[]
+}
+
+model sessions {
+  id           String @id @default(auto()) @map("_id") @db.ObjectId
+  sessionToken Json?  @unique
+}
+
+model user_profiles {
+  id               String   @id @default(auto()) @map("_id") @db.ObjectId
+  userId           String   @unique @db.ObjectId
+  user             users    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  interests        String?
+  goals            String?
+  learningStyle    String?
+  preferredTopics  String?
+  visualLearner    Boolean  @default(false)
+  auditoryLearner  Boolean  @default(false)
+  practicalLearner Boolean  @default(false)
+  theoreticalFocus Boolean  @default(false)
+  bio              String?
+  phone            String?
+  createdAt        DateTime @default(now()) @db.Date
+  updatedAt        DateTime @updatedAt @db.Date
+}
+
+model users {
+  id            String             @id @default(auto()) @map("_id") @db.ObjectId
+  email         String             @unique
+  name          String
+  password      String
+  studentNumber String             @unique
+  semester      BigInt             @default(1)
+  role          String             @default("student")
+  credits       BigInt             @default(100)
+  createdAt     DateTime           @default(now()) @db.Date
+  updatedAt     DateTime           @updatedAt @db.Date
+  profile       user_profiles?
+  pattern       learning_patterns?
+  articles      news_articles[]
+  portfolio     portfolios?
+  quizAttempts  quiz_attempts[]
+}
