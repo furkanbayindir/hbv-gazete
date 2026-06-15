@@ -10,7 +10,11 @@ const registerSchema = z.object({
   password: z.string().min(6, 'Şifre en az 6 karakter olmalı'),
   studentNumber: z.string().min(5, 'Öğrenci numarası geçersiz'),
   semester: z.preprocess(
-    (a) => (a === null || a === undefined || a === '' ? null : parseInt(z.string().parse(a), 10)),
+    (a) => {
+      if (a === null || a === undefined || a === '') return null
+      const n = typeof a === 'number' ? a : parseInt(String(a), 10)
+      return Number.isNaN(n) ? null : n
+    },
     z.number().min(1, 'Sınıf 1 ile 8 arasında olmalı').max(8, 'Sınıf 1 ile 8 arasında olmalı').nullable()
   ).optional(),
 })

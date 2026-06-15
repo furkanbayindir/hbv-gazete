@@ -55,6 +55,11 @@ export default function QuizPage({ params }: { params: Promise<{ courseSlug: str
         const res = await fetch(`/api/academy/quiz/${resolvedParams.quizId}`)
         if (!res.ok) throw new Error('Quiz yüklenemedi')
         const data = await res.json()
+        // Soru tipleri DB'de küçük harf (multiple_choice) saklanır; arayüz büyük harf bekler.
+        data.questions = (data.questions ?? []).map((q: Question) => ({
+          ...q,
+          type: String(q.type).toUpperCase() as Question['type'],
+        }))
         setQuiz(data)
       } catch (error) {
         console.error('Quiz yükleme hatası:', error)
