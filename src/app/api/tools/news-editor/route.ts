@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server'
 import { getServerSession } from 'next-auth'
 import { authOptions } from '@/lib/auth'
 import { prisma } from '@/lib/prisma'
+import { semesterLabel } from '@/lib/semester'
 import { openai } from '@/lib/openai'
 
 const CREDIT_COST = 3
@@ -131,7 +132,7 @@ Her kriter için:
   * Örnek: "Başlık uzun" → "'X Bakanı Y açıkladı' şeklinde kısaltılabilir"
   * Örnek: "5N1K'da 'neden' eksik" → "İkinci paragrafa 'Bu karar, ...' cümlesiyle neden bilgisi eklenebilir"
 
-ÖĞRENCİ SEVİYESİ: ${user.semester}. Sınıf
+ÖĞRENCİ SEVİYESİ: ${semesterLabel(user.semester)}
 
 ÖZEL KONTROLLER:
 ✓ Başlık 50 karakteri geçiyor mu? (Geçerse puan kır)

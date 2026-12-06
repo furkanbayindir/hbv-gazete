@@ -3,6 +3,8 @@ import { redirect } from 'next/navigation'
 import { authOptions } from '@/lib/auth'
 import { prisma } from '@/lib/prisma'
 import DashboardNav from '@/components/dashboard/DashboardNav'
+import { SemesterReminder } from '@/components/dashboard/SemesterReminder'
+import { needsSemesterUpdate } from '@/lib/semester'
 
 export default async function DashboardLayout({
   children,
@@ -15,36 +17,42 @@ export default async function DashboardLayout({
     redirect('/login')
   }
 
-  // Veritabanından güncel kredi bilgisini al (hata durumunda session'dan kullan)
-  let user = null
+  // Ad, sınıf, kredi ve rol oturum çerezinde eski kalabilir; veritabanından tazele
+  // (hata durumunda oturumdaki değerler kullanılır).
+  let user: {
+    name: string
+    semester: bigint
+    semesterUpdatedAt: Date | null
+    credits: bigint
+    role: string
+  } | null = null
   try {
-    // 3 saniye timeout ile database sorgusu
     user = await Promise.race([
       prisma.users.findUnique({
         where: { id: session.user.id },
-        select: { credits: true },
+        select: { name: true, semester: true, semesterUpdatedAt: true, credits: true, role: true },
       }),
-      new Promise<null>((_, reject) => 
+      new Promise<null>((_, reject) =>
         setTimeout(() => reject(new Error('Database timeout')), 3000)
-      )
-    ]) as any
-  } catch (error) {
+      ),
+    ])
+  } catch {
     console.warn('Database connection failed, using session data')
   }
 
-  // Session'daki krediyi güncel değerle değiştir
-  const sessionWithUpdatedCredits = {
-    ...session,
-    user: {
-      ...session.user,
-      credits: user?.credits ?? session.user.credits,
-    },
+  const navUser = {
+    name: user?.name ?? session.user.name ?? '',
+    semester: Number(user?.semester ?? session.user.semester ?? 1),
+    credits: Number(user?.credits ?? session.user.credits ?? 0),
+    isAdmin: user?.role === 'admin',
   }
+  const showSemesterReminder = user ? needsSemesterUpdate(user.semester, user.semesterUpdatedAt) : false
 
   return (
     <div className="min-h-screen bg-gray-50 dark:bg-gray-950">
-      <DashboardNav session={sessionWithUpdatedCredits} />
+      <DashboardNav user={navUser} />
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        {showSemesterReminder && <SemesterReminder current={navUser.semester} />}
         {children}
       </main>
     </div>

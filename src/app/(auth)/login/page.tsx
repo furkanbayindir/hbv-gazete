@@ -39,14 +39,8 @@ export default function LoginPage() {
         if (errorMessage.includes('bağlantı') || errorMessage.includes('timeout') || errorMessage.includes('MongoDB')) {
           setError('Veritabanı bağlantısı kurulamadı. Lütfen internet bağlantınızı kontrol edin veya daha sonra tekrar deneyin.')
           toast.error('Veritabanı bağlantı hatası!')
-        } else if (errorMessage.includes('bulunamadı')) {
-          setError('Bu email ile kayıtlı kullanıcı bulunamadı.')
-          toast.error('Kullanıcı bulunamadı!')
-        } else if (errorMessage.includes('şifre')) {
-          setError('Şifre hatalı. Lütfen tekrar deneyin.')
-          toast.error('Şifre hatalı!')
         } else {
-        setError('Email veya şifre hatalı')
+          setError('E-posta veya şifre hatalı.')
           toast.error('Giriş başarısız!')
         }
       } else {

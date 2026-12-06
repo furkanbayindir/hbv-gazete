@@ -164,6 +164,7 @@ model users {
   password      String
   studentNumber String             @unique
   semester      BigInt             @default(1)
+  semesterUpdatedAt DateTime?        @db.Date
   role          String             @default("student")
   credits       BigInt             @default(500)
   createdAt     DateTime           @default(now()) @db.Date

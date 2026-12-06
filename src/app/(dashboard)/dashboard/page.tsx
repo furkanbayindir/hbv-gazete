@@ -11,6 +11,7 @@ import {
   Target,
 } from 'lucide-react'
 import { TOOLS, TOOL_COLOR_CLASSES } from '@/lib/tools'
+import { semesterLabel } from '@/lib/semester'
 
 export default async function DashboardPage() {
   const session = await getServerSession(authOptions)
@@ -49,7 +50,7 @@ export default async function DashboardPage() {
       id: session.user.id,
       email: session.user.email,
       name: session.user.name,
-      semester: session.user.semester || 1,
+      semester: session.user.semester ?? 1,
       credits: session.user.credits || 500,
       profile: null,
       pattern: null,
@@ -60,7 +61,7 @@ export default async function DashboardPage() {
 
   // BigInt değerlerini Number'a dönüştür
   const userCredits = Number(user?.credits || 0)
-  const userSemester = Number(user?.semester || 1)
+  const userSemester = semesterLabel(user?.semester ?? 1)
   const articleCount = Number(user?._count?.articles || 0)
 
   const interests = user?.profile?.interests
@@ -79,7 +80,7 @@ export default async function DashboardPage() {
           Hoş Geldin, {session.user.name}! 👋
         </h1>
         <p className="text-blue-100">
-          {userSemester}. sınıf öğrencisi • {userCredits} kredi kaldı
+          {userSemester} • {userCredits} kredi kaldı
         </p>
       </div>
 
@@ -115,7 +116,7 @@ export default async function DashboardPage() {
             <TrendingUp className="h-4 w-4 text-muted-foreground" />
           </CardHeader>
           <CardContent>
-            <div className="text-2xl font-bold">{userSemester}. Sınıf</div>
+            <div className="text-2xl font-bold">{userSemester}</div>
             <p className="text-xs text-muted-foreground mt-1">Gazetecilik Bölümü</p>
           </CardContent>
         </Card>

@@ -2,12 +2,13 @@ import { NextResponse } from 'next/server'
 import { prisma } from '@/lib/prisma'
 import bcrypt from 'bcryptjs'
 import { z } from 'zod'
+import { MAX_SEMESTER, MIN_SEMESTER } from '@/lib/semester'
 import { PrismaClientKnownRequestError } from '@prisma/client/runtime/library'
 
 const registerSchema = z.object({
   email: z.string().email('Geçerli bir email adresi giriniz'),
   name: z.string().min(2, 'İsim en az 2 karakter olmalı'),
-  password: z.string().min(6, 'Şifre en az 6 karakter olmalı'),
+  password: z.string().min(8, 'Şifre en az 8 karakter olmalı'),
   studentNumber: z.string().min(5, 'Öğrenci numarası geçersiz'),
   semester: z.preprocess(
     (a) => {
@@ -15,7 +16,7 @@ const registerSchema = z.object({
       const n = typeof a === 'number' ? a : parseInt(String(a), 10)
       return Number.isNaN(n) ? null : n
     },
-    z.number().min(1, 'Sınıf 1 ile 8 arasında olmalı').max(8, 'Sınıf 1 ile 8 arasında olmalı').nullable()
+    z.number().int().min(MIN_SEMESTER, 'Geçersiz sınıf').max(MAX_SEMESTER, 'Geçersiz sınıf').nullable()
   ).optional(),
 })
 
@@ -54,6 +55,7 @@ export async function POST(req: Request) {
         password: hashedPassword,
         studentNumber: validatedData.studentNumber,
         semester: validatedData.semester ?? 1, // Varsayılan 1. sınıf
+        semesterUpdatedAt: new Date(),
         credits: 500, // Başlangıç kredisi
       },
     })

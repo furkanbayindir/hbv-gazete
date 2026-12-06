@@ -8,9 +8,14 @@ import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 import { Textarea } from '@/components/ui/textarea'
 import { User, Mail, BookOpen, Award, TrendingUp, Edit, Save, RefreshCw, AlertTriangle } from 'lucide-react'
+import { useRouter } from 'next/navigation'
+import { toast } from 'sonner'
+import { SEMESTER_OPTIONS, semesterLabel } from '@/lib/semester'
+import { PasswordChangeCard } from '@/components/dashboard/PasswordChangeCard'
 
 export default function ProfilePage() {
   const { data: session } = useSession()
+  const router = useRouter()
   const [isEditing, setIsEditing] = useState(false)
   const [isSaving, setIsSaving] = useState(false)
   const [isLoading, setIsLoading] = useState(true)
@@ -21,6 +26,7 @@ export default function ProfilePage() {
     email: '',
     bio: '',
     phone: '',
+    semester: '1',
   })
 
   useEffect(() => {
@@ -46,6 +52,7 @@ export default function ProfilePage() {
         email: data.email || '',
         bio: data.profile?.bio || '',
         phone: data.profile?.phone || '',
+        semester: String(data.semester ?? 1),
       })
     } catch (err: any) {
       console.error('Profil yüklenemedi:', err)
@@ -64,12 +71,18 @@ export default function ProfilePage() {
         body: JSON.stringify(formData),
       })
 
-      if (res.ok) {
-        await fetchUserData()
-        setIsEditing(false)
+      const data = await res.json().catch(() => ({}))
+      if (!res.ok) {
+        toast.error(data.error || 'Profil güncellenemedi')
+        return
       }
+      await fetchUserData()
+      setIsEditing(false)
+      toast.success('Profil güncellendi')
+      router.refresh() // üst menüdeki ad/sınıf bilgisini yenile
     } catch (err) {
       console.error('Kayıt başarısız:', err)
+      toast.error('Profil güncellenemedi')
     } finally {
       setIsSaving(false)
     }
@@ -189,6 +202,25 @@ export default function ProfilePage() {
             </div>
           </div>
 
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div className="space-y-2">
+              <Label htmlFor="semester">Sınıf</Label>
+              <select
+                id="semester"
+                value={formData.semester}
+                onChange={(e) => setFormData({ ...formData, semester: e.target.value })}
+                disabled={!isEditing}
+                className="border-input dark:bg-input/30 h-9 w-full rounded-md border bg-transparent px-3 text-sm shadow-xs outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] disabled:cursor-not-allowed disabled:opacity-50"
+              >
+                {SEMESTER_OPTIONS.map((o) => (
+                  <option key={o.value} value={o.value}>
+                    {o.label}
+                  </option>
+                ))}
+              </select>
+            </div>
+          </div>
+
           <div className="space-y-2">
             <Label htmlFor="bio">Biyografi</Label>
             <Textarea
@@ -212,7 +244,7 @@ export default function ProfilePage() {
           <CardContent>
             <div className="flex items-center gap-2">
               <BookOpen className="h-5 w-5 text-blue-600 dark:text-blue-400" />
-              <span className="text-2xl font-bold">{user.semester}. Sınıf</span>
+              <span className="text-2xl font-bold">{semesterLabel(user.semester)}</span>
             </div>
           </CardContent>
         </Card>
@@ -310,6 +342,8 @@ export default function ProfilePage() {
         </Card>
       )}
 
+      <PasswordChangeCard />
+
       {/* Hesap Bilgileri */}
       <Card className="border-border">
         <CardHeader>
@@ -333,6 +367,7 @@ export default function ProfilePage() {
                 email: user.email || '',
                 bio: user.profile?.bio || '',
                 phone: user.profile?.phone || '',
+                semester: String(user.semester ?? 1),
               })
             }}
           >

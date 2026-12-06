@@ -16,7 +16,9 @@ import {
   Coins,
   Sun,
   Moon,
+  ShieldCheck,
 } from 'lucide-react'
+import { semesterLabel } from '@/lib/semester'
 
 const navItems = [
   { href: '/dashboard', label: 'Ana Sayfa', icon: Home },
@@ -25,10 +27,20 @@ const navItems = [
   { href: '/dashboard/profile', label: 'Profil', icon: User },
 ]
 
-export default function DashboardNav({ session }: { session: { user: { id: string; name: string; email: string; semester: number; credits: number } } }) {
+export interface NavUser {
+  name: string
+  semester: number
+  credits: number
+  isAdmin: boolean
+}
+
+export default function DashboardNav({ user }: { user: NavUser }) {
   const pathname = usePathname()
+  const items = user.isAdmin
+    ? [...navItems, { href: '/dashboard/admin', label: 'Yönetim', icon: ShieldCheck }]
+    : navItems
   const { theme, setTheme, resolvedTheme } = useTheme()
-  const [currentCredits, setCurrentCredits] = useState(session.user.credits)
+  const [currentCredits, setCurrentCredits] = useState(user.credits)
 
   // Kredi güncellemesini dinle - sayfa değiştiğinde veya focus olduğunda güncelle
   useEffect(() => {
@@ -80,7 +92,7 @@ export default function DashboardNav({ session }: { session: { user: { id: strin
             </Link>
 
             <div className="hidden sm:ml-8 sm:flex sm:space-x-4">
-              {navItems.map((item) => {
+              {items.map((item) => {
                 const Icon = item.icon
                 const isActive = item.href === '/dashboard' ? pathname === item.href : pathname.startsWith(item.href)
                 return (
@@ -125,8 +137,8 @@ export default function DashboardNav({ session }: { session: { user: { id: strin
 
             {/* Kullanıcı Bilgisi */}
             <div className="hidden sm:block">
-              <div className="text-sm font-medium text-gray-900 dark:text-gray-100">{session.user.name}</div>
-              <div className="text-xs text-gray-500 dark:text-gray-400">{session.user.semester}. Sınıf</div>
+              <div className="text-sm font-medium text-gray-900 dark:text-gray-100">{user.name}</div>
+              <div className="text-xs text-gray-500 dark:text-gray-400">{semesterLabel(user.semester)}</div>
             </div>
 
             {/* Çıkış */}
@@ -144,7 +156,7 @@ export default function DashboardNav({ session }: { session: { user: { id: strin
       {/* Mobile Navigation */}
       <div className="sm:hidden border-t dark:border-gray-700">
         <div className="flex justify-around py-2">
-          {navItems.map((item) => {
+          {items.map((item) => {
             const Icon = item.icon
             const isActive = item.href === '/dashboard' ? pathname === item.href : pathname.startsWith(item.href)
             return (

@@ -10,6 +10,7 @@ import { Label } from '@/components/ui/label'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select'
 import { toast } from 'sonner'
+import { SEMESTER_OPTIONS } from '@/lib/semester'
 
 export default function RegisterPage() {
   const router = useRouter()
@@ -128,12 +129,11 @@ export default function RegisterPage() {
                   <SelectValue placeholder="Sınıf seçin" />
                 </SelectTrigger>
                 <SelectContent>
-                  <SelectItem value="1">1. Sınıf</SelectItem>
-                  <SelectItem value="2">2. Sınıf</SelectItem>
-                  <SelectItem value="3">3. Sınıf</SelectItem>
-                  <SelectItem value="4">4. Sınıf</SelectItem>
-                  <SelectItem value="5">Yüksek Lisans 1</SelectItem>
-                  <SelectItem value="6">Yüksek Lisans 2</SelectItem>
+                  {SEMESTER_OPTIONS.map((o) => (
+                    <SelectItem key={o.value} value={String(o.value)}>
+                      {o.label}
+                    </SelectItem>
+                  ))}
                 </SelectContent>
               </Select>
             </div>
@@ -147,7 +147,9 @@ export default function RegisterPage() {
                 value={formData.password}
                 onChange={(e) => setFormData({ ...formData, password: e.target.value })}
                 required
+                minLength={8}
               />
+              <p className="text-xs text-muted-foreground">En az 8 karakter</p>
             </div>
 
             {error && (

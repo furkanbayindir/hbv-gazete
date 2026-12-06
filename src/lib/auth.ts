@@ -32,13 +32,11 @@ export const authOptions: NextAuthOptions = {
           ])
 
           if (!user) {
-            console.error('Login failed: User not found', credentials.email)
-            throw new Error('Kullanıcı bulunamadı')
+            throw new Error('E-posta veya şifre hatalı')
           }
 
           if (!user.password) {
-            console.error('Login failed: User has no password', credentials.email)
-            throw new Error('Kullanıcı şifresi bulunamadı')
+            throw new Error('E-posta veya şifre hatalı')
           }
 
           const isPasswordValid = await bcrypt.compare(
@@ -47,11 +45,8 @@ export const authOptions: NextAuthOptions = {
           )
 
           if (!isPasswordValid) {
-            console.error('Login failed: Invalid password', credentials.email)
-            throw new Error('Geçersiz şifre')
+            throw new Error('E-posta veya şifre hatalı')
           }
-
-          console.log('Login successful:', credentials.email)
 
           return {
             id: user.id,
