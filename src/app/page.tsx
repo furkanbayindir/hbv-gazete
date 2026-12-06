@@ -23,7 +23,7 @@ export default function Home() {
           {resolvedTheme === 'dark' ? (
             <Sun className="h-5 w-5 text-amber-500" />
           ) : (
-            <Moon className="h-5 w-5 text-blue-600" />
+            <Moon className="h-5 w-5 text-blue-600 dark:text-blue-400" />
           )}
         </Button>
       </div>
@@ -108,11 +108,11 @@ export default function Home() {
         <div className="mt-20 bg-white dark:bg-gray-800 rounded-2xl shadow-xl p-12 border border-gray-100 dark:border-gray-700">
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8 text-center">
             <div>
-              <div className="text-4xl font-bold text-blue-600 dark:text-blue-400 mb-2">6</div>
+              <div className="text-4xl font-bold text-blue-600 dark:text-blue-400 mb-2">10</div>
               <div className="text-gray-700 dark:text-gray-300 font-medium">AI Araç</div>
             </div>
             <div>
-              <div className="text-4xl font-bold text-blue-600 dark:text-blue-400 mb-2">100</div>
+              <div className="text-4xl font-bold text-blue-600 dark:text-blue-400 mb-2">500</div>
               <div className="text-gray-700 dark:text-gray-300 font-medium">Başlangıç Kredisi</div>
             </div>
             <div>

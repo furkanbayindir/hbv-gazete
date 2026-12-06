@@ -42,9 +42,9 @@ export default function LegalScannerPage() {
 
   const getRiskColor = (level: string) => {
     const lvl = level?.toLowerCase()
-    if (lvl?.includes('yüksek') || lvl?.includes('high')) return 'text-red-600 bg-red-50 border-red-200'
-    if (lvl?.includes('orta') || lvl?.includes('medium')) return 'text-yellow-600 bg-yellow-50 border-yellow-200'
-    return 'text-green-600 bg-green-50 border-green-200'
+    if (lvl?.includes('yüksek') || lvl?.includes('high')) return 'text-red-600 dark:text-red-400 bg-red-50 dark:bg-red-950/40 border-red-200 dark:border-red-800'
+    if (lvl?.includes('orta') || lvl?.includes('medium')) return 'text-yellow-600 dark:text-yellow-400 bg-yellow-50 dark:bg-yellow-950/40 border-yellow-200 dark:border-yellow-800'
+    return 'text-green-600 dark:text-green-400 bg-green-50 dark:bg-green-950/40 border-green-200 dark:border-green-800'
   }
 
   const getRiskIcon = (level: string) => {
@@ -59,16 +59,16 @@ export default function LegalScannerPage() {
       {/* Header */}
       <div>
         <div className="flex items-center gap-3 mb-2">
-          <div className="bg-blue-100 p-3 rounded-lg">
-            <Scale className="h-6 w-6 text-blue-600" />
+          <div className="bg-blue-100 dark:bg-blue-900/40 p-3 rounded-lg">
+            <Scale className="h-6 w-6 text-blue-600 dark:text-blue-400" />
           </div>
           <div>
             <h1 className="text-3xl font-bold">Hukuki Risk Tarayıcı</h1>
-            <p className="text-gray-600">Basın hukuku açısından metninizi inceleyin</p>
+            <p className="text-muted-foreground">Basın hukuku açısından metninizi inceleyin</p>
           </div>
         </div>
-        <div className="bg-amber-50 border border-amber-200 rounded-lg p-3 mt-4">
-          <p className="text-sm text-amber-800">
+        <div className="bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800 rounded-lg p-3 mt-4">
+          <p className="text-sm text-amber-800 dark:text-amber-200">
             <strong>💰 Maliyet:</strong> 2 kredi • Hakaret, iftira, telif hakkı ve mahremiyet kontrolü
           </p>
         </div>
@@ -95,13 +95,13 @@ export default function LegalScannerPage() {
                   onChange={(e) => setText(e.target.value)}
                   required
                 />
-                <p className="text-xs text-gray-500">
+                <p className="text-xs text-muted-foreground">
                   {text.length} karakter
                 </p>
               </div>
 
               {error && (
-                <div className="bg-red-50 text-red-600 p-3 rounded-md text-sm">
+                <div className="bg-red-50 dark:bg-red-950/40 text-red-600 dark:text-red-400 p-3 rounded-md text-sm">
                   {error}
                 </div>
               )}
@@ -134,13 +134,13 @@ export default function LegalScannerPage() {
                 </CardHeader>
                 <CardContent>
                   <div className="text-center">
-                    <div className={`text-3xl font-bold ${result.analysis.overallRisk?.includes('Yüksek') ? 'text-red-600' :
-                      result.analysis.overallRisk?.includes('Orta') ? 'text-yellow-600' :
-                        'text-green-600'
+                    <div className={`text-3xl font-bold ${result.analysis.overallRisk?.includes('Yüksek') ? 'text-red-600 dark:text-red-400' :
+                      result.analysis.overallRisk?.includes('Orta') ? 'text-yellow-600 dark:text-yellow-400' :
+                        'text-green-600 dark:text-green-400'
                       }`}>
                       {result.analysis.overallRisk || 'Bilinmiyor'}
                     </div>
-                    <p className="text-sm text-gray-600 mt-2">
+                    <p className="text-sm text-muted-foreground mt-2">
                       Kalan Kredi: <strong>{result.creditsRemaining}</strong>
                     </p>
                   </div>
@@ -185,15 +185,15 @@ export default function LegalScannerPage() {
                 <Card>
                   <CardHeader>
                     <CardTitle className="flex items-center gap-2">
-                      <CheckCircle className="h-5 w-5 text-green-600" />
+                      <CheckCircle className="h-5 w-5 text-green-600 dark:text-green-400" />
                       Düzeltme Önerileri
                     </CardTitle>
                   </CardHeader>
                   <CardContent>
                     <ul className="space-y-2 text-sm">
                       {result.analysis.suggestions.map((suggestion: string, i: number) => (
-                        <li key={i} className="flex items-start gap-2 p-2 bg-green-50 rounded">
-                          <span className="text-green-600">✓</span>
+                        <li key={i} className="flex items-start gap-2 p-2 bg-green-50 dark:bg-green-950/40 rounded">
+                          <span className="text-green-600 dark:text-green-400">✓</span>
                           <span>{suggestion}</span>
                         </li>
                       ))}
@@ -203,9 +203,9 @@ export default function LegalScannerPage() {
               )}
 
               {/* Yasal Uyarı */}
-              <Card className="border-amber-200 bg-amber-50">
+              <Card className="border-amber-200 dark:border-amber-800 bg-amber-50 dark:bg-amber-950/40">
                 <CardContent className="pt-4">
-                  <p className="text-xs text-amber-800">
+                  <p className="text-xs text-amber-800 dark:text-amber-200">
                     <strong>⚖️ Yasal Uyarı:</strong> Bu analiz sadece bilgilendirme amaçlıdır.
                     Hukuki kesinlik için mutlaka bir avukata danışın.
                   </p>
@@ -228,7 +228,7 @@ export default function LegalScannerPage() {
           {!result && (
             <Card className="border-dashed border-2">
               <CardContent className="pt-6">
-                <div className="text-center text-gray-500 py-8">
+                <div className="text-center text-muted-foreground py-8">
                   <Scale className="h-12 w-12 mx-auto mb-3 opacity-50" />
                   <p>Metni yazın ve hukuki risk kontrolü yapın</p>
                   <p className="text-sm mt-2">Sonuçlar burada görünecek</p>

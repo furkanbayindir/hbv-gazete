@@ -157,7 +157,7 @@ export default function OnboardingPage() {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100 p-4 py-8">
+    <div className="min-h-screen bg-gradient-to-br from-blue-50 dark:from-blue-950/40 to-indigo-100 dark:to-indigo-950/40 p-4 py-8">
       <div className="max-w-4xl mx-auto">
         {/* Progress Bar */}
         <div className="mb-8">
@@ -166,12 +166,12 @@ export default function OnboardingPage() {
               <div
                 key={s}
                 className={`flex-1 h-2 mx-1 rounded-full ${
-                  s <= step ? 'bg-blue-600' : 'bg-gray-200'
+                  s <= step ? 'bg-blue-600' : 'bg-gray-200 dark:bg-gray-700'
                 }`}
               />
             ))}
           </div>
-          <p className="text-center text-sm text-gray-600">
+          <p className="text-center text-sm text-muted-foreground">
             Adım {step} / 3
           </p>
         </div>
@@ -206,7 +206,7 @@ export default function OnboardingPage() {
               </div>
 
               <div className="mt-6 flex justify-between items-center">
-                <p className="text-sm text-gray-600">
+                <p className="text-sm text-muted-foreground">
                   Seçilen: {selectedInterests.length} / 8
                 </p>
                 <Button

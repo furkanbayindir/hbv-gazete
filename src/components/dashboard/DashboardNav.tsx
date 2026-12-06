@@ -14,7 +14,6 @@ import {
   LogOut,
   Home,
   Coins,
-  GraduationCap,
   Sun,
   Moon,
 } from 'lucide-react'
@@ -22,7 +21,6 @@ import {
 const navItems = [
   { href: '/dashboard', label: 'Ana Sayfa', icon: Home },
   { href: '/dashboard/tools', label: 'AI Araçlar', icon: Newspaper },
-  { href: '/dashboard/academy', label: 'Akademi', icon: GraduationCap },
   { href: '/dashboard/portfolio', label: 'HBVfolio', icon: Briefcase },
   { href: '/dashboard/profile', label: 'Profil', icon: User },
 ]
@@ -54,8 +52,13 @@ export default function DashboardNav({ session }: { session: { user: { id: strin
     // Pencere focus olduğunda kredileri güncelle
     const handleFocus = () => fetchCredits()
     window.addEventListener('focus', handleFocus)
+    // Araç sayfaları kredi harcadığında 'credits:changed' olayı yayınlar
+    window.addEventListener('credits:changed', handleFocus)
 
-    return () => window.removeEventListener('focus', handleFocus)
+    return () => {
+      window.removeEventListener('focus', handleFocus)
+      window.removeEventListener('credits:changed', handleFocus)
+    }
   }, [pathname])
 
   return (
@@ -79,14 +82,14 @@ export default function DashboardNav({ session }: { session: { user: { id: strin
             <div className="hidden sm:ml-8 sm:flex sm:space-x-4">
               {navItems.map((item) => {
                 const Icon = item.icon
-                const isActive = pathname === item.href
+                const isActive = item.href === '/dashboard' ? pathname === item.href : pathname.startsWith(item.href)
                 return (
                   <Link
                     key={item.href}
                     href={item.href}
                     className={`inline-flex items-center px-3 py-2 text-sm font-medium rounded-md transition-colors ${isActive
-                      ? 'bg-blue-50 text-blue-600'
-                      : 'text-gray-600 hover:bg-gray-50 hover:text-gray-900'
+                      ? 'bg-blue-50 dark:bg-blue-950/40 text-blue-600 dark:text-blue-400'
+                      : 'text-muted-foreground hover:bg-muted hover:text-foreground'
                       }`}
                   >
                     <Icon className="h-4 w-4 mr-2" />
@@ -143,7 +146,7 @@ export default function DashboardNav({ session }: { session: { user: { id: strin
         <div className="flex justify-around py-2">
           {navItems.map((item) => {
             const Icon = item.icon
-            const isActive = pathname === item.href
+            const isActive = item.href === '/dashboard' ? pathname === item.href : pathname.startsWith(item.href)
             return (
               <Link
                 key={item.href}

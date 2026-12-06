@@ -56,7 +56,7 @@ export default async function AcademyPage() {
       {/* Header */}
       <div>
         <h1 className="text-3xl font-bold mb-2">Akademi</h1>
-        <p className="text-gray-600">
+        <p className="text-muted-foreground">
           Gazetecilik bilginizi geliştirin, testlere katılın, ilerlemenizi takip edin
         </p>
       </div>
@@ -66,12 +66,12 @@ export default async function AcademyPage() {
         <Card>
           <CardContent className="pt-6">
             <div className="flex items-center gap-3">
-              <div className="bg-blue-100 p-3 rounded-lg">
-                <BookOpen className="h-6 w-6 text-blue-600" />
+              <div className="bg-blue-100 dark:bg-blue-900/40 p-3 rounded-lg">
+                <BookOpen className="h-6 w-6 text-blue-600 dark:text-blue-400" />
               </div>
               <div>
                 <div className="text-2xl font-bold">{courses.length}</div>
-                <div className="text-sm text-gray-600">Aktif Ders</div>
+                <div className="text-sm text-muted-foreground">Aktif Ders</div>
               </div>
             </div>
           </CardContent>
@@ -80,12 +80,12 @@ export default async function AcademyPage() {
         <Card>
           <CardContent className="pt-6">
             <div className="flex items-center gap-3">
-              <div className="bg-green-100 p-3 rounded-lg">
-                <Trophy className="h-6 w-6 text-green-600" />
+              <div className="bg-green-100 dark:bg-green-900/40 p-3 rounded-lg">
+                <Trophy className="h-6 w-6 text-green-600 dark:text-green-400" />
               </div>
               <div>
                 <div className="text-2xl font-bold">{userProgress.length}</div>
-                <div className="text-sm text-gray-600">Tamamlanan Quiz</div>
+                <div className="text-sm text-muted-foreground">Tamamlanan Quiz</div>
               </div>
             </div>
           </CardContent>
@@ -94,8 +94,8 @@ export default async function AcademyPage() {
         <Card>
           <CardContent className="pt-6">
             <div className="flex items-center gap-3">
-              <div className="bg-amber-100 p-3 rounded-lg">
-                <GraduationCap className="h-6 w-6 text-amber-600" />
+              <div className="bg-amber-100 dark:bg-amber-900/40 p-3 rounded-lg">
+                <GraduationCap className="h-6 w-6 text-amber-600 dark:text-amber-400" />
               </div>
               <div>
                 <div className="text-2xl font-bold">
@@ -108,7 +108,7 @@ export default async function AcademyPage() {
                     : 0}
                   %
                 </div>
-                <div className="text-sm text-gray-600">Ortalama Başarı</div>
+                <div className="text-sm text-muted-foreground">Ortalama Başarı</div>
               </div>
             </div>
           </CardContent>
@@ -121,11 +121,11 @@ export default async function AcademyPage() {
 
         {courses.map((course) => (
           <Card key={course.id} className="overflow-hidden">
-            <CardHeader className="bg-gradient-to-r from-blue-50 to-indigo-50 border-b">
+            <CardHeader className="bg-gradient-to-r from-blue-50 dark:from-blue-950/40 to-indigo-50 dark:to-indigo-950/40 border-b">
               <div className="flex items-start justify-between">
                 <div className="flex-1">
                   <CardTitle className="text-xl flex items-center gap-2">
-                    <GraduationCap className="h-5 w-5 text-blue-600" />
+                    <GraduationCap className="h-5 w-5 text-blue-600 dark:text-blue-400" />
                     {course.title}
                   </CardTitle>
                   {course.description && (
@@ -141,7 +141,7 @@ export default async function AcademyPage() {
             <CardContent className="pt-6">
               <div className="space-y-3">
                 {course.quizzes.length === 0 ? (
-                  <p className="text-sm text-gray-500 italic">Henüz quiz eklenmemiş</p>
+                  <p className="text-sm text-muted-foreground italic">Henüz quiz eklenmemiş</p>
                 ) : (
                   course.quizzes.map((quiz) => {
                     const progress = progressMap.get(quiz.id)
@@ -154,17 +154,17 @@ export default async function AcademyPage() {
                         key={quiz.id}
                         href={`/dashboard/academy/${course.slug}/${quiz.id}`}
                       >
-                        <div className="flex items-center justify-between p-4 rounded-lg border hover:border-blue-300 hover:bg-blue-50 transition-all group">
+                        <div className="flex items-center justify-between p-4 rounded-lg border hover:border-blue-300 dark:hover:border-blue-700 hover:bg-blue-50 dark:hover:bg-blue-950/40 transition-all group">
                           <div className="flex-1">
-                            <div className="font-semibold text-gray-900 group-hover:text-blue-600 transition-colors">
+                            <div className="font-semibold text-foreground group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
                               {quiz.title}
                             </div>
                             {quiz.description && (
-                              <div className="text-sm text-gray-600 mt-1">
+                              <div className="text-sm text-muted-foreground mt-1">
                                 {quiz.description}
                               </div>
                             )}
-                            <div className="flex items-center gap-4 mt-2 text-sm text-gray-500">
+                            <div className="flex items-center gap-4 mt-2 text-sm text-muted-foreground">
                               <div className="flex items-center gap-1">
                                 <BookOpen className="h-4 w-4" />
                                 <span>{quiz._count.questions} Soru</span>
@@ -181,7 +181,7 @@ export default async function AcademyPage() {
                           </div>
 
                           <div className="ml-4">
-                            <div className="flex items-center text-blue-600 group-hover:translate-x-1 transition-transform">
+                            <div className="flex items-center text-blue-600 dark:text-blue-400 group-hover:translate-x-1 transition-transform">
                               {percentage !== null ? 'Tekrar Çöz' : 'Başla'}
                               <ArrowRight className="h-4 w-4 ml-1" />
                             </div>
@@ -199,23 +199,23 @@ export default async function AcademyPage() {
         {courses.length === 0 && (
           <Card>
             <CardContent className="pt-6 text-center py-12">
-              <GraduationCap className="h-12 w-12 text-gray-400 mx-auto mb-4" />
-              <p className="text-gray-600">Henüz aktif ders bulunmuyor</p>
+              <GraduationCap className="h-12 w-12 text-muted-foreground mx-auto mb-4" />
+              <p className="text-muted-foreground">Henüz aktif ders bulunmuyor</p>
             </CardContent>
           </Card>
         )}
       </div>
 
       {/* Info */}
-      <Card className="bg-blue-50 border-blue-200">
+      <Card className="bg-blue-50 dark:bg-blue-950/40 border-blue-200 dark:border-blue-800">
         <CardContent className="pt-6">
           <div className="flex items-start gap-3">
-            <div className="bg-blue-100 p-2 rounded-lg">
-              <BookOpen className="h-5 w-5 text-blue-600" />
+            <div className="bg-blue-100 dark:bg-blue-900/40 p-2 rounded-lg">
+              <BookOpen className="h-5 w-5 text-blue-600 dark:text-blue-400" />
             </div>
             <div className="flex-1">
-              <h3 className="font-semibold text-blue-900 mb-1">Akademi Hakkında</h3>
-              <div className="text-sm text-blue-800 space-y-1">
+              <h3 className="font-semibold text-blue-900 dark:text-blue-100 mb-1">Akademi Hakkında</h3>
+              <div className="text-sm text-blue-800 dark:text-blue-200 space-y-1">
                 <p>• Her quiz çoktan seçmeli, doğru-yanlış, boşluk doldurma ve açık uçlu sorular içerir</p>
                 <p>• Açık uçlu sorular yapay zeka tarafından değerlendirilir ve detaylı geri bildirim alırsınız</p>
                 <p>• İlerlemeniz otomatik olarak kaydedilir ve tekrar quiz çözebilirsiniz</p>

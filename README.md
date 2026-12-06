@@ -220,15 +220,19 @@ npm run lint             # ESLint kontrolü
 
 ## 💰 Kredi Sistemi
 
-Her öğrenci **100 kredi** ile başlar:
+Her öğrenci **500 kredi** ile başlar:
 - **Haber Editörü**: 3 kredi
 - **Fact-Checker**: 1 kredi
 - **Röportaj Asistanı**: 2 kredi
 - **Hukuki Tarayıcı**: 2 kredi
 - **Fotoğraf Eleştirisi**: 2 kredi
 - **Veri Analizi**: 2 kredi
+- **Video Haber Senaryosu**: 2 kredi
+- **İnfografik**: 2 kredi
+- **Grafik Oluşturucu**: 1 kredi
+- **Transkript**: 3 kredi (4 MB üstü dosyalar Vercel Blob üzerinden yüklenir, en fazla 25 MB)
 
-Krediler quiz tamamlama ile kazanılabilir.
+Mevcut kullanıcıların kredisini tamamlamak için: `npx tsx scripts/topup-credits.ts` (önce deneme çalışır, uygulamak için `--apply`).
 
 ---
 

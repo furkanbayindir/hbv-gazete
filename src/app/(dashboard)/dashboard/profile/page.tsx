@@ -78,8 +78,8 @@ export default function ProfilePage() {
   if (isLoading) {
     return (
       <div className="flex flex-col items-center justify-center h-64 gap-4">
-        <RefreshCw className="h-8 w-8 animate-spin text-blue-600" />
-        <div className="text-gray-500">Profil yükleniyor...</div>
+        <RefreshCw className="h-8 w-8 animate-spin text-blue-600 dark:text-blue-400" />
+        <div className="text-muted-foreground">Profil yükleniyor...</div>
       </div>
     )
   }
@@ -88,7 +88,7 @@ export default function ProfilePage() {
     return (
       <div className="flex flex-col items-center justify-center h-64 gap-4">
         <AlertTriangle className="h-12 w-12 text-red-500" />
-        <div className="text-red-600 font-medium">{error}</div>
+        <div className="text-red-600 dark:text-red-400 font-medium">{error}</div>
         <Button onClick={fetchUserData} variant="outline">
           <RefreshCw className="h-4 w-4 mr-2" />
           Tekrar Dene
@@ -101,7 +101,7 @@ export default function ProfilePage() {
     return (
       <div className="flex flex-col items-center justify-center h-64 gap-4">
         <AlertTriangle className="h-12 w-12 text-amber-500" />
-        <div className="text-gray-600">Kullanıcı bilgisi bulunamadı</div>
+        <div className="text-muted-foreground">Kullanıcı bilgisi bulunamadı</div>
         <Button onClick={fetchUserData} variant="outline">
           <RefreshCw className="h-4 w-4 mr-2" />
           Yenile
@@ -116,7 +116,7 @@ export default function ProfilePage() {
       <div className="flex justify-between items-center">
         <div>
           <h1 className="text-3xl font-bold">Profil</h1>
-          <p className="text-gray-600">Kişisel bilgilerinizi ve ilerlemenizi görüntüleyin</p>
+          <p className="text-muted-foreground">Kişisel bilgilerinizi ve ilerlemenizi görüntüleyin</p>
         </div>
         <Button
           onClick={() => isEditing ? handleSave() : setIsEditing(true)}
@@ -160,7 +160,7 @@ export default function ProfilePage() {
             <div className="space-y-2">
               <Label htmlFor="email">E-posta</Label>
               <div className="flex items-center gap-2">
-                <Mail className="h-4 w-4 text-gray-400" />
+                <Mail className="h-4 w-4 text-muted-foreground" />
                 <Input
                   id="email"
                   type="email"
@@ -207,11 +207,11 @@ export default function ProfilePage() {
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
         <Card>
           <CardHeader className="pb-3">
-            <CardTitle className="text-sm font-medium text-gray-600">Sınıf</CardTitle>
+            <CardTitle className="text-sm font-medium text-muted-foreground">Sınıf</CardTitle>
           </CardHeader>
           <CardContent>
             <div className="flex items-center gap-2">
-              <BookOpen className="h-5 w-5 text-blue-600" />
+              <BookOpen className="h-5 w-5 text-blue-600 dark:text-blue-400" />
               <span className="text-2xl font-bold">{user.semester}. Sınıf</span>
             </div>
           </CardContent>
@@ -219,14 +219,14 @@ export default function ProfilePage() {
 
         <Card>
           <CardHeader className="pb-3">
-            <CardTitle className="text-sm font-medium text-gray-600">Kalan Kredi</CardTitle>
+            <CardTitle className="text-sm font-medium text-muted-foreground">Kalan Kredi</CardTitle>
           </CardHeader>
           <CardContent>
             <div className="flex items-center gap-2">
-              <Award className="h-5 w-5 text-yellow-600" />
+              <Award className="h-5 w-5 text-yellow-600 dark:text-yellow-400" />
               <span className="text-2xl font-bold">{user.credits}</span>
             </div>
-            <p className="text-xs text-gray-500 mt-1">
+            <p className="text-xs text-muted-foreground mt-1">
               ~{Math.floor(user.credits / 10)} haber analizi
             </p>
           </CardContent>
@@ -234,11 +234,11 @@ export default function ProfilePage() {
 
         <Card>
           <CardHeader className="pb-3">
-            <CardTitle className="text-sm font-medium text-gray-600">Toplam Haber</CardTitle>
+            <CardTitle className="text-sm font-medium text-muted-foreground">Toplam Haber</CardTitle>
           </CardHeader>
           <CardContent>
             <div className="flex items-center gap-2">
-              <TrendingUp className="h-5 w-5 text-green-600" />
+              <TrendingUp className="h-5 w-5 text-green-600 dark:text-green-400" />
               <span className="text-2xl font-bold">{user._count?.articles || 0}</span>
             </div>
           </CardContent>
@@ -257,7 +257,7 @@ export default function ProfilePage() {
               {JSON.parse(user.profile.interests).map((interest: string, i: number) => (
                 <span
                   key={i}
-                  className="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-sm"
+                  className="px-3 py-1 bg-blue-100 dark:bg-blue-900/40 text-blue-700 dark:text-blue-300 rounded-full text-sm"
                 >
                   {interest}
                 </span>
@@ -276,7 +276,7 @@ export default function ProfilePage() {
           <CardContent>
             <div className="space-y-2">
               <div className="flex justify-between items-center">
-                <span className="text-sm text-gray-600">Öğrenme Tipi</span>
+                <span className="text-sm text-muted-foreground">Öğrenme Tipi</span>
                 <span className="font-semibold">{user.profile.learningStyle}</span>
               </div>
               <div className="grid grid-cols-2 gap-4 mt-4">
@@ -311,11 +311,11 @@ export default function ProfilePage() {
       )}
 
       {/* Hesap Bilgileri */}
-      <Card className="border-gray-200">
+      <Card className="border-border">
         <CardHeader>
           <CardTitle className="text-sm">Hesap Bilgileri</CardTitle>
         </CardHeader>
-        <CardContent className="text-xs text-gray-600 space-y-1">
+        <CardContent className="text-xs text-muted-foreground space-y-1">
           <p>Hesap oluşturma: {new Date(user.createdAt).toLocaleDateString('tr-TR')}</p>
           <p>Son güncelleme: {new Date(user.updatedAt).toLocaleDateString('tr-TR')}</p>
           <p>Kullanıcı ID: {user.id}</p>

@@ -73,7 +73,7 @@ export default function QuizPage({ params }: { params: Promise<{ courseSlug: str
   if (loading) {
     return (
       <div className="flex items-center justify-center min-h-[400px]">
-        <Loader2 className="h-8 w-8 animate-spin text-blue-600" />
+        <Loader2 className="h-8 w-8 animate-spin text-blue-600 dark:text-blue-400" />
       </div>
     )
   }
@@ -83,7 +83,7 @@ export default function QuizPage({ params }: { params: Promise<{ courseSlug: str
       <Card>
         <CardContent className="pt-6 text-center py-12">
           <AlertCircle className="h-12 w-12 text-red-500 mx-auto mb-4" />
-          <p className="text-gray-600">Quiz bulunamadı</p>
+          <p className="text-muted-foreground">Quiz bulunamadı</p>
         </CardContent>
       </Card>
     )
@@ -147,7 +147,7 @@ export default function QuizPage({ params }: { params: Promise<{ courseSlug: str
     return (
       <div className="max-w-4xl mx-auto space-y-6">
         <Card className="overflow-hidden">
-          <CardHeader className={`${isPassed ? 'bg-gradient-to-r from-green-50 to-emerald-50' : 'bg-gradient-to-r from-amber-50 to-orange-50'} border-b`}>
+          <CardHeader className={`${isPassed ? 'bg-gradient-to-r from-green-50 dark:from-green-950/40 to-emerald-50' : 'bg-gradient-to-r from-amber-50 dark:from-amber-950/40 to-orange-50'} border-b`}>
             <div className="text-center">
               <Trophy className={`h-16 w-16 mx-auto mb-4 ${isPassed ? 'text-green-600' : 'text-amber-600'}`} />
               <CardTitle className="text-2xl mb-2">
@@ -162,10 +162,10 @@ export default function QuizPage({ params }: { params: Promise<{ courseSlug: str
           <CardContent className="pt-6">
             {/* Skor */}
             <div className="text-center mb-8">
-              <div className="text-6xl font-bold text-blue-600 mb-2">
+              <div className="text-6xl font-bold text-blue-600 dark:text-blue-400 mb-2">
                 %{percentage}
               </div>
-              <div className="text-gray-600">
+              <div className="text-muted-foreground">
                 {result.score.toFixed(1)} / {result.totalPoints} puan
               </div>
             </div>
@@ -178,19 +178,19 @@ export default function QuizPage({ params }: { params: Promise<{ courseSlug: str
 
                 return (
                   <Card key={r.questionId} className="overflow-hidden">
-                    <CardHeader className={`py-3 ${r.isCorrect || (r.aiScore && r.aiScore >= 70) ? 'bg-green-50' : 'bg-red-50'}`}>
+                    <CardHeader className={`py-3 ${r.isCorrect || (r.aiScore && r.aiScore >= 70) ? 'bg-green-50 dark:bg-green-950/40' : 'bg-red-50 dark:bg-red-950/40'}`}>
                       <div className="flex items-start justify-between">
                         <div className="flex-1">
                           <div className="font-semibold text-sm mb-1">
                             Soru {index + 1} - {question.type === 'MULTIPLE_CHOICE' ? 'Çoktan Seçmeli' : question.type === 'TRUE_FALSE' ? 'Doğru-Yanlış' : question.type === 'FILL_IN_BLANK' ? 'Boşluk Doldurma' : 'Açık Uçlu'}
                           </div>
-                          <div className="text-sm text-gray-700">{question.question}</div>
+                          <div className="text-sm text-muted-foreground">{question.question}</div>
                         </div>
                         <div className="ml-4">
                           {r.isCorrect || (r.aiScore && r.aiScore >= 70) ? (
-                            <Check className="h-5 w-5 text-green-600" />
+                            <Check className="h-5 w-5 text-green-600 dark:text-green-400" />
                           ) : (
-                            <X className="h-5 w-5 text-red-600" />
+                            <X className="h-5 w-5 text-red-600 dark:text-red-400" />
                           )}
                         </div>
                       </div>
@@ -199,39 +199,39 @@ export default function QuizPage({ params }: { params: Promise<{ courseSlug: str
                     <CardContent className="pt-4 text-sm">
                       <div className="space-y-2">
                         <div>
-                          <span className="font-semibold text-gray-700">Cevabınız: </span>
-                          <span className={r.isCorrect ? 'text-green-700' : 'text-red-700'}>
+                          <span className="font-semibold text-muted-foreground">Cevabınız: </span>
+                          <span className={r.isCorrect ? 'text-green-700 dark:text-green-300' : 'text-red-700 dark:text-red-300'}>
                             {r.userAnswer}
                           </span>
                         </div>
 
                         {question.type !== 'OPEN_ENDED' && !r.isCorrect && (
                           <div>
-                            <span className="font-semibold text-gray-700">Doğru Cevap: </span>
-                            <span className="text-green-700">{question.correctAnswer}</span>
+                            <span className="font-semibold text-muted-foreground">Doğru Cevap: </span>
+                            <span className="text-green-700 dark:text-green-300">{question.correctAnswer}</span>
                           </div>
                         )}
 
                         {question.type === 'OPEN_ENDED' && r.aiScore !== undefined && (
-                          <div className="mt-3 p-3 bg-blue-50 rounded-lg">
-                            <div className="font-semibold text-blue-900 mb-2">
+                          <div className="mt-3 p-3 bg-blue-50 dark:bg-blue-950/40 rounded-lg">
+                            <div className="font-semibold text-blue-900 dark:text-blue-100 mb-2">
                               AI Değerlendirmesi: {r.aiScore.toFixed(0)}/100
                             </div>
                             {r.aiFeedback && (
-                              <div className="text-sm text-blue-800 whitespace-pre-wrap">
+                              <div className="text-sm text-blue-800 dark:text-blue-200 whitespace-pre-wrap">
                                 {r.aiFeedback}
                               </div>
                             )}
                             {question.exampleAnswer && (
-                              <div className="mt-3 pt-3 border-t border-blue-200">
-                                <div className="font-semibold text-blue-900 mb-1">Örnek Cevap:</div>
-                                <div className="text-sm text-blue-800">{question.exampleAnswer}</div>
+                              <div className="mt-3 pt-3 border-t border-blue-200 dark:border-blue-800">
+                                <div className="font-semibold text-blue-900 dark:text-blue-100 mb-1">Örnek Cevap:</div>
+                                <div className="text-sm text-blue-800 dark:text-blue-200">{question.exampleAnswer}</div>
                               </div>
                             )}
                           </div>
                         )}
 
-                        <div className="text-xs text-gray-500">
+                        <div className="text-xs text-muted-foreground">
                           Puan: {r.points.toFixed(1)} / {question.points}
                         </div>
                       </div>
@@ -282,16 +282,16 @@ export default function QuizPage({ params }: { params: Promise<{ courseSlug: str
 
         <h1 className="text-2xl font-bold mb-2">{quiz.title}</h1>
         {quiz.description && (
-          <p className="text-gray-600 text-sm">{quiz.description}</p>
+          <p className="text-muted-foreground text-sm">{quiz.description}</p>
         )}
 
         {/* İlerleme */}
         <div className="mt-4">
-          <div className="flex items-center justify-between text-sm text-gray-600 mb-2">
+          <div className="flex items-center justify-between text-sm text-muted-foreground mb-2">
             <span>Soru {currentQuestionIndex + 1} / {quiz.questions.length}</span>
             <span>%{Math.round(progress)} Tamamlandı</span>
           </div>
-          <div className="w-full bg-gray-200 rounded-full h-2">
+          <div className="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
             <div
               className="bg-blue-600 h-2 rounded-full transition-all"
               style={{ width: `${progress}%` }}
@@ -326,7 +326,7 @@ export default function QuizPage({ params }: { params: Promise<{ courseSlug: str
             >
               <div className="space-y-3">
                 {currentQuestion.options.map((option, index) => (
-                  <div key={index} className="flex items-center space-x-3 p-3 rounded-lg border hover:bg-gray-50 cursor-pointer">
+                  <div key={index} className="flex items-center space-x-3 p-3 rounded-lg border hover:bg-muted cursor-pointer">
                     <RadioGroupItem value={String.fromCharCode(65 + index)} id={`option-${index}`} />
                     <Label htmlFor={`option-${index}`} className="flex-1 cursor-pointer">
                       <span className="font-semibold mr-2">{String.fromCharCode(65 + index)})</span>
@@ -345,11 +345,11 @@ export default function QuizPage({ params }: { params: Promise<{ courseSlug: str
               onValueChange={(value) => handleAnswer(currentQuestion.id, value)}
             >
               <div className="space-y-3">
-                <div className="flex items-center space-x-3 p-3 rounded-lg border hover:bg-gray-50 cursor-pointer">
+                <div className="flex items-center space-x-3 p-3 rounded-lg border hover:bg-muted cursor-pointer">
                   <RadioGroupItem value="Doğru" id="dogru" />
                   <Label htmlFor="dogru" className="flex-1 cursor-pointer">Doğru</Label>
                 </div>
-                <div className="flex items-center space-x-3 p-3 rounded-lg border hover:bg-gray-50 cursor-pointer">
+                <div className="flex items-center space-x-3 p-3 rounded-lg border hover:bg-muted cursor-pointer">
                   <RadioGroupItem value="Yanlış" id="yanlis" />
                   <Label htmlFor="yanlis" className="flex-1 cursor-pointer">Yanlış</Label>
                 </div>
@@ -366,7 +366,7 @@ export default function QuizPage({ params }: { params: Promise<{ courseSlug: str
                 placeholder="Cevabınızı yazın..."
                 className="text-base"
               />
-              <p className="text-sm text-gray-500 mt-2">
+              <p className="text-sm text-muted-foreground mt-2">
                 * Boşluğu dolduracak kelime veya cümleyi yazın
               </p>
             </div>
@@ -381,7 +381,7 @@ export default function QuizPage({ params }: { params: Promise<{ courseSlug: str
                 placeholder="Cevabınızı detaylı olarak yazın..."
                 className="min-h-[200px] text-base"
               />
-              <p className="text-sm text-gray-500 mt-2">
+              <p className="text-sm text-muted-foreground mt-2">
                 * Bu soru yapay zeka tarafından değerlendirilecektir. Lütfen detaylı ve açıklayıcı olun.
               </p>
             </div>
@@ -400,7 +400,7 @@ export default function QuizPage({ params }: { params: Promise<{ courseSlug: str
           Önceki
         </Button>
 
-        <div className="text-sm text-gray-600">
+        <div className="text-sm text-muted-foreground">
           {Object.keys(answers).length} / {quiz.questions.length} Soru Cevaplanmış
         </div>
 

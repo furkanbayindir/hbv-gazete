@@ -91,11 +91,11 @@ export default function NewsEditorPage() {
   }
 
   const getScoreBadge = (score: number) => {
-    if (score >= 90) return { text: 'Mükemmel', color: 'bg-green-100 text-green-800' }
-    if (score >= 80) return { text: 'Çok İyi', color: 'bg-green-100 text-green-700' }
-    if (score >= 70) return { text: 'İyi', color: 'bg-blue-100 text-blue-700' }
-    if (score >= 60) return { text: 'Orta', color: 'bg-yellow-100 text-yellow-700' }
-    return { text: 'Geliştirilmeli', color: 'bg-red-100 text-red-700' }
+    if (score >= 90) return { text: 'Mükemmel', color: 'bg-green-100 dark:bg-green-900/40 text-green-800 dark:text-green-200' }
+    if (score >= 80) return { text: 'Çok İyi', color: 'bg-green-100 dark:bg-green-900/40 text-green-700 dark:text-green-300' }
+    if (score >= 70) return { text: 'İyi', color: 'bg-blue-100 dark:bg-blue-900/40 text-blue-700 dark:text-blue-300' }
+    if (score >= 60) return { text: 'Orta', color: 'bg-yellow-100 dark:bg-yellow-900/40 text-yellow-700 dark:text-yellow-300' }
+    return { text: 'Geliştirilmeli', color: 'bg-red-100 dark:bg-red-900/40 text-red-700 dark:text-red-300' }
   }
 
   return (
@@ -134,7 +134,7 @@ export default function NewsEditorPage() {
                     <Label htmlFor="title" className="text-base font-semibold">
                       Başlık <span className="text-red-500">*</span>
                     </Label>
-                    <span className={`text-xs ${charCount.title > 150 ? 'text-red-500 font-semibold' : 'text-gray-500'}`}>
+                    <span className={`text-xs ${charCount.title > 150 ? 'text-red-500 font-semibold' : 'text-muted-foreground'}`}>
                       {charCount.title}/150 karakter
                     </span>
                   </div>
@@ -147,7 +147,7 @@ export default function NewsEditorPage() {
                     required
                     className="text-lg font-medium"
                   />
-                  <p className="text-xs text-gray-500">
+                  <p className="text-xs text-muted-foreground">
                     💡 Maksimum 150 karakter, kısa ve net olmalı
                   </p>
                 </div>
@@ -181,7 +181,7 @@ export default function NewsEditorPage() {
                     <Label htmlFor="spot" className="text-base font-semibold">
                       Spot (Özet) <span className="text-red-500">*</span>
                     </Label>
-                    <span className={`text-xs ${charCount.spot < 250 || charCount.spot > 500 ? 'text-amber-600 font-semibold' : 'text-gray-500'}`}>
+                    <span className={`text-xs ${charCount.spot < 250 || charCount.spot > 500 ? 'text-amber-600 dark:text-amber-400 font-semibold' : 'text-muted-foreground'}`}>
                       {charCount.spot}/500 karakter
                     </span>
                   </div>
@@ -195,7 +195,7 @@ export default function NewsEditorPage() {
                     required
                     className="resize-none"
                   />
-                  <p className="text-xs text-gray-500">
+                  <p className="text-xs text-muted-foreground">
                     📌 Önerilen: 250-500 karakter arası, öz ve net özet
                   </p>
                 </div>
@@ -206,7 +206,7 @@ export default function NewsEditorPage() {
                     <Label htmlFor="content" className="text-base font-semibold">
                       Haber İçeriği <span className="text-red-500">*</span>
                     </Label>
-                    <span className="text-xs text-gray-500">
+                    <span className="text-xs text-muted-foreground">
                       {charCount.content} karakter
                     </span>
                   </div>
@@ -219,9 +219,9 @@ export default function NewsEditorPage() {
                     required
                     className="font-mono text-sm leading-relaxed"
                   />
-                  <div className="flex items-start gap-2 p-3 bg-blue-50 rounded-lg border border-blue-200">
-                    <Info className="h-4 w-4 text-blue-600 mt-0.5 flex-shrink-0" />
-                    <div className="text-xs text-blue-800 space-y-1">
+                  <div className="flex items-start gap-2 p-3 bg-blue-50 dark:bg-blue-950/40 rounded-lg border border-blue-200 dark:border-blue-800">
+                    <Info className="h-4 w-4 text-blue-600 dark:text-blue-400 mt-0.5 flex-shrink-0" />
+                    <div className="text-xs text-blue-800 dark:text-blue-200 space-y-1">
                       <div><strong>HBV Özet Haber Yazım Kuralları:</strong></div>
                       <div>• Mahreç (Yer) ile başlayın: ANKARA, İSTANBUL vb.</div>
                       <div>• Giriş paragrafı: Max 250 karakter, 5N+1K eksiksiz</div>
@@ -233,8 +233,8 @@ export default function NewsEditorPage() {
 
                 {/* İlk Oluşturma Tarihi */}
                 <div className="space-y-2">
-                  <Label className="text-sm text-gray-600">İlk Oluşturma Tarihi</Label>
-                  <div className="text-sm text-gray-700 bg-gray-50 p-3 rounded border">
+                  <Label className="text-sm text-muted-foreground">İlk Oluşturma Tarihi</Label>
+                  <div className="text-sm text-muted-foreground bg-muted p-3 rounded border">
                     {new Date().toLocaleDateString('tr-TR', {
                       year: 'numeric',
                       month: 'long',
@@ -246,7 +246,7 @@ export default function NewsEditorPage() {
                 </div>
 
                 {error && (
-                  <div className="flex items-start gap-3 bg-red-50 border border-red-200 text-red-800 p-4 rounded-lg">
+                  <div className="flex items-start gap-3 bg-red-50 dark:bg-red-950/40 border border-red-200 dark:border-red-800 text-red-800 dark:text-red-200 p-4 rounded-lg">
                     <AlertCircle className="h-5 w-5 flex-shrink-0 mt-0.5" />
                     <div>
                       <p className="font-semibold">Hata</p>
@@ -281,18 +281,18 @@ export default function NewsEditorPage() {
         {/* Sağ Panel - Bilgiler ve Sonuçlar */}
         <div className="space-y-4">
           {/* Kredi Bilgisi */}
-          <Card className="border-amber-200 bg-amber-50">
+          <Card className="border-amber-200 dark:border-amber-800 bg-amber-50 dark:bg-amber-950/40">
             <CardContent className="pt-6">
               <div className="flex items-start gap-3">
-                <div className="bg-amber-100 p-2 rounded-lg">
-                  <Sparkles className="h-5 w-5 text-amber-600" />
+                <div className="bg-amber-100 dark:bg-amber-900/40 p-2 rounded-lg">
+                  <Sparkles className="h-5 w-5 text-amber-600 dark:text-amber-400" />
                 </div>
                 <div className="flex-1">
-                  <h3 className="font-semibold text-amber-900">Maliyet</h3>
-                  <p className="text-sm text-amber-700 mt-1">
+                  <h3 className="font-semibold text-amber-900 dark:text-amber-100">Maliyet</h3>
+                  <p className="text-sm text-amber-700 dark:text-amber-300 mt-1">
                     Bu araç <strong>3 kredi</strong> tüketir
                   </p>
-                  <p className="text-xs text-amber-600 mt-2">
+                  <p className="text-xs text-amber-600 dark:text-amber-400 mt-2">
                     Detaylı AI analizi ve geri bildirim
                   </p>
                 </div>
@@ -308,7 +308,7 @@ export default function NewsEditorPage() {
             </CardHeader>
             <CardContent>
               <Link href="/dashboard/docs">
-                <Button variant="outline" size="sm" className="w-full mb-4 bg-blue-50 hover:bg-blue-100 border-blue-200">
+                <Button variant="outline" size="sm" className="w-full mb-4 bg-blue-50 dark:bg-blue-950/40 hover:bg-blue-100 dark:hover:bg-blue-900/40 border-blue-200 dark:border-blue-800">
                   <BookOpen className="h-4 w-4 mr-2" />
                   Detaylı Dokümantasyon
                 </Button>
@@ -316,22 +316,22 @@ export default function NewsEditorPage() {
               <div className="space-y-3">
                 <ul className="space-y-2 text-sm">
                   <li className="flex items-start gap-2">
-                    <CheckCircle className="h-4 w-4 text-green-600 mt-0.5 flex-shrink-0" />
+                    <CheckCircle className="h-4 w-4 text-green-600 dark:text-green-400 mt-0.5 flex-shrink-0" />
                     <span>Haber Değeri (Güncellik, Etki)</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <CheckCircle className="h-4 w-4 text-green-600 mt-0.5 flex-shrink-0" />
+                    <CheckCircle className="h-4 w-4 text-green-600 dark:text-green-400 mt-0.5 flex-shrink-0" />
                     <span>5N+1K Kuralı (Eksiksiz)</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <CheckCircle className="h-4 w-4 text-green-600 mt-0.5 flex-shrink-0" />
+                    <CheckCircle className="h-4 w-4 text-green-600 dark:text-green-400 mt-0.5 flex-shrink-0" />
                     <span>Haber Girişi (Mahreç + 250 kar.)</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <CheckCircle className="h-4 w-4 text-green-600 mt-0.5 flex-shrink-0" />
+                    <CheckCircle className="h-4 w-4 text-green-600 dark:text-green-400 mt-0.5 flex-shrink-0" />
                     <div>
                       <div className="font-semibold">Yapı Uygunluğu</div>
-                      <div className="text-xs text-gray-600 mt-1 space-y-0.5">
+                      <div className="text-xs text-muted-foreground mt-1 space-y-0.5">
                         <div>• Ters Piramit (Geleneksel)</div>
                         <div>• Düz Piramit (Röportaj)</div>
                         <div>• Dörtgen (Ekonomi)</div>
@@ -340,19 +340,19 @@ export default function NewsEditorPage() {
                     </div>
                   </li>
                   <li className="flex items-start gap-2">
-                    <CheckCircle className="h-4 w-4 text-green-600 mt-0.5 flex-shrink-0" />
+                    <CheckCircle className="h-4 w-4 text-green-600 dark:text-green-400 mt-0.5 flex-shrink-0" />
                     <span>Kaynak ve Kurum Adı</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <CheckCircle className="h-4 w-4 text-green-600 mt-0.5 flex-shrink-0" />
+                    <CheckCircle className="h-4 w-4 text-green-600 dark:text-green-400 mt-0.5 flex-shrink-0" />
                     <span>Dil (Kısa cümle, Aktif fiil)</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <CheckCircle className="h-4 w-4 text-green-600 mt-0.5 flex-shrink-0" />
+                    <CheckCircle className="h-4 w-4 text-green-600 dark:text-green-400 mt-0.5 flex-shrink-0" />
                     <span>Objektiflik (Tarafsızlık)</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <CheckCircle className="h-4 w-4 text-green-600 mt-0.5 flex-shrink-0" />
+                    <CheckCircle className="h-4 w-4 text-green-600 dark:text-green-400 mt-0.5 flex-shrink-0" />
                     <span>Hukuki Risk (Basın Kanunu)</span>
                   </li>
                 </ul>
@@ -362,7 +362,7 @@ export default function NewsEditorPage() {
 
           {/* Genel Skor */}
           {result && (
-            <Card className="border-2 border-blue-200 bg-blue-50">
+            <Card className="border-2 border-blue-200 dark:border-blue-800 bg-blue-50 dark:bg-blue-950/40">
               <CardHeader>
                 <CardTitle className="text-center">AI Değerlendirme Skoru</CardTitle>
               </CardHeader>
@@ -398,7 +398,7 @@ export default function NewsEditorPage() {
                     </svg>
                     <div className="absolute inset-0 flex flex-col items-center justify-center">
                       <span className="text-4xl font-bold">{result.score}</span>
-                      <span className="text-sm text-gray-600">/100</span>
+                      <span className="text-sm text-muted-foreground">/100</span>
                     </div>
                   </div>
 
@@ -409,7 +409,7 @@ export default function NewsEditorPage() {
                     >
                       {getScoreBadge(result.score).text}
                     </div>
-                    <p className="text-sm text-gray-600">
+                    <p className="text-sm text-muted-foreground">
                       Kalan Kredi: <strong>{result.creditsRemaining}</strong>
                     </p>
                   </div>
@@ -425,7 +425,7 @@ export default function NewsEditorPage() {
         <div className="space-y-6">
           <div className="border-t-4 border-blue-600 pt-6">
             <h2 className="text-2xl font-bold mb-4 flex items-center gap-2">
-              <Sparkles className="h-6 w-6 text-blue-600" />
+              <Sparkles className="h-6 w-6 text-blue-600 dark:text-blue-400" />
               Detaylı Yapay Zeka Analizi
             </h2>
           </div>
@@ -439,7 +439,7 @@ export default function NewsEditorPage() {
                     <CardHeader className="pb-3">
                       <div className="flex items-center justify-between">
                         <CardTitle className="text-base flex items-center gap-2">
-                          <span className="bg-blue-100 text-blue-700 rounded-full w-6 h-6 flex items-center justify-center text-xs font-bold">
+                          <span className="bg-blue-100 dark:bg-blue-900/40 text-blue-700 dark:text-blue-300 rounded-full w-6 h-6 flex items-center justify-center text-xs font-bold">
                             {index + 1}
                           </span>
                           {CRITERIA_LABELS[key] || value.name || key}
@@ -448,7 +448,7 @@ export default function NewsEditorPage() {
                           <div className={`w-16 h-2 rounded-full ${getScoreColor(value.score)}`}>
                             <div className="h-full bg-white/30 rounded-full" />
                           </div>
-                          <span className="text-2xl font-bold text-gray-700">
+                          <span className="text-2xl font-bold text-muted-foreground">
                             {value.score}
                           </span>
                         </div>
@@ -457,14 +457,14 @@ export default function NewsEditorPage() {
                     <CardContent className="space-y-3">
                       {value.strengths && value.strengths.length > 0 && (
                         <div>
-                          <p className="text-xs font-bold text-green-700 mb-2 flex items-center gap-1">
+                          <p className="text-xs font-bold text-green-700 dark:text-green-300 mb-2 flex items-center gap-1">
                             <TrendingUp className="h-3 w-3" />
                             Güçlü Yönler
                           </p>
                           <ul className="space-y-1">
                             {value.strengths.map((s: string, i: number) => (
-                              <li key={i} className="text-sm text-gray-700 flex items-start gap-2">
-                                <span className="text-green-600">✓</span>
+                              <li key={i} className="text-sm text-muted-foreground flex items-start gap-2">
+                                <span className="text-green-600 dark:text-green-400">✓</span>
                                 <span>{s}</span>
                               </li>
                             ))}
@@ -474,14 +474,14 @@ export default function NewsEditorPage() {
 
                       {value.improvements && value.improvements.length > 0 && (
                         <div>
-                          <p className="text-xs font-bold text-amber-700 mb-2 flex items-center gap-1">
+                          <p className="text-xs font-bold text-amber-700 dark:text-amber-300 mb-2 flex items-center gap-1">
                             <TrendingDown className="h-3 w-3" />
                             Gelişim Alanları
                           </p>
                           <ul className="space-y-1">
                             {value.improvements.map((s: string, i: number) => (
-                              <li key={i} className="text-sm text-gray-700 flex items-start gap-2">
-                                <span className="text-amber-600">→</span>
+                              <li key={i} className="text-sm text-muted-foreground flex items-start gap-2">
+                                <span className="text-amber-600 dark:text-amber-400">→</span>
                                 <span>{s}</span>
                               </li>
                             ))}
@@ -490,14 +490,14 @@ export default function NewsEditorPage() {
                       )}
 
                       {value.updateExamples && value.updateExamples.length > 0 && (
-                        <div className="bg-blue-50 border border-blue-200 rounded-lg p-3 mt-2">
-                          <p className="text-xs font-bold text-blue-700 mb-2 flex items-center gap-1">
+                        <div className="bg-blue-50 dark:bg-blue-950/40 border border-blue-200 dark:border-blue-800 rounded-lg p-3 mt-2">
+                          <p className="text-xs font-bold text-blue-700 dark:text-blue-300 mb-2 flex items-center gap-1">
                             <Sparkles className="h-3 w-3" />
                             Nasıl Güncellenebilir?
                           </p>
                           <ul className="space-y-2">
                             {value.updateExamples.map((example: string, i: number) => (
-                              <li key={i} className="text-xs text-blue-900 leading-relaxed">
+                              <li key={i} className="text-xs text-blue-900 dark:text-blue-100 leading-relaxed">
                                 <span className="font-medium">{i + 1}.</span> {example}
                               </li>
                             ))}
@@ -512,9 +512,9 @@ export default function NewsEditorPage() {
 
           {/* Genel Öneriler */}
           {result.analysis.recommendations && (
-            <Card className="border-2 border-green-200 bg-green-50">
+            <Card className="border-2 border-green-200 dark:border-green-800 bg-green-50 dark:bg-green-950/40">
               <CardHeader>
-                <CardTitle className="flex items-center gap-2 text-green-800">
+                <CardTitle className="flex items-center gap-2 text-green-800 dark:text-green-200">
                   <CheckCircle className="h-6 w-6" />
                   AI Önerileri ve İyileştirmeler
                 </CardTitle>
@@ -522,7 +522,7 @@ export default function NewsEditorPage() {
               <CardContent>
                 <ul className="space-y-3">
                   {result.analysis.recommendations.map((rec: string, i: number) => (
-                    <li key={i} className="flex items-start gap-3 text-gray-700">
+                    <li key={i} className="flex items-start gap-3 text-muted-foreground">
                       <span className="bg-green-600 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs font-bold flex-shrink-0 mt-0.5">
                         {i + 1}
                       </span>

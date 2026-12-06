@@ -47,16 +47,16 @@ export default function DataAnalysisPage() {
       {/* Header */}
       <div>
         <div className="flex items-center gap-3 mb-2">
-          <div className="bg-indigo-100 p-3 rounded-lg">
-            <BarChart3 className="h-6 w-6 text-indigo-600" />
+          <div className="bg-indigo-100 dark:bg-indigo-900/40 p-3 rounded-lg">
+            <BarChart3 className="h-6 w-6 text-indigo-600 dark:text-indigo-400" />
           </div>
           <div>
             <h1 className="text-3xl font-bold">Veri Analizi</h1>
-            <p className="text-gray-600">Araştırmacı gazetecilik için veri görselleştirme</p>
+            <p className="text-muted-foreground">Araştırmacı gazetecilik için veri görselleştirme</p>
           </div>
         </div>
-        <div className="bg-amber-50 border border-amber-200 rounded-lg p-3 mt-4">
-          <p className="text-sm text-amber-800">
+        <div className="bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800 rounded-lg p-3 mt-4">
+          <p className="text-sm text-amber-800 dark:text-amber-200">
             <strong>💰 Maliyet:</strong> 2 kredi • Veri analizi, trend tespiti ve görselleştirme önerileri
           </p>
         </div>
@@ -84,7 +84,7 @@ export default function DataAnalysisPage() {
                   required
                   className="font-mono text-sm"
                 />
-                <p className="text-xs text-gray-500">
+                <p className="text-xs text-muted-foreground">
                   CSV, JSON veya tablo formatında veri girebilirsiniz
                 </p>
               </div>
@@ -101,7 +101,7 @@ export default function DataAnalysisPage() {
               </div>
 
               {error && (
-                <div className="bg-red-50 text-red-600 p-3 rounded-md text-sm">
+                <div className="bg-red-50 dark:bg-red-950/40 text-red-600 dark:text-red-400 p-3 rounded-md text-sm">
                   {error}
                 </div>
               )}
@@ -128,15 +128,15 @@ export default function DataAnalysisPage() {
           {result && (
             <>
               {/* Özet */}
-              <Card className="border-2 border-indigo-200">
+              <Card className="border-2 border-indigo-200 dark:border-indigo-800">
                 <CardHeader>
                   <CardTitle>Analiz Özeti</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-sm text-gray-700 mb-3">
+                  <p className="text-sm text-muted-foreground mb-3">
                     {result.analysis.summary}
                   </p>
-                  <p className="text-xs text-gray-600">
+                  <p className="text-xs text-muted-foreground">
                     Kalan Kredi: <strong>{result.creditsRemaining}</strong>
                   </p>
                 </CardContent>
@@ -147,15 +147,15 @@ export default function DataAnalysisPage() {
                 <Card>
                   <CardHeader>
                     <CardTitle className="flex items-center gap-2">
-                      <TrendingUp className="h-5 w-5 text-indigo-600" />
+                      <TrendingUp className="h-5 w-5 text-indigo-600 dark:text-indigo-400" />
                       Ana Bulgular
                     </CardTitle>
                   </CardHeader>
                   <CardContent>
                     <ul className="space-y-2 text-sm">
                       {result.analysis.findings.map((finding: string, i: number) => (
-                        <li key={i} className="flex items-start gap-2 p-2 bg-indigo-50 rounded">
-                          <span className="text-indigo-600 font-bold">{i + 1}.</span>
+                        <li key={i} className="flex items-start gap-2 p-2 bg-indigo-50 dark:bg-indigo-950/40 rounded">
+                          <span className="text-indigo-600 dark:text-indigo-400 font-bold">{i + 1}.</span>
                           <span>{finding}</span>
                         </li>
                       ))}
@@ -173,7 +173,7 @@ export default function DataAnalysisPage() {
                   <CardContent className="space-y-2">
                     {Object.entries(result.analysis.statistics).map(([key, value]: [string, any]) => (
                       <div key={key} className="flex justify-between items-center border-b pb-2 last:border-0">
-                        <span className="text-sm text-gray-600">{key}</span>
+                        <span className="text-sm text-muted-foreground">{key}</span>
                         <span className="font-semibold">{String(value)}</span>
                       </div>
                     ))}
@@ -193,9 +193,9 @@ export default function DataAnalysisPage() {
                   <CardContent>
                     <ul className="space-y-3">
                       {result.analysis.visualizationSuggestions.map((suggestion: any, i: number) => (
-                        <li key={i} className="p-3 bg-gray-50 rounded-lg">
+                        <li key={i} className="p-3 bg-muted rounded-lg">
                           <div className="font-semibold text-sm mb-1">{suggestion.type}</div>
-                          <div className="text-xs text-gray-600">{suggestion.reason}</div>
+                          <div className="text-xs text-muted-foreground">{suggestion.reason}</div>
                         </li>
                       ))}
                     </ul>
@@ -208,7 +208,7 @@ export default function DataAnalysisPage() {
                 <Card>
                   <CardHeader>
                     <CardTitle className="flex items-center gap-2">
-                      <FileText className="h-5 w-5 text-green-600" />
+                      <FileText className="h-5 w-5 text-green-600 dark:text-green-400" />
                       Haber Açısı Önerileri
                     </CardTitle>
                   </CardHeader>
@@ -216,7 +216,7 @@ export default function DataAnalysisPage() {
                     <ul className="space-y-2 text-sm">
                       {result.analysis.storyAngles.map((angle: string, i: number) => (
                         <li key={i} className="flex items-start gap-2">
-                          <span className="text-green-600">→</span>
+                          <span className="text-green-600 dark:text-green-400">→</span>
                           <span>{angle}</span>
                         </li>
                       ))}
@@ -234,7 +234,7 @@ export default function DataAnalysisPage() {
                   <CardContent>
                     <ul className="space-y-2 text-sm">
                       {result.analysis.dataSources.map((source: string, i: number) => (
-                        <li key={i} className="flex items-start gap-2 text-blue-600">
+                        <li key={i} className="flex items-start gap-2 text-blue-600 dark:text-blue-400">
                           <span>•</span>
                           <span>{source}</span>
                         </li>
@@ -246,12 +246,12 @@ export default function DataAnalysisPage() {
 
               {/* Metodoloji Notları */}
               {result.analysis.methodologyNotes && (
-                <Card className="border-amber-200 bg-amber-50">
+                <Card className="border-amber-200 dark:border-amber-800 bg-amber-50 dark:bg-amber-950/40">
                   <CardHeader>
-                    <CardTitle className="text-amber-800 text-sm">Metodoloji Notları</CardTitle>
+                    <CardTitle className="text-amber-800 dark:text-amber-200 text-sm">Metodoloji Notları</CardTitle>
                   </CardHeader>
                   <CardContent>
-                    <p className="text-xs text-amber-700">
+                    <p className="text-xs text-amber-700 dark:text-amber-300">
                       {result.analysis.methodologyNotes}
                     </p>
                   </CardContent>
@@ -275,7 +275,7 @@ export default function DataAnalysisPage() {
           {!result && (
             <Card className="border-dashed border-2">
               <CardContent className="pt-6">
-                <div className="text-center text-gray-500 py-8">
+                <div className="text-center text-muted-foreground py-8">
                   <BarChart3 className="h-12 w-12 mx-auto mb-3 opacity-50" />
                   <p>Veri ve sorunuzu girin</p>
                   <p className="text-sm mt-2">AI ile veri analizi ve görselleştirme önerileri</p>

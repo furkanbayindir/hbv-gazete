@@ -6,66 +6,11 @@ import { Button } from '@/components/ui/button'
 import Link from 'next/link'
 import {
   Newspaper,
-  CheckCircle,
-  Mic,
-  Scale,
-  Camera,
-  BarChart3,
   TrendingUp,
   Award,
   Target,
 } from 'lucide-react'
-
-const AI_TOOLS = [
-  {
-    id: 'news-editor',
-    name: 'Haber Editörü',
-    description: '8 kritere göre haber analizi',
-    icon: Newspaper,
-    color: 'bg-blue-500',
-    credits: 3,
-  },
-  {
-    id: 'fact-checker',
-    name: 'Doğruluk Kontrolü',
-    description: 'İddia doğrulama ve kaynak önerileri',
-    icon: CheckCircle,
-    color: 'bg-green-500',
-    credits: 1,
-  },
-  {
-    id: 'interview-prep',
-    name: 'Röportaj Asistanı',
-    description: 'Soru önerisi ve arka plan araştırması',
-    icon: Mic,
-    color: 'bg-purple-500',
-    credits: 2,
-  },
-  {
-    id: 'legal-scanner',
-    name: 'Hukuki Tarayıcı',
-    description: 'Basın hukuku kontrolü',
-    icon: Scale,
-    color: 'bg-red-500',
-    credits: 2,
-  },
-  {
-    id: 'photo-critique',
-    name: 'Fotoğraf Eleştirisi',
-    description: 'Kompozisyon ve etik analizi',
-    icon: Camera,
-    color: 'bg-amber-500',
-    credits: 2,
-  },
-  {
-    id: 'data-analysis',
-    name: 'Veri Analizi',
-    description: 'Araştırmacı gazetecilik için analiz',
-    icon: BarChart3,
-    color: 'bg-indigo-500',
-    credits: 2,
-  },
-]
+import { TOOLS, TOOL_COLOR_CLASSES } from '@/lib/tools'
 
 export default async function DashboardPage() {
   const session = await getServerSession(authOptions)
@@ -105,7 +50,7 @@ export default async function DashboardPage() {
       email: session.user.email,
       name: session.user.name,
       semester: session.user.semester || 1,
-      credits: session.user.credits || 100,
+      credits: session.user.credits || 500,
       profile: null,
       pattern: null,
       articles: [],
@@ -143,22 +88,22 @@ export default async function DashboardPage() {
         <Card>
           <CardHeader className="flex flex-row items-center justify-between pb-2">
             <CardTitle className="text-sm font-medium">Toplam Haber</CardTitle>
-            <Newspaper className="h-4 w-4 text-gray-500" />
+            <Newspaper className="h-4 w-4 text-muted-foreground" />
           </CardHeader>
           <CardContent>
             <div className="text-2xl font-bold">{articleCount}</div>
-            <p className="text-xs text-gray-500 mt-1">Son 30 günde yazıldı</p>
+            <p className="text-xs text-muted-foreground mt-1">Son 30 günde yazıldı</p>
           </CardContent>
         </Card>
 
         <Card>
           <CardHeader className="flex flex-row items-center justify-between pb-2">
             <CardTitle className="text-sm font-medium">Kalan Kredi</CardTitle>
-            <Award className="h-4 w-4 text-gray-500" />
+            <Award className="h-4 w-4 text-muted-foreground" />
           </CardHeader>
           <CardContent>
             <div className="text-2xl font-bold">{userCredits}</div>
-            <p className="text-xs text-gray-500 mt-1">
+            <p className="text-xs text-muted-foreground mt-1">
               ~{Math.floor(userCredits / 10)} analiz
             </p>
           </CardContent>
@@ -167,11 +112,11 @@ export default async function DashboardPage() {
         <Card>
           <CardHeader className="flex flex-row items-center justify-between pb-2">
             <CardTitle className="text-sm font-medium">Aktif Dönem</CardTitle>
-            <TrendingUp className="h-4 w-4 text-gray-500" />
+            <TrendingUp className="h-4 w-4 text-muted-foreground" />
           </CardHeader>
           <CardContent>
             <div className="text-2xl font-bold">{userSemester}. Sınıf</div>
-            <p className="text-xs text-gray-500 mt-1">Gazetecilik Bölümü</p>
+            <p className="text-xs text-muted-foreground mt-1">Gazetecilik Bölümü</p>
           </CardContent>
         </Card>
       </div>
@@ -187,7 +132,7 @@ export default async function DashboardPage() {
               {interests.map((interest: string) => (
                 <span
                   key={interest}
-                  className="px-3 py-1 bg-blue-50 text-blue-700 rounded-full text-sm"
+                  className="px-3 py-1 bg-blue-50 dark:bg-blue-950/40 text-blue-700 dark:text-blue-300 rounded-full text-sm"
                 >
                   {interest}
                 </span>
@@ -202,7 +147,7 @@ export default async function DashboardPage() {
         <Card>
           <CardHeader>
             <CardTitle className="flex items-center">
-              <Target className="h-5 w-5 mr-2 text-indigo-600" />
+              <Target className="h-5 w-5 mr-2 text-indigo-600 dark:text-indigo-400" />
               AI Önerileriniz
             </CardTitle>
             <CardDescription>
@@ -213,8 +158,8 @@ export default async function DashboardPage() {
             <ul className="space-y-2">
               {pattern.recommendations.slice(0, 3).map((rec: string, idx: number) => (
                 <li key={idx} className="flex items-start">
-                  <span className="text-indigo-600 mr-2">•</span>
-                  <span className="text-gray-700">{rec}</span>
+                  <span className="text-indigo-600 dark:text-indigo-400 mr-2">•</span>
+                  <span className="text-muted-foreground">{rec}</span>
                 </li>
               ))}
             </ul>
@@ -226,16 +171,16 @@ export default async function DashboardPage() {
       <div>
         <h2 className="text-2xl font-bold mb-4">AI Araçlar</h2>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {AI_TOOLS.map((tool) => {
+          {TOOLS.map((tool) => {
             const Icon = tool.icon
             return (
               <Card key={tool.id} className="hover:shadow-lg transition-shadow">
                 <CardHeader>
                   <div className="flex items-center justify-between">
-                    <div className={`${tool.color} p-3 rounded-lg`}>
+                    <div className={`${TOOL_COLOR_CLASSES[tool.color].solid} p-3 rounded-lg`}>
                       <Icon className="h-6 w-6 text-white" />
                     </div>
-                    <span className="text-sm font-medium text-gray-500">
+                    <span className="text-sm font-medium text-muted-foreground">
                       {tool.credits} kredi
                     </span>
                   </div>
@@ -264,20 +209,20 @@ export default async function DashboardPage() {
               {user.articles.map((article: any) => (
                 <div
                   key={article.id}
-                  className="flex items-center justify-between p-3 bg-gray-50 rounded-lg"
+                  className="flex items-center justify-between p-3 bg-muted rounded-lg"
                 >
                   <div>
                     <h3 className="font-medium">{article.title}</h3>
-                    <p className="text-sm text-gray-500">
+                    <p className="text-sm text-muted-foreground">
                       {new Date(article.createdAt).toLocaleDateString('tr-TR')}
                     </p>
                   </div>
                   {article.aiScore && (
                     <div className="text-right">
-                      <div className="text-lg font-bold text-blue-600">
+                      <div className="text-lg font-bold text-blue-600 dark:text-blue-400">
                         {Number(article.aiScore)}/100
                       </div>
-                      <div className="text-xs text-gray-500">AI Skoru</div>
+                      <div className="text-xs text-muted-foreground">AI Skoru</div>
                     </div>
                   )}
                 </div>

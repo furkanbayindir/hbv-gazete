@@ -165,7 +165,7 @@ model users {
   studentNumber String             @unique
   semester      BigInt             @default(1)
   role          String             @default("student")
-  credits       BigInt             @default(100)
+  credits       BigInt             @default(500)
   createdAt     DateTime           @default(now()) @db.Date
   updatedAt     DateTime           @updatedAt @db.Date
   profile       user_profiles?

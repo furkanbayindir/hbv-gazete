@@ -55,10 +55,10 @@ export default function FactCheckerPage() {
 
   const getVerifiabilityColor = (level: string) => {
     const lvl = level?.toLowerCase()
-    if (lvl?.includes('doğru') && !lvl?.includes('kısmen') && !lvl?.includes('yanlış')) return 'text-green-600'
-    if (lvl?.includes('kısmen')) return 'text-yellow-600'
-    if (lvl?.includes('yanlış')) return 'text-red-600'
-    return 'text-gray-600' // Doğrulanamadı
+    if (lvl?.includes('doğru') && !lvl?.includes('kısmen') && !lvl?.includes('yanlış')) return 'text-green-600 dark:text-green-400'
+    if (lvl?.includes('kısmen')) return 'text-yellow-600 dark:text-yellow-400'
+    if (lvl?.includes('yanlış')) return 'text-red-600 dark:text-red-400'
+    return 'text-muted-foreground' // Doğrulanamadı
   }
 
   return (
@@ -66,16 +66,16 @@ export default function FactCheckerPage() {
       {/* Header */}
       <div>
         <div className="flex items-center gap-3 mb-2">
-          <div className="bg-green-100 p-3 rounded-lg">
-            <CheckCircle className="h-6 w-6 text-green-600" />
+          <div className="bg-green-100 dark:bg-green-900/40 p-3 rounded-lg">
+            <CheckCircle className="h-6 w-6 text-green-600 dark:text-green-400" />
           </div>
           <div>
             <h1 className="text-3xl font-bold">Doğruluk Kontrolü</h1>
-            <p className="text-gray-600">İddiaları doğrulayın ve kaynak bulun</p>
+            <p className="text-muted-foreground">İddiaları doğrulayın ve kaynak bulun</p>
           </div>
         </div>
-        <div className="bg-amber-50 border border-amber-200 rounded-lg p-3 mt-4">
-          <p className="text-sm text-amber-800">
+        <div className="bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800 rounded-lg p-3 mt-4">
+          <p className="text-sm text-amber-800 dark:text-amber-200">
             <strong>💰 Maliyet:</strong> 1 kredi • İddia analizi ve kaynak önerileri
           </p>
         </div>
@@ -105,7 +105,7 @@ export default function FactCheckerPage() {
               </div>
 
               {error && (
-                <div className="bg-red-50 text-red-600 p-3 rounded-md text-sm">
+                <div className="bg-red-50 dark:bg-red-950/40 text-red-600 dark:text-red-400 p-3 rounded-md text-sm">
                   {error}
                 </div>
               )}
@@ -132,7 +132,7 @@ export default function FactCheckerPage() {
           {result && (
             <>
               {/* Doğrulanabilirlik Seviyesi */}
-              <Card className="border-2 border-green-200">
+              <Card className="border-2 border-green-200 dark:border-green-800">
                 <CardHeader>
                   <CardTitle>Sonuç</CardTitle>
                 </CardHeader>
@@ -146,11 +146,11 @@ export default function FactCheckerPage() {
                       {result.analysis.verifiability || 'Bilinmiyor'}
                     </div>
                     {result.analysis.verdict && (
-                      <p className="text-sm text-gray-700 mt-3 bg-gray-50 p-3 rounded-lg">
+                      <p className="text-sm text-muted-foreground mt-3 bg-muted p-3 rounded-lg">
                         {result.analysis.verdict}
                       </p>
                     )}
-                    <p className="text-sm text-gray-600 mt-3">
+                    <p className="text-sm text-muted-foreground mt-3">
                       Kalan Kredi: <strong>{result.creditsRemaining}</strong>
                     </p>
                   </div>
@@ -169,8 +169,8 @@ export default function FactCheckerPage() {
                   <CardContent>
                     <ul className="space-y-2 text-sm">
                       {result.analysis.evidence.map((item: string, i: number) => (
-                        <li key={i} className="flex items-start gap-2 p-2 bg-blue-50 rounded">
-                          <span className="text-blue-600 font-bold">{i + 1}.</span>
+                        <li key={i} className="flex items-start gap-2 p-2 bg-blue-50 dark:bg-blue-950/40 rounded">
+                          <span className="text-blue-600 dark:text-blue-400 font-bold">{i + 1}.</span>
                           <span>{item}</span>
                         </li>
                       ))}
@@ -193,15 +193,15 @@ export default function FactCheckerPage() {
                       {result.analysis.sources.map((source, i) => (
                         <li
                           key={i}
-                          className="flex items-start gap-2 text-sm p-2 bg-gray-50 rounded"
+                          className="flex items-start gap-2 text-sm p-2 bg-muted rounded"
                         >
-                          <span className="text-blue-600">→</span>
+                          <span className="text-blue-600 dark:text-blue-400">→</span>
                           <div>
                             <div className="font-medium">{source.title}</div>
-                            <a href={source.url} target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline text-xs">
+                            <a href={source.url} target="_blank" rel="noopener noreferrer" className="text-blue-600 dark:text-blue-400 hover:underline text-xs">
                               {source.url}
                             </a>
-                            <div className="text-xs text-gray-500">Güvenilirlik: {source.reliability}</div>
+                            <div className="text-xs text-muted-foreground">Güvenilirlik: {source.reliability}</div>
                           </div>
                         </li>
                       ))}
@@ -214,7 +214,7 @@ export default function FactCheckerPage() {
               {result.analysis.risks && result.analysis.risks.length > 0 && (
                 <Card>
                   <CardHeader>
-                    <CardTitle className="flex items-center gap-2 text-amber-700">
+                    <CardTitle className="flex items-center gap-2 text-amber-700 dark:text-amber-300">
                       <AlertTriangle className="h-5 w-5" />
                       Potansiyel Riskler
                     </CardTitle>
@@ -223,7 +223,7 @@ export default function FactCheckerPage() {
                     <ul className="space-y-2 text-sm">
                       {result.analysis.risks.map((risk: string, i: number) => (
                         <li key={i} className="flex items-start gap-2">
-                          <span className="text-amber-600">⚠</span>
+                          <span className="text-amber-600 dark:text-amber-400">⚠</span>
                           <span>{risk}</span>
                         </li>
                       ))}
@@ -239,10 +239,10 @@ export default function FactCheckerPage() {
                     <CardTitle>Doğrulama Önerileri</CardTitle>
                   </CardHeader>
                   <CardContent>
-                    <ul className="space-y-2 text-sm text-gray-700">
+                    <ul className="space-y-2 text-sm text-muted-foreground">
                       {result.analysis.recommendations.map((rec: string, i: number) => (
                         <li key={i} className="flex items-start gap-2">
-                          <span className="text-green-600">✓</span>
+                          <span className="text-green-600 dark:text-green-400">✓</span>
                           <span>{rec}</span>
                         </li>
                       ))}
@@ -267,7 +267,7 @@ export default function FactCheckerPage() {
           {!result && (
             <Card className="border-dashed border-2">
               <CardContent className="pt-6">
-                <div className="text-center text-gray-500 py-8">
+                <div className="text-center text-muted-foreground py-8">
                   <CheckCircle className="h-12 w-12 mx-auto mb-3 opacity-50" />
                   <p>İddiayı yazın ve kontrol edin</p>
                   <p className="text-sm mt-2">Sonuçlar burada görünecek</p>

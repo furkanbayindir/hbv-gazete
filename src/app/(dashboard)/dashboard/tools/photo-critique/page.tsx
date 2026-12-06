@@ -114,9 +114,9 @@ export default function PhotoCritiquePage() {
   }
 
   const getScoreColor = (score: number) => {
-    if (score >= 80) return 'text-green-600'
-    if (score >= 60) return 'text-yellow-600'
-    return 'text-red-600'
+    if (score >= 80) return 'text-green-600 dark:text-green-400'
+    if (score >= 60) return 'text-yellow-600 dark:text-yellow-400'
+    return 'text-red-600 dark:text-red-400'
   }
 
   return (
@@ -124,16 +124,16 @@ export default function PhotoCritiquePage() {
       {/* Header */}
       <div>
         <div className="flex items-center gap-3 mb-2">
-          <div className="bg-purple-100 p-3 rounded-lg">
-            <Camera className="h-6 w-6 text-purple-600" />
+          <div className="bg-purple-100 dark:bg-purple-900/40 p-3 rounded-lg">
+            <Camera className="h-6 w-6 text-purple-600 dark:text-purple-400" />
           </div>
           <div>
             <h1 className="text-3xl font-bold">Fotoğraf Eleştirisi</h1>
-            <p className="text-gray-600">Görsel kompozisyon ve etik analizi</p>
+            <p className="text-muted-foreground">Görsel kompozisyon ve etik analizi</p>
           </div>
         </div>
-        <div className="bg-amber-50 border border-amber-200 rounded-lg p-3 mt-4">
-          <p className="text-sm text-amber-800">
+        <div className="bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800 rounded-lg p-3 mt-4">
+          <p className="text-sm text-amber-800 dark:text-amber-200">
             <strong>💰 Maliyet:</strong> 2 kredi • Kompozisyon, ışık, etik ve teknik analiz
           </p>
         </div>
@@ -185,9 +185,9 @@ export default function PhotoCritiquePage() {
                       className="border-2 border-dashed border-gray-300 dark:border-gray-600 rounded-lg p-8 text-center cursor-pointer hover:border-purple-400 hover:bg-purple-50 dark:hover:bg-purple-900/20 transition-colors"
                       onClick={() => fileInputRef.current?.click()}
                     >
-                      <Upload className="h-10 w-10 mx-auto text-gray-400 mb-3" />
+                      <Upload className="h-10 w-10 mx-auto text-muted-foreground mb-3" />
                       <p className="text-sm text-gray-600 dark:text-gray-400">Tıklayın veya sürükleyip bırakın</p>
-                      <p className="text-xs text-gray-500 mt-1">JPEG, PNG, GIF, WebP (max 20MB)</p>
+                      <p className="text-xs text-muted-foreground mt-1">JPEG, PNG, GIF, WebP (max 20MB)</p>
                     </div>
                   ) : (
                     <div className="relative">
@@ -239,7 +239,7 @@ export default function PhotoCritiquePage() {
                       <ImageIcon className="h-4 w-4" />
                     </Button>
                   </div>
-                  <p className="text-xs text-gray-500">Not: URL herkese açık ve doğrudan resim linki olmalıdır</p>
+                  <p className="text-xs text-muted-foreground">Not: URL herkese açık ve doğrudan resim linki olmalıdır</p>
                 </div>
               )}
 
@@ -270,7 +270,7 @@ export default function PhotoCritiquePage() {
               </div>
 
               {error && (
-                <div className="bg-red-50 text-red-600 p-3 rounded-md text-sm">
+                <div className="bg-red-50 dark:bg-red-950/40 text-red-600 dark:text-red-400 p-3 rounded-md text-sm">
                   {error}
                 </div>
               )}
@@ -311,7 +311,7 @@ export default function PhotoCritiquePage() {
               )}
 
               {/* Genel Puan */}
-              <Card className="border-2 border-purple-200">
+              <Card className="border-2 border-purple-200 dark:border-purple-800">
                 <CardHeader>
                   <CardTitle>Genel Değerlendirme</CardTitle>
                 </CardHeader>
@@ -320,7 +320,7 @@ export default function PhotoCritiquePage() {
                     <div className={`text-4xl font-bold ${getScoreColor(result.analysis.overallScore || 0)}`}>
                       {result.analysis.overallScore || 0}/100
                     </div>
-                    <p className="text-sm text-gray-600 mt-2">
+                    <p className="text-sm text-muted-foreground mt-2">
                       Kalan Kredi: <strong>{result.creditsRemaining}</strong>
                     </p>
                   </div>
@@ -342,7 +342,7 @@ export default function PhotoCritiquePage() {
                             {criterion.score || 0}/100
                           </span>
                         </div>
-                        <p className="text-xs text-gray-600">{criterion.comment}</p>
+                        <p className="text-xs text-muted-foreground">{criterion.comment}</p>
                       </div>
                     ))}
                   </CardContent>
@@ -353,7 +353,7 @@ export default function PhotoCritiquePage() {
               {result.analysis.strengths && result.analysis.strengths.length > 0 && (
                 <Card>
                   <CardHeader>
-                    <CardTitle className="flex items-center gap-2 text-green-600">
+                    <CardTitle className="flex items-center gap-2 text-green-600 dark:text-green-400">
                       <CheckCircle className="h-5 w-5" />
                       Güçlü Yönler
                     </CardTitle>
@@ -362,7 +362,7 @@ export default function PhotoCritiquePage() {
                     <ul className="space-y-2 text-sm">
                       {result.analysis.strengths.map((strength: string, i: number) => (
                         <li key={i} className="flex items-start gap-2">
-                          <span className="text-green-600">✓</span>
+                          <span className="text-green-600 dark:text-green-400">✓</span>
                           <span>{strength}</span>
                         </li>
                       ))}
@@ -375,7 +375,7 @@ export default function PhotoCritiquePage() {
               {result.analysis.improvements && result.analysis.improvements.length > 0 && (
                 <Card>
                   <CardHeader>
-                    <CardTitle className="flex items-center gap-2 text-amber-600">
+                    <CardTitle className="flex items-center gap-2 text-amber-600 dark:text-amber-400">
                       <AlertTriangle className="h-5 w-5" />
                       Gelişim Alanları
                     </CardTitle>
@@ -384,7 +384,7 @@ export default function PhotoCritiquePage() {
                     <ul className="space-y-2 text-sm">
                       {result.analysis.improvements.map((improvement: string, i: number) => (
                         <li key={i} className="flex items-start gap-2">
-                          <span className="text-amber-600">→</span>
+                          <span className="text-amber-600 dark:text-amber-400">→</span>
                           <span>{improvement}</span>
                         </li>
                       ))}
@@ -395,15 +395,15 @@ export default function PhotoCritiquePage() {
 
               {/* Etik Uyarılar */}
               {result.analysis.ethicalWarnings && result.analysis.ethicalWarnings.length > 0 && (
-                <Card className="border-red-200 bg-red-50">
+                <Card className="border-red-200 dark:border-red-800 bg-red-50 dark:bg-red-950/40">
                   <CardHeader>
-                    <CardTitle className="flex items-center gap-2 text-red-700">
+                    <CardTitle className="flex items-center gap-2 text-red-700 dark:text-red-300">
                       <AlertTriangle className="h-5 w-5" />
                       Etik Uyarılar
                     </CardTitle>
                   </CardHeader>
                   <CardContent>
-                    <ul className="space-y-2 text-sm text-red-700">
+                    <ul className="space-y-2 text-sm text-red-700 dark:text-red-300">
                       {result.analysis.ethicalWarnings.map((warning: string, i: number) => (
                         <li key={i} className="flex items-start gap-2">
                           <span>⚠</span>
@@ -438,7 +438,7 @@ export default function PhotoCritiquePage() {
           {!result && (
             <Card className="border-dashed border-2">
               <CardContent className="pt-6">
-                <div className="text-center text-gray-500 py-8">
+                <div className="text-center text-muted-foreground py-8">
                   <Camera className="h-12 w-12 mx-auto mb-3 opacity-50" />
                   <p>Fotoğraf URL&apos;si girin ve analiz edin</p>
                   <p className="text-sm mt-2">Kompozisyon, ışık ve etik değerlendirmesi</p>

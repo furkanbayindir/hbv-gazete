@@ -76,7 +76,7 @@ export default function PortfolioPage() {
   if (loading) {
     return (
       <div className="flex items-center justify-center h-64">
-        <div className="text-gray-500">Yükleniyor...</div>
+        <div className="text-muted-foreground">Yükleniyor...</div>
       </div>
     )
   }
@@ -111,13 +111,13 @@ export default function PortfolioPage() {
       <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
         <Card>
           <CardHeader className="pb-3">
-            <CardTitle className="text-sm font-medium text-gray-600">
+            <CardTitle className="text-sm font-medium text-muted-foreground">
               Toplam Çalışma
             </CardTitle>
           </CardHeader>
           <CardContent>
             <div className="flex items-center gap-2">
-              <FileText className="h-5 w-5 text-blue-600" />
+              <FileText className="h-5 w-5 text-blue-600 dark:text-blue-400" />
               <span className="text-2xl font-bold">{stats.total}</span>
             </div>
           </CardContent>
@@ -125,28 +125,28 @@ export default function PortfolioPage() {
 
         <Card>
           <CardHeader className="pb-3">
-            <CardTitle className="text-sm font-medium text-gray-600">
+            <CardTitle className="text-sm font-medium text-muted-foreground">
               Ortalama Puan
             </CardTitle>
           </CardHeader>
           <CardContent>
             <div className="flex items-center gap-2">
-              <Award className="h-5 w-5 text-yellow-600" />
+              <Award className="h-5 w-5 text-yellow-600 dark:text-yellow-400" />
               <span className="text-2xl font-bold">{stats.avgScore}</span>
-              <span className="text-sm text-gray-500">/10</span>
+              <span className="text-sm text-muted-foreground">/10</span>
             </div>
           </CardContent>
         </Card>
 
         <Card>
           <CardHeader className="pb-3">
-            <CardTitle className="text-sm font-medium text-gray-600">
+            <CardTitle className="text-sm font-medium text-muted-foreground">
               Kategori Sayısı
             </CardTitle>
           </CardHeader>
           <CardContent>
             <div className="flex items-center gap-2">
-              <Eye className="h-5 w-5 text-purple-600" />
+              <Eye className="h-5 w-5 text-purple-600 dark:text-purple-400" />
               <span className="text-2xl font-bold">{stats.categories}</span>
             </div>
           </CardContent>
@@ -154,13 +154,13 @@ export default function PortfolioPage() {
 
         <Card>
           <CardHeader className="pb-3">
-            <CardTitle className="text-sm font-medium text-gray-600">
+            <CardTitle className="text-sm font-medium text-muted-foreground">
               Bu Ay
             </CardTitle>
           </CardHeader>
           <CardContent>
             <div className="flex items-center gap-2">
-              <Calendar className="h-5 w-5 text-green-600" />
+              <Calendar className="h-5 w-5 text-green-600 dark:text-green-400" />
               <span className="text-2xl font-bold">{stats.thisMonth}</span>
             </div>
           </CardContent>
@@ -209,10 +209,10 @@ export default function PortfolioPage() {
         <Card>
           <CardContent className="py-12 text-center">
             <FileText className="h-12 w-12 text-gray-300 mx-auto mb-4" />
-            <h3 className="text-lg font-semibold text-gray-600 mb-2">
+            <h3 className="text-lg font-semibold text-muted-foreground mb-2">
               Henüz çalışma yok
             </h3>
-            <p className="text-gray-500 mb-4">
+            <p className="text-muted-foreground mb-4">
               AI araçlarını kullanarak ilk çalışmanızı oluşturun
             </p>
             <Button onClick={() => window.location.href = '/dashboard/tools'}>
@@ -256,9 +256,9 @@ export default function PortfolioPage() {
                   {article.score && (
                     <div className={`
                       px-4 py-2 rounded-lg text-center
-                      ${article.score >= 8 ? 'bg-green-100 text-green-700' :
-                        article.score >= 6 ? 'bg-yellow-100 text-yellow-700' :
-                        'bg-red-100 text-red-700'}
+                      ${article.score >= 8 ? 'bg-green-100 dark:bg-green-900/40 text-green-700 dark:text-green-300' :
+                        article.score >= 6 ? 'bg-yellow-100 dark:bg-yellow-900/40 text-yellow-700 dark:text-yellow-300' :
+                        'bg-red-100 dark:bg-red-900/40 text-red-700 dark:text-red-300'}
                     `}>
                       <div className="text-2xl font-bold">{article.score}</div>
                       <div className="text-xs">puan</div>
@@ -267,7 +267,7 @@ export default function PortfolioPage() {
                 </div>
               </CardHeader>
               <CardContent>
-                <p className="text-gray-700 line-clamp-3 mb-4">
+                <p className="text-muted-foreground line-clamp-3 mb-4">
                   {article.content}
                 </p>
                 <div className="flex gap-2">

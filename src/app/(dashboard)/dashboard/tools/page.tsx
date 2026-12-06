@@ -1,79 +1,7 @@
-'use client'
-
 import Link from 'next/link'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
-import {
-  FileText,
-  CheckCircle,
-  MessageSquare,
-  Scale,
-  Camera,
-  BarChart3,
-  ArrowRight
-} from 'lucide-react'
-
-const tools = [
-  {
-    id: 'news-editor',
-    name: 'Haber Editörü',
-    description: '8 kritere göre profesyonel haber analizi',
-    icon: FileText,
-    color: 'blue',
-    credits: 3,
-    path: '/dashboard/tools/news-editor',
-    available: true
-  },
-  {
-    id: 'interview-prep',
-    name: 'Röportaj Asistanı',
-    description: 'Soru önerisi ve arka plan araştırması',
-    icon: MessageSquare,
-    color: 'purple',
-    credits: 2,
-    path: '/dashboard/tools/interview-prep',
-    available: true
-  },
-  {
-    id: 'photo-critique',
-    name: 'Fotoğraf Eleştirisi',
-    description: 'Görsel kompozisyon ve etik analizi',
-    icon: Camera,
-    color: 'indigo',
-    credits: 2,
-    path: '/dashboard/tools/photo-critique',
-    available: true
-  },
-  {
-    id: 'fact-checker',
-    name: 'Doğruluk Kontrolü',
-    description: 'İddia doğrulama ve kaynak önerileri',
-    icon: CheckCircle,
-    color: 'green',
-    credits: 1,
-    path: '/dashboard/tools/fact-checker',
-    available: true
-  },
-  {
-    id: 'legal-scanner',
-    name: 'Hukuki Risk Tarayıcı',
-    description: 'Basın hukuku kontrolü ve uyarılar',
-    icon: Scale,
-    color: 'red',
-    credits: 2,
-    path: '/dashboard/tools/legal-scanner',
-    available: true
-  },
-  {
-    id: 'data-analysis',
-    name: 'Veri Analizi',
-    description: 'Araştırmacı gazetecilik için veri görselleştirme',
-    icon: BarChart3,
-    color: 'amber',
-    credits: 2,
-    path: '/dashboard/tools/data-analysis',
-    available: true
-  }
-]
+import { FileText, ArrowRight } from 'lucide-react'
+import { TOOLS, TOOL_COLOR_CLASSES } from '@/lib/tools'
 
 export default function ToolsPage() {
   return (
@@ -81,69 +9,66 @@ export default function ToolsPage() {
       {/* Header */}
       <div>
         <h1 className="text-3xl font-bold mb-2">AI Araçlar</h1>
-        <p className="text-gray-600">
+        <p className="text-muted-foreground">
           Gazetecilik becerilerinizi geliştirmek için AI destekli araçlar
         </p>
       </div>
 
       {/* Tools Grid */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-        {tools.map((tool) => {
+        {TOOLS.map((tool) => {
           const Icon = tool.icon
-          const isDisabled = !tool.available
+          const colors = TOOL_COLOR_CLASSES[tool.color]
 
-          const cardContent = (
-            <Card className={`h-full transition-shadow ${isDisabled ? 'opacity-60 cursor-not-allowed' : 'hover:shadow-lg cursor-pointer group'}`}>
-              <CardHeader>
-                <div className="flex items-center justify-between mb-3">
-                  <div className={`bg-${tool.color}-100 p-3 rounded-lg`}>
-                    <Icon className={`h-6 w-6 text-${tool.color}-600`} />
+          return (
+            <Link key={tool.id} href={`/dashboard/tools/${tool.id}`}>
+              <Card className="h-full transition-shadow hover:shadow-lg cursor-pointer group">
+                <CardHeader>
+                  <div className="flex items-center justify-between mb-3">
+                    <div className={`${colors.soft} p-3 rounded-lg`}>
+                      <Icon className={`h-6 w-6 ${colors.icon}`} />
+                    </div>
+                    <div className="flex items-center gap-2">
+                      {tool.isNew && (
+                        <span className="rounded-full bg-emerald-100 dark:bg-emerald-900/40 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-emerald-700 dark:text-emerald-300">
+                          Yeni
+                        </span>
+                      )}
+                      <div className="flex items-center gap-1 text-amber-600 dark:text-amber-400">
+                        <span className="text-sm font-semibold">{tool.credits}</span>
+                        <span className="text-xs">kredi</span>
+                      </div>
+                    </div>
                   </div>
-                  <div className="flex items-center gap-1 text-amber-600">
-                    <span className="text-sm font-semibold">{tool.credits}</span>
-                    <span className="text-xs">kredi</span>
-                  </div>
-                </div>
-                <CardTitle className={`text-lg ${!isDisabled && 'group-hover:text-blue-600'} transition-colors`}>
-                  {tool.name}
-                </CardTitle>
-                <CardDescription>{tool.description}</CardDescription>
-              </CardHeader>
-              <CardContent>
-                {!isDisabled ? (
-                  <div className="flex items-center text-blue-600 text-sm font-medium group-hover:translate-x-1 transition-transform">
+                  <CardTitle className="text-lg group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
+                    {tool.name}
+                  </CardTitle>
+                  <CardDescription>{tool.description}</CardDescription>
+                </CardHeader>
+                <CardContent>
+                  <div className="flex items-center text-blue-600 dark:text-blue-400 text-sm font-medium group-hover:translate-x-1 transition-transform">
                     Kullan
                     <ArrowRight className="h-4 w-4 ml-1" />
                   </div>
-                ) : (
-                  <div className="flex items-center text-gray-400 text-sm font-medium">
-                    Geliştiriliyor
-                  </div>
-                )}
-              </CardContent>
-            </Card>
-          )
-
-          return isDisabled ? (
-            <div key={tool.id}>{cardContent}</div>
-          ) : (
-            <Link key={tool.id} href={tool.path}>{cardContent}</Link>
+                </CardContent>
+              </Card>
+            </Link>
           )
         })}
       </div>
 
       {/* Info Card */}
-      <Card className="bg-blue-50 border-blue-200">
+      <Card className="bg-blue-50 dark:bg-blue-950/40 border-blue-200 dark:border-blue-800">
         <CardContent className="pt-6">
           <div className="flex items-start gap-3">
-            <div className="bg-blue-100 p-2 rounded-lg">
-              <FileText className="h-5 w-5 text-blue-600" />
+            <div className="bg-blue-100 dark:bg-blue-900/40 p-2 rounded-lg">
+              <FileText className="h-5 w-5 text-blue-600 dark:text-blue-400" />
             </div>
             <div>
-              <h3 className="font-semibold text-blue-900 mb-1">Kredi Sistemi</h3>
-              <p className="text-sm text-blue-800">
-                Her araç farklı miktarda kredi tüketir. Başarılı çalışmalar ve aktif kullanım ile
-                ek kredi kazanabilirsiniz. Kredi yönetimi için profil sayfanızı ziyaret edin.
+              <h3 className="font-semibold text-blue-900 dark:text-blue-100 mb-1">Kredi Sistemi</h3>
+              <p className="text-sm text-blue-800 dark:text-blue-200">
+                Her araç farklı miktarda kredi tüketir. Kalan kredinizi üst menüde ve profil
+                sayfanızda görebilirsiniz.
               </p>
             </div>
           </div>

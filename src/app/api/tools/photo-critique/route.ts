@@ -32,7 +32,7 @@ export async function POST(req: Request) {
     const userCredits = Number(user?.credits || 0)
     if (!user || userCredits < CREDIT_COST) {
       return NextResponse.json(
-        { error: 'Yetersiz kredi. Bu araç 2 kredi tüketir.' },
+        { error: `Yetersiz kredi. Bu araç ${CREDIT_COST} kredi tüketir.` },
         { status: 400 }
       )
     }

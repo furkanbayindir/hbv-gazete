@@ -54,7 +54,7 @@ export async function POST(req: Request) {
         password: hashedPassword,
         studentNumber: validatedData.studentNumber,
         semester: validatedData.semester ?? 1, // Varsayılan 1. sınıf
-        credits: 100, // Başlangıç kredisi
+        credits: 500, // Başlangıç kredisi
       },
     })
 
